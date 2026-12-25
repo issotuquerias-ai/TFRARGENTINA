@@ -1,0 +1,103 @@
+division_template = {
+	name = "Regimento de Infantaria"
+	regiments = {
+		infantry = { x = 0 y = 0 }
+		infantry = { x = 0 y = 1 }
+		infantry = { x = 1 y = 0 }
+		motorized = { x = 1 y = 1 }
+	}
+	support = {
+		artillery = { x = 0 y = 0 }
+		engineer = { x = 0 y = 1 }
+	}
+}
+division_template = {
+	name = "Milícia"
+	regiments = {
+		militia = { x = 0 y = 0 }
+		militia = { x = 0 y = 1 }
+		militia = { x = 0 y = 2 }
+	}
+	support = {
+		recon = { x = 0 y = 0 }
+	}
+}
+division_template = {
+	name = "Montonera"
+	regiments = {
+		motorized = { x = 0 y = 0 }
+		motorized = { x = 0 y = 1 }
+		militia = { x = 1 y = 0 }
+	}
+	support = {
+		recon = { x = 0 y = 0 }
+	}
+}
+division_template = {
+	name = "Caçadores de Montanha"
+	regiments = {
+		mountaineers = { x = 0 y = 0 }
+		mountaineers = { x = 0 y = 1 }
+		mountaineers = { x = 0 y = 2 }
+	}
+	support = {
+		engineer = { x = 0 y = 0 }
+		recon = { x = 0 y = 1 }
+	}
+}
+division_template = {
+	name = "Força de Intervenção Rápida"
+	regiments = {
+		special_forces = { x = 0 y = 0 }
+		special_forces = { x = 0 y = 1 }
+		special_forces = { x = 1 y = 0 }
+	}
+	support = {
+		recon = { x = 0 y = 0 }
+		engineer = { x = 0 y = 1 }
+	}
+}
+units = {
+	division = {
+		name = "Brigada de Monte III"
+		location = 15098
+		division_template = "Regimento de Infantaria"
+		start_experience_factor = 0.4
+		start_equipment_factor = 0.85
+	}
+	division = {
+		name = "Regimento 29 de Formosa"
+		location = 15113
+		division_template = "Regimento de Infantaria"
+		start_experience_factor = 0.4
+		start_equipment_factor = 0.85
+	}
+	division = {
+		name = "Agrupamento de Gendarmaria"
+		location = 15098
+		division_template = "Regimento de Infantaria"
+		start_experience_factor = 0.4
+		start_equipment_factor = 0.85
+	}
+	division = {
+		name = "Macheteros do Bermejo"
+		location = 15113
+		division_template = "Milícia"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.85
+	}
+	division = {
+		name = "Batalhão do Impenetrável"
+		location = 15098
+		division_template = "Milícia"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.85
+	}
+	division = {
+		name = "Coluna do Pilcomayo"
+		location = 15113
+		division_template = "Milícia"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.85
+	}
+}

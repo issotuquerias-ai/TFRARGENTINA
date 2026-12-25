@@ -1,0 +1,49 @@
+# Confederação Argentina
+capital = 1554
+set_research_slots = 2
+set_stability = 0.5
+set_war_support = 0.6
+set_convoys = 5
+recruit_character = AGX_fx_con
+set_variable = { Russian_Influence = 0 }
+set_variable = { Chinese_Influence = 0.1 }
+set_variable = { American_Influence = 0.1 }
+set_variable = { European_Influence = 0.05 }
+set_variable = { PDO_Influence = 0 }
+set_variable = { Sovereign_Influence = 0.5 }
+add_ideas = {
+	war_mobilization
+	low_conscription
+	medium_female_service
+	medium_academic
+	high_farming
+	medium_poverty
+	medium_industry
+	low_military
+	low_society
+}
+set_politics = {
+	ruling_party = conservative
+	elections_allowed = no
+}
+set_popularities = {
+	conservative = 64
+	libertarian_socialist = 6
+	market_liberal = 6
+	social_democrat = 6
+	communist = 6
+	authoritarian_democrat = 6
+	nationalist = 6
+}
+set_technology = {
+	infantry_weapons1 = 1
+	infantry_weapons2 = 1
+	motorised_infantry = 1
+	tech_support = 1
+	tech_engineers = 1
+	tech_recon = 1
+	tech_military_police = 1
+	gw_artillery = 1
+	basic_machine_tools = 1
+	fuel_silos = 1
+}

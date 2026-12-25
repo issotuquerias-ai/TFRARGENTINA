@@ -1,0 +1,105 @@
+# The Fire Rises: Argentina em Chamas 3.1
+# Submod nao oficial. Requer The Fire Rises e The Fire Redux.
+
+music = {
+	name = "agx_m_novo_mundo"
+	file = "agx_m_novo_mundo.ogg"
+	volume = 0.65
+}
+
+music = {
+	name = "agx_m_mundo"
+	file = "agx_m_mundo.ogg"
+	volume = 0.65
+}
+
+music = {
+	name = "agx_m_atlantico"
+	file = "agx_m_atlantico.ogg"
+	volume = 0.65
+}
+
+music = {
+	name = "agx_m_montanha"
+	file = "agx_m_montanha.ogg"
+	volume = 0.65
+}
+
+music = {
+	name = "agx_m_ase"
+	file = "agx_m_ase.ogg"
+	volume = 0.65
+}
+
+music = {
+	name = "agx_m_mundial"
+	file = "agx_m_mundial.ogg"
+	volume = 0.65
+}
+
+music = {
+	name = "agx_m_tango"
+	file = "agx_m_tango.ogg"
+	volume = 0.65
+}
+
+music = {
+	name = "agx_m_danubio"
+	file = "agx_m_danubio.ogg"
+	volume = 0.65
+}
+
+music = {
+	name = "agx_m_choque"
+	file = "agx_m_choque.ogg"
+	volume = 0.65
+}
+
+music = {
+	name = "agx_m_internacional"
+	file = "agx_m_internacional.ogg"
+	volume = 0.65
+}
+
+music = {
+	name = "agx_m_abril"
+	file = "agx_m_abril.ogg"
+	volume = 0.65
+}
+
+music = {
+	name = "agx_m_reino"
+	file = "agx_m_reino.ogg"
+	volume = 0.65
+}
+
+music = {
+	name = "agx_m_rejouissance"
+	file = "agx_m_rejouissance.ogg"
+	volume = 0.65
+}
+
+music = {
+	name = "agx_m_rosa"
+	file = "agx_m_rosa.ogg"
+	volume = 0.65
+}
+
+music = {
+	name = "agx_m_quarteis"
+	file = "agx_m_quarteis.ogg"
+	volume = 0.65
+}
+
+music = {
+	name = "agx_m_capricho"
+	file = "agx_m_capricho.ogg"
+	volume = 0.65
+}
+
+music = {
+	name = "agx_m_toccata"
+	file = "agx_m_toccata.ogg"
+	volume = 0.65
+}
+

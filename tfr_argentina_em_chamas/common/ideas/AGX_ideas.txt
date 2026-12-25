@@ -1,0 +1,1696 @@
+# The Fire Rises: Argentina em Chamas 3.1
+# Submod nao oficial. Requer The Fire Rises e The Fire Redux.
+
+ideas = {
+	country = {
+		AGXI_divida = {
+			picture = AGXI_divida
+			allowed = { OR = { original_tag = ARG original_tag = AGJ original_tag = AGR original_tag = AGN original_tag = AGC original_tag = AGP original_tag = AGL original_tag = AGQ original_tag = AGH original_tag = AGT original_tag = AGF } }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			modifier = {
+				consumer_goods_factor = 0.06
+				political_power_factor = -0.1
+				income_growth_factor = -0.05
+			}
+		}
+
+		AGXI_peso_doente = {
+			picture = AGXI_peso_doente
+			allowed = { OR = { original_tag = ARG original_tag = AGJ original_tag = AGR original_tag = AGN original_tag = AGC original_tag = AGP original_tag = AGL original_tag = AGQ original_tag = AGH original_tag = AGT original_tag = AGF } }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			modifier = {
+				stability_factor = -0.08
+				business_value_factor = -0.1
+				production_speed_buildings_factor = -0.08
+			}
+		}
+
+		AGXI_hospitais = {
+			picture = AGXI_hospitais
+			allowed = { OR = { original_tag = ARG original_tag = AGJ original_tag = AGR original_tag = AGN original_tag = AGC original_tag = AGP original_tag = AGL original_tag = AGQ original_tag = AGH original_tag = AGT original_tag = AGF } }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			modifier = {
+				stability_factor = -0.04
+				monthly_population = -0.1
+			}
+		}
+
+		AGXI_ferida_covid = {
+			picture = AGXI_ferida_covid
+			allowed = { OR = { original_tag = ARG original_tag = AGJ original_tag = AGR original_tag = AGN original_tag = AGC original_tag = AGP original_tag = AGL original_tag = AGQ original_tag = AGH original_tag = AGT original_tag = AGF } }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			modifier = {
+				production_speed_buildings_factor = -0.1
+				consumer_goods_factor = 0.04
+				stability_factor = -0.03
+			}
+		}
+
+		AGXI_programa_fmi = {
+			picture = AGXI_programa_fmi
+			allowed = { OR = { original_tag = ARG original_tag = AGJ original_tag = AGR original_tag = AGN original_tag = AGC original_tag = AGP original_tag = AGL original_tag = AGQ original_tag = AGH original_tag = AGT original_tag = AGF } }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			modifier = {
+				consumer_goods_factor = 0.03
+				political_power_factor = -0.05
+				income_growth_factor = 0.04
+			}
+		}
+
+		AGXI_incumprimento = {
+			picture = AGXI_incumprimento
+			allowed = { OR = { original_tag = ARG original_tag = AGJ original_tag = AGR original_tag = AGN original_tag = AGC original_tag = AGP original_tag = AGL original_tag = AGQ original_tag = AGH original_tag = AGT original_tag = AGF } }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			modifier = {
+				business_value_factor = -0.12
+				political_power_factor = 0.05
+				trade_opinion_factor = -0.1
+			}
+		}
+
+		AGXI_quarentena = {
+			picture = AGXI_quarentena
+			allowed = { OR = { original_tag = ARG original_tag = AGJ original_tag = AGR original_tag = AGN original_tag = AGC original_tag = AGP original_tag = AGL original_tag = AGQ original_tag = AGH original_tag = AGT original_tag = AGF } }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			modifier = {
+				stability_factor = 0.04
+				production_speed_buildings_factor = -0.15
+				industrial_capacity_factory = -0.08
+			}
+		}
+
+		AGXI_hospitais_reforcados = {
+			picture = AGXI_hospitais_reforcados
+			allowed = { OR = { original_tag = ARG original_tag = AGJ original_tag = AGR original_tag = AGN original_tag = AGC original_tag = AGP original_tag = AGL original_tag = AGQ original_tag = AGH original_tag = AGT original_tag = AGF } }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			modifier = {
+				stability_factor = 0.03
+				monthly_population = 0.05
+				society_development_monthly = 0.01
+			}
+		}
+
+		AGXI_recuperacao = {
+			picture = AGXI_recuperacao
+			allowed = { OR = { original_tag = ARG original_tag = AGJ original_tag = AGR original_tag = AGN original_tag = AGC original_tag = AGP original_tag = AGL original_tag = AGQ original_tag = AGH original_tag = AGT original_tag = AGF } }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			modifier = {
+				production_speed_buildings_factor = 0.08
+				consumer_goods_factor = -0.03
+				stability_factor = 0.03
+			}
+		}
+
+		AGXI_piqueteiros = {
+			picture = AGXI_piqueteiros
+			allowed = { OR = { original_tag = ARG original_tag = AGJ original_tag = AGR original_tag = AGN original_tag = AGC original_tag = AGP original_tag = AGL original_tag = AGQ original_tag = AGH original_tag = AGT original_tag = AGF } }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			modifier = {
+				stability_factor = -0.03
+				war_support_factor = 0.03
+				poverty_development_monthly = 0.01
+			}
+		}
+
+		AGXI_precos_cuidados = {
+			picture = AGXI_precos_cuidados
+			allowed = { OR = { original_tag = ARG original_tag = AGJ original_tag = AGR original_tag = AGN original_tag = AGC original_tag = AGP original_tag = AGL original_tag = AGQ original_tag = AGH original_tag = AGT original_tag = AGF } }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			modifier = {
+				consumer_goods_factor = -0.02
+				business_value_factor = -0.04
+			}
+		}
+
+		AGXI_cepo = {
+			picture = AGXI_cepo
+			allowed = { OR = { original_tag = ARG original_tag = AGJ original_tag = AGR original_tag = AGN original_tag = AGC original_tag = AGP original_tag = AGL original_tag = AGQ original_tag = AGH original_tag = AGT original_tag = AGF } }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			modifier = {
+				consumer_goods_factor = -0.03
+				trade_opinion_factor = -0.08
+				business_value_factor = -0.05
+			}
+		}
+
+		AGXI_liga_governadores = {
+			picture = AGXI_liga_governadores
+			allowed = { OR = { original_tag = ARG original_tag = AGJ original_tag = AGR original_tag = AGN original_tag = AGC original_tag = AGP original_tag = AGL original_tag = AGQ original_tag = AGH original_tag = AGT original_tag = AGF } }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			modifier = {
+				political_power_factor = 0.05
+				stability_factor = 0.03
+			}
+		}
+
+		AGXI_quarteis_inquietos = {
+			picture = AGXI_quarteis_inquietos
+			allowed = { OR = { original_tag = ARG original_tag = AGJ original_tag = AGR original_tag = AGN original_tag = AGC original_tag = AGP original_tag = AGL original_tag = AGQ original_tag = AGH original_tag = AGT original_tag = AGF } }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			modifier = {
+				army_org_factor = 0.04
+				stability_factor = -0.06
+			}
+		}
+
+		AGXI_pacto_moncloa = {
+			picture = AGXI_pacto_moncloa
+			allowed = { OR = { original_tag = ARG original_tag = AGJ original_tag = AGR original_tag = AGN original_tag = AGC original_tag = AGP original_tag = AGL original_tag = AGQ original_tag = AGH original_tag = AGT original_tag = AGF } }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			modifier = {
+				political_power_factor = 0.1
+				stability_factor = 0.05
+			}
+		}
+
+		AGXI_silos = {
+			picture = AGXI_silos
+			allowed = { OR = { original_tag = ARG original_tag = AGJ original_tag = AGR original_tag = AGN original_tag = AGC original_tag = AGP original_tag = AGL original_tag = AGQ original_tag = AGH original_tag = AGT original_tag = AGF } }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			modifier = {
+				trade_opinion_factor = 0.1
+				farming_development_monthly = 0.01
+			}
+		}
+
+		AGXI_belgrano_cargas = {
+			picture = AGXI_belgrano_cargas
+			allowed = { OR = { original_tag = ARG original_tag = AGJ original_tag = AGR original_tag = AGN original_tag = AGC original_tag = AGP original_tag = AGL original_tag = AGQ original_tag = AGH original_tag = AGT original_tag = AGF } }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			modifier = {
+				supply_consumption_factor = -0.05
+				production_speed_infrastructure_factor = 0.1
+			}
+		}
+
+		AGXI_arsat = {
+			picture = AGXI_arsat
+			allowed = { OR = { original_tag = ARG original_tag = AGJ original_tag = AGR original_tag = AGN original_tag = AGC original_tag = AGP original_tag = AGL original_tag = AGQ original_tag = AGH original_tag = AGT original_tag = AGF } }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			modifier = {
+				research_speed_factor = 0.04
+				encryption_factor = 0.05
+			}
+		}
+
+		AGXI_moeda_estavel = {
+			picture = AGXI_moeda_estavel
+			allowed = { OR = { original_tag = ARG original_tag = AGJ original_tag = AGR original_tag = AGN original_tag = AGC original_tag = AGP original_tag = AGL original_tag = AGQ original_tag = AGH original_tag = AGT original_tag = AGF } }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			modifier = {
+				stability_factor = 0.06
+				business_value_factor = 0.1
+				consumer_goods_factor = -0.03
+			}
+		}
+
+		AGXI_fondef = {
+			picture = AGXI_fondef
+			allowed = { OR = { original_tag = ARG original_tag = AGJ original_tag = AGR original_tag = AGN original_tag = AGC original_tag = AGP original_tag = AGL original_tag = AGQ original_tag = AGH original_tag = AGT original_tag = AGF } }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			modifier = {
+				industrial_capacity_factory = 0.05
+				consumer_goods_factor = 0.01
+			}
+		}
+
+		AGXI_tam2c = {
+			picture = AGXI_tam2c
+			allowed = { OR = { original_tag = ARG original_tag = AGJ original_tag = AGR original_tag = AGN original_tag = AGC original_tag = AGP original_tag = AGL original_tag = AGQ original_tag = AGH original_tag = AGT original_tag = AGF } }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			modifier = {
+				breakthrough_factor = 0.05
+				army_org_factor = 0.03
+			}
+		}
+
+		AGXI_cacas = {
+			picture = AGXI_cacas
+			allowed = { OR = { original_tag = ARG original_tag = AGJ original_tag = AGR original_tag = AGN original_tag = AGC original_tag = AGP original_tag = AGL original_tag = AGQ original_tag = AGH original_tag = AGT original_tag = AGF } }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			modifier = {
+				air_superiority_efficiency = 0.08
+				air_attack_factor = 0.05
+			}
+		}
+
+		AGXI_patrulha = {
+			picture = AGXI_patrulha
+			allowed = { OR = { original_tag = ARG original_tag = AGJ original_tag = AGR original_tag = AGN original_tag = AGC original_tag = AGP original_tag = AGL original_tag = AGQ original_tag = AGH original_tag = AGT original_tag = AGF } }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			modifier = {
+				navy_max_range_factor = 0.1
+				convoy_escort_efficiency = 0.05
+			}
+		}
+
+		AGXI_montanha = {
+			picture = AGXI_montanha
+			allowed = { OR = { original_tag = ARG original_tag = AGJ original_tag = AGR original_tag = AGN original_tag = AGC original_tag = AGP original_tag = AGL original_tag = AGQ original_tag = AGH original_tag = AGT original_tag = AGF } }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			modifier = {
+				army_core_defence_factor = 0.05
+				supply_consumption_factor = -0.03
+			}
+		}
+
+		AGXI_drones = {
+			picture = AGXI_drones
+			allowed = { OR = { original_tag = ARG original_tag = AGJ original_tag = AGR original_tag = AGN original_tag = AGC original_tag = AGP original_tag = AGL original_tag = AGQ original_tag = AGH original_tag = AGT original_tag = AGF } }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			modifier = {
+				recon_factor = 0.08
+				army_attack_factor = 0.03
+			}
+		}
+
+		AGXI_antartida = {
+			picture = AGXI_antartida
+			allowed = { OR = { original_tag = ARG original_tag = AGJ original_tag = AGR original_tag = AGN original_tag = AGC original_tag = AGP original_tag = AGL original_tag = AGQ original_tag = AGH original_tag = AGT original_tag = AGF } }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			modifier = {
+				navy_max_range_factor = 0.05
+				research_speed_factor = 0.02
+			}
+		}
+
+		AGXI_brics = {
+			picture = AGXI_brics
+			allowed = { OR = { original_tag = ARG original_tag = AGJ original_tag = AGR original_tag = AGN original_tag = AGC original_tag = AGP original_tag = AGL original_tag = AGQ original_tag = AGH original_tag = AGT original_tag = AGF } }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			modifier = {
+				trade_opinion_factor = 0.1
+				production_speed_industrial_complex_factor = 0.05
+			}
+		}
+
+		AGXI_ocde = {
+			picture = AGXI_ocde
+			allowed = { OR = { original_tag = ARG original_tag = AGJ original_tag = AGR original_tag = AGN original_tag = AGC original_tag = AGP original_tag = AGL original_tag = AGQ original_tag = AGH original_tag = AGT original_tag = AGF } }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			modifier = {
+				business_value_factor = 0.08
+				research_speed_factor = 0.03
+			}
+		}
+
+		AGXI_pampa_azul = {
+			picture = AGXI_pampa_azul
+			allowed = { OR = { original_tag = ARG original_tag = AGJ original_tag = AGR original_tag = AGN original_tag = AGC original_tag = AGP original_tag = AGL original_tag = AGQ original_tag = AGH original_tag = AGT original_tag = AGF } }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			modifier = {
+				navy_max_range_factor = 0.05
+				income_growth_factor = 0.03
+			}
+		}
+
+		AGXI_gov_pj = {
+			picture = AGXI_gov_pj
+			allowed = { OR = { original_tag = ARG original_tag = AGJ original_tag = AGR original_tag = AGN original_tag = AGC original_tag = AGP original_tag = AGL original_tag = AGQ original_tag = AGH original_tag = AGT original_tag = AGF } }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			modifier = {
+				stability_factor = 0.05
+				political_power_factor = 0.05
+				consumer_goods_factor = 0.02
+			}
+		}
+
+		AGXI_ypf = {
+			picture = AGXI_ypf
+			allowed = { OR = { original_tag = ARG original_tag = AGJ original_tag = AGR original_tag = AGN original_tag = AGC original_tag = AGP original_tag = AGL original_tag = AGQ original_tag = AGH original_tag = AGT original_tag = AGF } }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			modifier = {
+				local_resources_factor = 0.1
+				income_growth_factor = 0.03
+			}
+		}
+
+		AGXI_ypf_privada = {
+			picture = AGXI_ypf_privada
+			allowed = { OR = { original_tag = ARG original_tag = AGJ original_tag = AGR original_tag = AGN original_tag = AGC original_tag = AGP original_tag = AGL original_tag = AGQ original_tag = AGH original_tag = AGT original_tag = AGF } }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			modifier = {
+				local_resources_factor = 0.05
+				business_value_factor = 0.1
+			}
+		}
+
+		AGXI_cgt = {
+			picture = AGXI_cgt
+			allowed = { OR = { original_tag = ARG original_tag = AGJ original_tag = AGR original_tag = AGN original_tag = AGC original_tag = AGP original_tag = AGL original_tag = AGQ original_tag = AGH original_tag = AGT original_tag = AGF } }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			modifier = {
+				stability_factor = 0.04
+				industrial_capacity_factory = 0.04
+				business_value_factor = -0.04
+			}
+		}
+
+		AGXI_kirchnerismo = {
+			picture = AGXI_kirchnerismo
+			allowed = { OR = { original_tag = ARG original_tag = AGJ original_tag = AGR original_tag = AGN original_tag = AGC original_tag = AGP original_tag = AGL original_tag = AGQ original_tag = AGH original_tag = AGT original_tag = AGF } }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			modifier = {
+				political_power_factor = 0.12
+				stability_factor = -0.03
+			}
+		}
+
+		AGXI_renovacao = {
+			picture = AGXI_renovacao
+			allowed = { OR = { original_tag = ARG original_tag = AGJ original_tag = AGR original_tag = AGN original_tag = AGC original_tag = AGP original_tag = AGL original_tag = AGQ original_tag = AGH original_tag = AGT original_tag = AGF } }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			modifier = {
+				stability_factor = 0.05
+				trade_opinion_factor = 0.05
+			}
+		}
+
+		AGXI_reforma_justica = {
+			picture = AGXI_reforma_justica
+			allowed = { OR = { original_tag = ARG original_tag = AGJ original_tag = AGR original_tag = AGN original_tag = AGC original_tag = AGP original_tag = AGL original_tag = AGQ original_tag = AGH original_tag = AGT original_tag = AGF } }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			modifier = {
+				political_power_factor = 0.08
+				stability_factor = -0.02
+			}
+		}
+
+		AGXI_comunidade_organizada = {
+			picture = AGXI_comunidade_organizada
+			allowed = { OR = { original_tag = ARG original_tag = AGJ original_tag = AGR original_tag = AGN original_tag = AGC original_tag = AGP original_tag = AGL original_tag = AGQ original_tag = AGH original_tag = AGT original_tag = AGF } }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			modifier = {
+				stability_factor = 0.1
+				society_development_monthly = 0.02
+				industrial_capacity_factory = 0.05
+			}
+		}
+
+		AGXI_gov_jxc = {
+			picture = AGXI_gov_jxc
+			allowed = { OR = { original_tag = ARG original_tag = AGJ original_tag = AGR original_tag = AGN original_tag = AGC original_tag = AGP original_tag = AGL original_tag = AGQ original_tag = AGH original_tag = AGT original_tag = AGF } }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			modifier = {
+				political_power_factor = 0.05
+				business_value_factor = 0.05
+			}
+		}
+
+		AGXI_bandeira_rosario = {
+			picture = AGXI_bandeira_rosario
+			allowed = { OR = { original_tag = ARG original_tag = AGJ original_tag = AGR original_tag = AGN original_tag = AGC original_tag = AGP original_tag = AGL original_tag = AGQ original_tag = AGH original_tag = AGT original_tag = AGF } }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			modifier = {
+				stability_factor = 0.04
+				resistance_growth = -0.05
+			}
+		}
+
+		AGXI_boleta_unica = {
+			picture = AGXI_boleta_unica
+			allowed = { OR = { original_tag = ARG original_tag = AGJ original_tag = AGR original_tag = AGN original_tag = AGC original_tag = AGP original_tag = AGL original_tag = AGQ original_tag = AGH original_tag = AGT original_tag = AGF } }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			modifier = {
+				drift_defence_factor = 0.1
+				stability_factor = 0.02
+			}
+		}
+
+		AGXI_choque = {
+			picture = AGXI_choque
+			allowed = { OR = { original_tag = ARG original_tag = AGJ original_tag = AGR original_tag = AGN original_tag = AGC original_tag = AGP original_tag = AGL original_tag = AGQ original_tag = AGH original_tag = AGT original_tag = AGF } }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			modifier = {
+				consumer_goods_factor = -0.05
+				stability_factor = -0.04
+				income_growth_factor = 0.06
+			}
+		}
+
+		AGXI_consenso = {
+			picture = AGXI_consenso
+			allowed = { OR = { original_tag = ARG original_tag = AGJ original_tag = AGR original_tag = AGN original_tag = AGC original_tag = AGP original_tag = AGL original_tag = AGQ original_tag = AGH original_tag = AGT original_tag = AGF } }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			modifier = {
+				stability_factor = 0.08
+				political_power_factor = -0.05
+			}
+		}
+
+		AGXI_pais_normal = {
+			picture = AGXI_pais_normal
+			allowed = { OR = { original_tag = ARG original_tag = AGJ original_tag = AGR original_tag = AGN original_tag = AGC original_tag = AGP original_tag = AGL original_tag = AGQ original_tag = AGH original_tag = AGT original_tag = AGF } }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			modifier = {
+				stability_factor = 0.08
+				business_value_factor = 0.1
+				political_power_factor = 0.05
+			}
+		}
+
+		AGXI_gov_lla = {
+			picture = AGXI_gov_lla
+			allowed = { OR = { original_tag = ARG original_tag = AGJ original_tag = AGR original_tag = AGN original_tag = AGC original_tag = AGP original_tag = AGL original_tag = AGQ original_tag = AGH original_tag = AGT original_tag = AGF } }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			modifier = {
+				political_power_factor = 0.08
+				stability_factor = -0.03
+				business_value_factor = 0.1
+			}
+		}
+
+		AGXI_motosserra = {
+			picture = AGXI_motosserra
+			allowed = { OR = { original_tag = ARG original_tag = AGJ original_tag = AGR original_tag = AGN original_tag = AGC original_tag = AGP original_tag = AGL original_tag = AGQ original_tag = AGH original_tag = AGT original_tag = AGF } }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			modifier = {
+				consumer_goods_factor = -0.06
+				stability_factor = -0.06
+				production_speed_infrastructure_factor = -0.15
+			}
+		}
+
+		AGXI_rigi = {
+			picture = AGXI_rigi
+			allowed = { OR = { original_tag = ARG original_tag = AGJ original_tag = AGR original_tag = AGN original_tag = AGC original_tag = AGP original_tag = AGL original_tag = AGQ original_tag = AGH original_tag = AGT original_tag = AGF } }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			modifier = {
+				production_speed_industrial_complex_factor = 0.1
+				local_resources_factor = 0.08
+			}
+		}
+
+		AGXI_dolarizacao = {
+			picture = AGXI_dolarizacao
+			allowed = { OR = { original_tag = ARG original_tag = AGJ original_tag = AGR original_tag = AGN original_tag = AGC original_tag = AGP original_tag = AGL original_tag = AGQ original_tag = AGH original_tag = AGT original_tag = AGF } }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			modifier = {
+				business_value_factor = 0.12
+				stability_factor = 0.03
+				political_power_factor = -0.1
+			}
+		}
+
+		AGXI_bandas = {
+			picture = AGXI_bandas
+			allowed = { OR = { original_tag = ARG original_tag = AGJ original_tag = AGR original_tag = AGN original_tag = AGC original_tag = AGP original_tag = AGL original_tag = AGQ original_tag = AGH original_tag = AGT original_tag = AGF } }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			modifier = {
+				business_value_factor = 0.08
+				income_growth_factor = 0.04
+			}
+		}
+
+		AGXI_alberdi = {
+			picture = AGXI_alberdi
+			allowed = { OR = { original_tag = ARG original_tag = AGJ original_tag = AGR original_tag = AGN original_tag = AGC original_tag = AGP original_tag = AGL original_tag = AGQ original_tag = AGH original_tag = AGT original_tag = AGF } }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			modifier = {
+				business_value_factor = 0.15
+				income_growth_factor = 0.08
+				society_development_monthly = -0.01
+			}
+		}
+
+		AGXI_gov_fit = {
+			picture = AGXI_gov_fit
+			allowed = { OR = { original_tag = ARG original_tag = AGJ original_tag = AGR original_tag = AGN original_tag = AGC original_tag = AGP original_tag = AGL original_tag = AGQ original_tag = AGH original_tag = AGT original_tag = AGF } }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			modifier = {
+				political_power_factor = -0.05
+				war_support_factor = 0.05
+				business_value_factor = -0.15
+			}
+		}
+
+		AGXI_assembleia = {
+			picture = AGXI_assembleia
+			allowed = { OR = { original_tag = ARG original_tag = AGJ original_tag = AGR original_tag = AGN original_tag = AGC original_tag = AGP original_tag = AGL original_tag = AGQ original_tag = AGH original_tag = AGT original_tag = AGF } }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			modifier = {
+				political_power_factor = 0.1
+				stability_factor = -0.02
+			}
+		}
+
+		AGXI_fabricas_sem_patrao = {
+			picture = AGXI_fabricas_sem_patrao
+			allowed = { OR = { original_tag = ARG original_tag = AGJ original_tag = AGR original_tag = AGN original_tag = AGC original_tag = AGP original_tag = AGL original_tag = AGQ original_tag = AGH original_tag = AGT original_tag = AGF } }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			modifier = {
+				industrial_capacity_factory = 0.08
+				stability_factor = 0.03
+			}
+		}
+
+		AGXI_milicias = {
+			picture = AGXI_milicias
+			allowed = { OR = { original_tag = ARG original_tag = AGJ original_tag = AGR original_tag = AGN original_tag = AGC original_tag = AGP original_tag = AGL original_tag = AGQ original_tag = AGH original_tag = AGT original_tag = AGF } }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			modifier = {
+				conscription_factor = 0.1
+				stability_factor = -0.03
+			}
+		}
+
+		AGXI_frente_ampla = {
+			picture = AGXI_frente_ampla
+			allowed = { OR = { original_tag = ARG original_tag = AGJ original_tag = AGR original_tag = AGN original_tag = AGC original_tag = AGP original_tag = AGL original_tag = AGQ original_tag = AGH original_tag = AGT original_tag = AGF } }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			modifier = {
+				stability_factor = 0.08
+				political_power_factor = 0.05
+			}
+		}
+
+		AGXI_revolucao_permanente = {
+			picture = AGXI_revolucao_permanente
+			allowed = { OR = { original_tag = ARG original_tag = AGJ original_tag = AGR original_tag = AGN original_tag = AGC original_tag = AGP original_tag = AGL original_tag = AGQ original_tag = AGH original_tag = AGT original_tag = AGF } }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			modifier = {
+				war_support_factor = 0.1
+				justify_war_goal_time = -0.2
+				trade_opinion_factor = -0.15
+			}
+		}
+
+		AGXI_governo_trabalhadores = {
+			picture = AGXI_governo_trabalhadores
+			allowed = { OR = { original_tag = ARG original_tag = AGJ original_tag = AGR original_tag = AGN original_tag = AGC original_tag = AGP original_tag = AGL original_tag = AGQ original_tag = AGH original_tag = AGT original_tag = AGF } }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			modifier = {
+				stability_factor = 0.1
+				industrial_capacity_factory = 0.08
+				society_development_monthly = 0.02
+			}
+		}
+
+		AGXI_confederacao = {
+			picture = AGXI_confederacao
+			allowed = { OR = { original_tag = ARG original_tag = AGJ original_tag = AGR original_tag = AGN original_tag = AGC original_tag = AGP original_tag = AGL original_tag = AGQ original_tag = AGH original_tag = AGT original_tag = AGF } }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			modifier = {
+				stability_factor = 0.06
+				political_power_factor = 0.05
+				conscription_factor = 0.05
+			}
+		}
+
+		AGXI_capital_parana = {
+			picture = AGXI_capital_parana
+			allowed = { OR = { original_tag = ARG original_tag = AGJ original_tag = AGR original_tag = AGN original_tag = AGC original_tag = AGP original_tag = AGL original_tag = AGQ original_tag = AGH original_tag = AGT original_tag = AGF } }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			modifier = {
+				stability_factor = 0.04
+				production_speed_infrastructure_factor = 0.1
+			}
+		}
+
+		AGXI_pacto_federal = {
+			picture = AGXI_pacto_federal
+			allowed = { OR = { original_tag = ARG original_tag = AGJ original_tag = AGR original_tag = AGN original_tag = AGC original_tag = AGP original_tag = AGL original_tag = AGQ original_tag = AGH original_tag = AGT original_tag = AGF } }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			modifier = {
+				political_power_factor = 0.08
+				stability_factor = 0.05
+			}
+		}
+
+		AGXI_aduana = {
+			picture = AGXI_aduana
+			allowed = { OR = { original_tag = ARG original_tag = AGJ original_tag = AGR original_tag = AGN original_tag = AGC original_tag = AGP original_tag = AGL original_tag = AGQ original_tag = AGH original_tag = AGT original_tag = AGF } }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			modifier = {
+				income_growth_factor = 0.06
+				trade_opinion_factor = 0.05
+			}
+		}
+
+		AGXI_montonera = {
+			picture = AGXI_montonera
+			allowed = { OR = { original_tag = ARG original_tag = AGJ original_tag = AGR original_tag = AGN original_tag = AGC original_tag = AGP original_tag = AGL original_tag = AGQ original_tag = AGH original_tag = AGT original_tag = AGF } }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			modifier = {
+				army_speed_factor = 0.08
+				army_org_factor = 0.03
+			}
+		}
+
+		AGXI_povos = {
+			picture = AGXI_povos
+			allowed = { OR = { original_tag = ARG original_tag = AGJ original_tag = AGR original_tag = AGN original_tag = AGC original_tag = AGP original_tag = AGL original_tag = AGQ original_tag = AGH original_tag = AGT original_tag = AGF } }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			modifier = {
+				stability_factor = 0.05
+				society_development_monthly = 0.01
+			}
+		}
+
+		AGXI_suma_poder = {
+			picture = AGXI_suma_poder
+			allowed = { OR = { original_tag = ARG original_tag = AGJ original_tag = AGR original_tag = AGN original_tag = AGC original_tag = AGP original_tag = AGL original_tag = AGQ original_tag = AGH original_tag = AGT original_tag = AGF } }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			modifier = {
+				political_power_factor = 0.15
+				war_support_factor = 0.08
+				stability_factor = -0.03
+			}
+		}
+
+		AGXI_constituicao_federal = {
+			picture = AGXI_constituicao_federal
+			allowed = { OR = { original_tag = ARG original_tag = AGJ original_tag = AGR original_tag = AGN original_tag = AGC original_tag = AGP original_tag = AGL original_tag = AGQ original_tag = AGH original_tag = AGT original_tag = AGF } }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			modifier = {
+				stability_factor = 0.08
+				drift_defence_factor = 0.15
+			}
+		}
+
+		AGXI_uniao_federal = {
+			picture = AGXI_uniao_federal
+			allowed = { OR = { original_tag = ARG original_tag = AGJ original_tag = AGR original_tag = AGN original_tag = AGC original_tag = AGP original_tag = AGL original_tag = AGQ original_tag = AGH original_tag = AGT original_tag = AGF } }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			modifier = {
+				stability_factor = 0.12
+				political_power_factor = 0.1
+				income_growth_factor = 0.05
+			}
+		}
+
+		AGXI_provincias_unidas = {
+			picture = AGXI_provincias_unidas
+			allowed = { OR = { original_tag = ARG original_tag = AGJ original_tag = AGR original_tag = AGN original_tag = AGC original_tag = AGP original_tag = AGL original_tag = AGQ original_tag = AGH original_tag = AGT original_tag = AGF } }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			modifier = {
+				stability_factor = 0.08
+				conscription_factor = 0.1
+				trade_opinion_factor = 0.1
+				resistance_growth = -0.15
+			}
+		}
+
+		AGXI_g_constituicao = {
+			picture = AGXI_g_constituicao
+			allowed = { OR = { original_tag = ARG original_tag = AGJ original_tag = AGR original_tag = AGN original_tag = AGC original_tag = AGP original_tag = AGL original_tag = AGQ original_tag = AGH original_tag = AGT original_tag = AGF } }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			modifier = {
+				army_core_defence_factor = 0.1
+				stability_factor = 0.05
+			}
+		}
+
+		AGXI_g_ofensiva = {
+			picture = AGXI_g_ofensiva
+			allowed = { OR = { original_tag = ARG original_tag = AGJ original_tag = AGR original_tag = AGN original_tag = AGC original_tag = AGP original_tag = AGL original_tag = AGQ original_tag = AGH original_tag = AGT original_tag = AGF } }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			modifier = {
+				army_core_attack_factor = 0.1
+				army_speed_factor = 0.05
+			}
+		}
+
+		AGXI_nunca_mais = {
+			picture = AGXI_nunca_mais
+			allowed = { OR = { original_tag = ARG original_tag = AGJ original_tag = AGR original_tag = AGN original_tag = AGC original_tag = AGP original_tag = AGL original_tag = AGQ original_tag = AGH original_tag = AGT original_tag = AGF } }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			modifier = {
+				stability_factor = 0.12
+				drift_defence_factor = 0.2
+			}
+		}
+
+		AGXI_republica_refeita = {
+			picture = AGXI_republica_refeita
+			allowed = { OR = { original_tag = ARG original_tag = AGJ original_tag = AGR original_tag = AGN original_tag = AGC original_tag = AGP original_tag = AGL original_tag = AGQ original_tag = AGH original_tag = AGT original_tag = AGF } }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			modifier = {
+				stability_factor = 0.1
+				political_power_factor = 0.1
+			}
+		}
+
+		AGXI_g_movimento = {
+			picture = AGXI_g_movimento
+			allowed = { OR = { original_tag = ARG original_tag = AGJ original_tag = AGR original_tag = AGN original_tag = AGC original_tag = AGP original_tag = AGL original_tag = AGQ original_tag = AGH original_tag = AGT original_tag = AGF } }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			modifier = {
+				war_support_factor = 0.08
+				conscription_factor = 0.1
+			}
+		}
+
+		AGXI_g_tendencia = {
+			picture = AGXI_g_tendencia
+			allowed = { OR = { original_tag = ARG original_tag = AGJ original_tag = AGR original_tag = AGN original_tag = AGC original_tag = AGP original_tag = AGL original_tag = AGQ original_tag = AGH original_tag = AGT original_tag = AGF } }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			modifier = {
+				army_attack_factor = 0.05
+				army_morale_factor = 0.05
+			}
+		}
+
+		AGXI_g_ortodoxia = {
+			picture = AGXI_g_ortodoxia
+			allowed = { OR = { original_tag = ARG original_tag = AGJ original_tag = AGR original_tag = AGN original_tag = AGC original_tag = AGP original_tag = AGL original_tag = AGQ original_tag = AGH original_tag = AGT original_tag = AGF } }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			modifier = {
+				stability_factor = 0.06
+				army_org_factor = 0.04
+			}
+		}
+
+		AGXI_g_marcha = {
+			picture = AGXI_g_marcha
+			allowed = { OR = { original_tag = ARG original_tag = AGJ original_tag = AGR original_tag = AGN original_tag = AGC original_tag = AGP original_tag = AGL original_tag = AGQ original_tag = AGH original_tag = AGT original_tag = AGF } }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			modifier = {
+				army_core_attack_factor = 0.1
+				supply_consumption_factor = -0.05
+			}
+		}
+
+		AGXI_nova_argentina = {
+			picture = AGXI_nova_argentina
+			allowed = { OR = { original_tag = ARG original_tag = AGJ original_tag = AGR original_tag = AGN original_tag = AGC original_tag = AGP original_tag = AGL original_tag = AGQ original_tag = AGH original_tag = AGT original_tag = AGF } }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			modifier = {
+				stability_factor = 0.08
+				industrial_capacity_factory = 0.06
+			}
+		}
+
+		AGXI_g_comuna = {
+			picture = AGXI_g_comuna
+			allowed = { OR = { original_tag = ARG original_tag = AGJ original_tag = AGR original_tag = AGN original_tag = AGC original_tag = AGP original_tag = AGL original_tag = AGQ original_tag = AGH original_tag = AGT original_tag = AGF } }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			modifier = {
+				army_core_defence_factor = 0.1
+				war_support_factor = 0.08
+			}
+		}
+
+		AGXI_g_insurreicao = {
+			picture = AGXI_g_insurreicao
+			allowed = { OR = { original_tag = ARG original_tag = AGJ original_tag = AGR original_tag = AGN original_tag = AGC original_tag = AGP original_tag = AGL original_tag = AGQ original_tag = AGH original_tag = AGT original_tag = AGF } }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			modifier = {
+				army_core_attack_factor = 0.1
+				army_morale_factor = 0.05
+			}
+		}
+
+		AGXI_republica_operaria = {
+			picture = AGXI_republica_operaria
+			allowed = { OR = { original_tag = ARG original_tag = AGJ original_tag = AGR original_tag = AGN original_tag = AGC original_tag = AGP original_tag = AGL original_tag = AGQ original_tag = AGH original_tag = AGT original_tag = AGF } }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			modifier = {
+				industrial_capacity_factory = 0.08
+				stability_factor = 0.05
+			}
+		}
+
+		AGXI_g_junta = {
+			picture = AGXI_g_junta
+			allowed = { OR = { original_tag = ARG original_tag = AGJ original_tag = AGR original_tag = AGN original_tag = AGC original_tag = AGP original_tag = AGL original_tag = AGQ original_tag = AGH original_tag = AGT original_tag = AGF } }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			modifier = {
+				army_org_factor = 0.06
+				stability_factor = -0.05
+				planning_speed = 0.1
+			}
+		}
+
+		AGXI_g_carapintadas = {
+			picture = AGXI_g_carapintadas
+			allowed = { OR = { original_tag = ARG original_tag = AGJ original_tag = AGR original_tag = AGN original_tag = AGC original_tag = AGP original_tag = AGL original_tag = AGQ original_tag = AGH original_tag = AGT original_tag = AGF } }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			modifier = {
+				special_forces_attack_factor = 0.12
+				army_attack_factor = 0.03
+			}
+		}
+
+		AGXI_g_guerra_total = {
+			picture = AGXI_g_guerra_total
+			allowed = { OR = { original_tag = ARG original_tag = AGJ original_tag = AGR original_tag = AGN original_tag = AGC original_tag = AGP original_tag = AGL original_tag = AGQ original_tag = AGH original_tag = AGT original_tag = AGF } }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			modifier = {
+				army_core_attack_factor = 0.12
+				stability_factor = -0.05
+			}
+		}
+
+		AGXI_processo = {
+			picture = AGXI_processo
+			allowed = { OR = { original_tag = ARG original_tag = AGJ original_tag = AGR original_tag = AGN original_tag = AGC original_tag = AGP original_tag = AGL original_tag = AGQ original_tag = AGH original_tag = AGT original_tag = AGF } }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			modifier = {
+				political_power_factor = 0.1
+				stability_factor = -0.06
+				drift_defence_factor = 0.1
+			}
+		}
+
+		AGXI_lencos_brancos = {
+			picture = AGXI_lencos_brancos
+			allowed = { OR = { original_tag = ARG original_tag = AGJ original_tag = AGR original_tag = AGN original_tag = AGC original_tag = AGP original_tag = AGL original_tag = AGQ original_tag = AGH original_tag = AGT original_tag = AGF } }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			modifier = {
+				political_power_factor = -0.1
+				stability_factor = -0.02
+			}
+		}
+
+		AGXI_transicao = {
+			picture = AGXI_transicao
+			allowed = { OR = { original_tag = ARG original_tag = AGJ original_tag = AGR original_tag = AGN original_tag = AGC original_tag = AGP original_tag = AGL original_tag = AGQ original_tag = AGH original_tag = AGT original_tag = AGF } }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			modifier = {
+				stability_factor = 0.05
+				political_power_factor = 0.05
+			}
+		}
+
+		AGXI_paz_cemiterio = {
+			picture = AGXI_paz_cemiterio
+			allowed = { OR = { original_tag = ARG original_tag = AGJ original_tag = AGR original_tag = AGN original_tag = AGC original_tag = AGP original_tag = AGL original_tag = AGQ original_tag = AGH original_tag = AGT original_tag = AGF } }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			modifier = {
+				stability_factor = 0.06
+				war_support_factor = -0.1
+				research_speed_factor = -0.05
+			}
+		}
+
+		AGXI_g_cuyo = {
+			picture = AGXI_g_cuyo
+			allowed = { OR = { original_tag = ARG original_tag = AGJ original_tag = AGR original_tag = AGN original_tag = AGC original_tag = AGP original_tag = AGL original_tag = AGQ original_tag = AGH original_tag = AGT original_tag = AGF } }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			modifier = {
+				army_core_defence_factor = 0.08
+				business_value_factor = 0.08
+			}
+		}
+
+		AGXI_g_uspallata = {
+			picture = AGXI_g_uspallata
+			allowed = { OR = { original_tag = ARG original_tag = AGJ original_tag = AGR original_tag = AGN original_tag = AGC original_tag = AGP original_tag = AGL original_tag = AGQ original_tag = AGH original_tag = AGT original_tag = AGF } }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			modifier = {
+				army_core_defence_factor = 0.12
+				supply_consumption_factor = -0.05
+			}
+		}
+
+		AGXI_republica_andina = {
+			picture = AGXI_republica_andina
+			allowed = { OR = { original_tag = ARG original_tag = AGJ original_tag = AGR original_tag = AGN original_tag = AGC original_tag = AGP original_tag = AGL original_tag = AGQ original_tag = AGH original_tag = AGT original_tag = AGF } }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			modifier = {
+				stability_factor = 0.08
+				business_value_factor = 0.08
+			}
+		}
+
+		AGXI_suica_andes = {
+			picture = AGXI_suica_andes
+			allowed = { OR = { original_tag = ARG original_tag = AGJ original_tag = AGR original_tag = AGN original_tag = AGC original_tag = AGP original_tag = AGL original_tag = AGQ original_tag = AGH original_tag = AGT original_tag = AGF } }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			modifier = {
+				stability_factor = 0.1
+				business_value_factor = 0.12
+				political_power_factor = 0.05
+			}
+		}
+
+		AGXI_g_patagonia = {
+			picture = AGXI_g_patagonia
+			allowed = { OR = { original_tag = ARG original_tag = AGJ original_tag = AGR original_tag = AGN original_tag = AGC original_tag = AGP original_tag = AGL original_tag = AGQ original_tag = AGH original_tag = AGT original_tag = AGF } }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			modifier = {
+				local_resources_factor = 0.1
+				army_core_defence_factor = 0.06
+			}
+		}
+
+		AGXI_g_plurinacional = {
+			picture = AGXI_g_plurinacional
+			allowed = { OR = { original_tag = ARG original_tag = AGJ original_tag = AGR original_tag = AGN original_tag = AGC original_tag = AGP original_tag = AGL original_tag = AGQ original_tag = AGH original_tag = AGT original_tag = AGF } }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			modifier = {
+				stability_factor = 0.06
+				conscription_factor = 0.05
+			}
+		}
+
+		AGXI_g_general_inverno = {
+			picture = AGXI_g_general_inverno
+			allowed = { OR = { original_tag = ARG original_tag = AGJ original_tag = AGR original_tag = AGN original_tag = AGC original_tag = AGP original_tag = AGL original_tag = AGQ original_tag = AGH original_tag = AGT original_tag = AGF } }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			modifier = {
+				army_core_defence_factor = 0.12
+				army_speed_factor = 0.03
+			}
+		}
+
+		AGXI_republica_sul = {
+			picture = AGXI_republica_sul
+			allowed = { OR = { original_tag = ARG original_tag = AGJ original_tag = AGR original_tag = AGN original_tag = AGC original_tag = AGP original_tag = AGL original_tag = AGQ original_tag = AGH original_tag = AGT original_tag = AGF } }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			modifier = {
+				stability_factor = 0.08
+				local_resources_factor = 0.08
+			}
+		}
+
+		AGXI_pais_austral = {
+			picture = AGXI_pais_austral
+			allowed = { OR = { original_tag = ARG original_tag = AGJ original_tag = AGR original_tag = AGN original_tag = AGC original_tag = AGP original_tag = AGL original_tag = AGQ original_tag = AGH original_tag = AGT original_tag = AGF } }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			modifier = {
+				stability_factor = 0.1
+				income_growth_factor = 0.08
+				local_resources_factor = 0.1
+			}
+		}
+
+		AGXI_g_federais = {
+			picture = AGXI_g_federais
+			allowed = { OR = { original_tag = ARG original_tag = AGJ original_tag = AGR original_tag = AGN original_tag = AGC original_tag = AGP original_tag = AGL original_tag = AGQ original_tag = AGH original_tag = AGT original_tag = AGF } }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			modifier = {
+				army_speed_factor = 0.06
+				war_support_factor = 0.08
+				conscription_factor = 0.05
+			}
+		}
+
+		AGXI_g_ibera = {
+			picture = AGXI_g_ibera
+			allowed = { OR = { original_tag = ARG original_tag = AGJ original_tag = AGR original_tag = AGN original_tag = AGC original_tag = AGP original_tag = AGL original_tag = AGQ original_tag = AGH original_tag = AGT original_tag = AGF } }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			modifier = {
+				army_core_defence_factor = 0.12
+				recon_factor = 0.05
+			}
+		}
+
+		AGXI_g_pronunciamento = {
+			picture = AGXI_g_pronunciamento
+			allowed = { OR = { original_tag = ARG original_tag = AGJ original_tag = AGR original_tag = AGN original_tag = AGC original_tag = AGP original_tag = AGL original_tag = AGQ original_tag = AGH original_tag = AGT original_tag = AGF } }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			modifier = {
+				army_core_attack_factor = 0.1
+				political_power_factor = 0.05
+			}
+		}
+
+		AGXI_g_puna = {
+			picture = AGXI_g_puna
+			allowed = { OR = { original_tag = ARG original_tag = AGJ original_tag = AGR original_tag = AGN original_tag = AGC original_tag = AGP original_tag = AGL original_tag = AGQ original_tag = AGH original_tag = AGT original_tag = AGF } }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			modifier = {
+				army_core_defence_factor = 0.1
+				supply_consumption_factor = -0.05
+			}
+		}
+
+		AGXI_g_exodo = {
+			picture = AGXI_g_exodo
+			allowed = { OR = { original_tag = ARG original_tag = AGJ original_tag = AGR original_tag = AGN original_tag = AGC original_tag = AGP original_tag = AGL original_tag = AGQ original_tag = AGH original_tag = AGT original_tag = AGF } }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			modifier = {
+				army_core_defence_factor = 0.1
+				army_morale_factor = 0.05
+			}
+		}
+
+		AGXI_plurinacional = {
+			picture = AGXI_plurinacional
+			allowed = { OR = { original_tag = ARG original_tag = AGJ original_tag = AGR original_tag = AGN original_tag = AGC original_tag = AGP original_tag = AGL original_tag = AGQ original_tag = AGH original_tag = AGT original_tag = AGF } }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			modifier = {
+				stability_factor = 0.08
+				society_development_monthly = 0.02
+			}
+		}
+
+		AGXI_bom_viver = {
+			picture = AGXI_bom_viver
+			allowed = { OR = { original_tag = ARG original_tag = AGJ original_tag = AGR original_tag = AGN original_tag = AGC original_tag = AGP original_tag = AGL original_tag = AGQ original_tag = AGH original_tag = AGT original_tag = AGF } }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			modifier = {
+				stability_factor = 0.12
+				society_development_monthly = 0.02
+				consumer_goods_factor = 0.02
+			}
+		}
+
+		AGXI_g_chaco = {
+			picture = AGXI_g_chaco
+			allowed = { OR = { original_tag = ARG original_tag = AGJ original_tag = AGR original_tag = AGN original_tag = AGC original_tag = AGP original_tag = AGL original_tag = AGQ original_tag = AGH original_tag = AGT original_tag = AGF } }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			modifier = {
+				army_core_defence_factor = 0.1
+				recon_factor = 0.05
+			}
+		}
+
+		AGXI_g_contrabando = {
+			picture = AGXI_g_contrabando
+			allowed = { OR = { original_tag = ARG original_tag = AGJ original_tag = AGR original_tag = AGN original_tag = AGC original_tag = AGP original_tag = AGL original_tag = AGQ original_tag = AGH original_tag = AGT original_tag = AGF } }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			modifier = {
+				income_growth_factor = 0.06
+				stability_factor = -0.03
+				supply_consumption_factor = -0.05
+			}
+		}
+
+		AGXI_g_quarenta_e_oito = {
+			picture = AGXI_g_quarenta_e_oito
+			allowed = { OR = { original_tag = ARG original_tag = AGJ original_tag = AGR original_tag = AGN original_tag = AGC original_tag = AGP original_tag = AGL original_tag = AGQ original_tag = AGH original_tag = AGT original_tag = AGF } }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			modifier = {
+				army_core_attack_factor = 0.08
+				army_core_defence_factor = 0.05
+			}
+		}
+
+		AGXI_norte_grande = {
+			picture = AGXI_norte_grande
+			allowed = { OR = { original_tag = ARG original_tag = AGJ original_tag = AGR original_tag = AGN original_tag = AGC original_tag = AGP original_tag = AGL original_tag = AGQ original_tag = AGH original_tag = AGT original_tag = AGF } }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			modifier = {
+				stability_factor = 0.08
+				farming_development_monthly = 0.02
+			}
+		}
+
+		AGXI_pais_do_mato = {
+			picture = AGXI_pais_do_mato
+			allowed = { OR = { original_tag = ARG original_tag = AGJ original_tag = AGR original_tag = AGN original_tag = AGC original_tag = AGP original_tag = AGL original_tag = AGQ original_tag = AGH original_tag = AGT original_tag = AGF } }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			modifier = {
+				stability_factor = 0.1
+				society_development_monthly = 0.02
+				farming_development_monthly = 0.01
+			}
+		}
+
+		AGXI_campeoes = {
+			picture = AGXI_campeoes
+			allowed = { OR = { original_tag = ARG original_tag = AGJ original_tag = AGR original_tag = AGN original_tag = AGC original_tag = AGP original_tag = AGL original_tag = AGQ original_tag = AGH original_tag = AGT original_tag = AGF } }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			modifier = {
+				stability_factor = 0.1
+				war_support_factor = 0.03
+				political_power_factor = 0.1
+			}
+		}
+
+		AGXI_seca = {
+			picture = AGXI_seca
+			allowed = { OR = { original_tag = ARG original_tag = AGJ original_tag = AGR original_tag = AGN original_tag = AGC original_tag = AGP original_tag = AGL original_tag = AGQ original_tag = AGH original_tag = AGT original_tag = AGF } }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			modifier = {
+				farming_development_monthly = -0.01
+				consumer_goods_factor = 0.03
+				income_growth_factor = -0.05
+			}
+		}
+
+		AGXI_cercada = {
+			picture = AGXI_cercada
+			allowed = { OR = { original_tag = ARG original_tag = AGJ original_tag = AGR original_tag = AGN original_tag = AGC original_tag = AGP original_tag = AGL original_tag = AGQ original_tag = AGH original_tag = AGT original_tag = AGF } }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			modifier = {
+				army_core_defence_factor = 0.05
+				conscription_factor = 0.1
+				stability_factor = -0.05
+			}
+		}
+
+		AGXI_swap_china = {
+			picture = AGXI_swap_china
+			allowed = { OR = { original_tag = ARG original_tag = AGJ original_tag = AGR original_tag = AGN original_tag = AGC original_tag = AGP original_tag = AGL original_tag = AGQ original_tag = AGH original_tag = AGT original_tag = AGF } }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			modifier = {
+				trade_opinion_factor = 0.05
+				income_growth_factor = 0.03
+			}
+		}
+
+		AGXI_g_tacuara = {
+			picture = AGXI_g_tacuara
+			allowed = { OR = { original_tag = ARG original_tag = AGJ original_tag = AGR original_tag = AGN original_tag = AGC original_tag = AGP original_tag = AGL original_tag = AGQ original_tag = AGH original_tag = AGT original_tag = AGF } }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			modifier = {
+				army_attack_factor = 0.06
+				stability_factor = -0.08
+				war_support_factor = 0.08
+			}
+		}
+
+		AGXI_g_mnrt = {
+			picture = AGXI_g_mnrt
+			allowed = { OR = { original_tag = ARG original_tag = AGJ original_tag = AGR original_tag = AGN original_tag = AGC original_tag = AGP original_tag = AGL original_tag = AGQ original_tag = AGH original_tag = AGT original_tag = AGF } }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			modifier = {
+				stability_factor = 0.04
+				conscription_factor = 0.05
+			}
+		}
+
+		AGXI_g_guardia = {
+			picture = AGXI_g_guardia
+			allowed = { OR = { original_tag = ARG original_tag = AGJ original_tag = AGR original_tag = AGN original_tag = AGC original_tag = AGP original_tag = AGL original_tag = AGQ original_tag = AGH original_tag = AGT original_tag = AGF } }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			modifier = {
+				army_core_attack_factor = 0.1
+				stability_factor = -0.06
+			}
+		}
+
+		AGXI_g_ordem_nova = {
+			picture = AGXI_g_ordem_nova
+			allowed = { OR = { original_tag = ARG original_tag = AGJ original_tag = AGR original_tag = AGN original_tag = AGC original_tag = AGP original_tag = AGL original_tag = AGQ original_tag = AGH original_tag = AGT original_tag = AGF } }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			modifier = {
+				political_power_factor = 0.05
+				stability_factor = -0.1
+				trade_opinion_factor = -0.4
+				research_speed_factor = -0.1
+			}
+		}
+
+		AGXI_g_ruina = {
+			picture = AGXI_g_ruina
+			allowed = { OR = { original_tag = ARG original_tag = AGJ original_tag = AGR original_tag = AGN original_tag = AGC original_tag = AGP original_tag = AGL original_tag = AGQ original_tag = AGH original_tag = AGT original_tag = AGF } }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			modifier = {
+				stability_factor = -0.06
+				business_value_factor = -0.15
+				research_speed_factor = -0.08
+			}
+		}
+
+		AGXI_g_fora = {
+			picture = AGXI_g_fora
+			allowed = { OR = { original_tag = ARG original_tag = AGJ original_tag = AGR original_tag = AGN original_tag = AGC original_tag = AGP original_tag = AGL original_tag = AGQ original_tag = AGH original_tag = AGT original_tag = AGF } }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			modifier = {
+				war_support_factor = 0.08
+				army_morale_factor = 0.05
+			}
+		}
+
+		AGXI_g_plataforma = {
+			picture = AGXI_g_plataforma
+			allowed = { OR = { original_tag = ARG original_tag = AGJ original_tag = AGR original_tag = AGN original_tag = AGC original_tag = AGP original_tag = AGL original_tag = AGQ original_tag = AGH original_tag = AGT original_tag = AGF } }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			modifier = {
+				army_org_factor = 0.06
+				planning_speed = 0.1
+			}
+		}
+
+		AGXI_g_sintese = {
+			picture = AGXI_g_sintese
+			allowed = { OR = { original_tag = ARG original_tag = AGJ original_tag = AGR original_tag = AGN original_tag = AGC original_tag = AGP original_tag = AGL original_tag = AGQ original_tag = AGH original_tag = AGT original_tag = AGF } }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			modifier = {
+				stability_factor = 0.06
+				army_morale_factor = 0.04
+			}
+		}
+
+		AGXI_g_livre = {
+			picture = AGXI_g_livre
+			allowed = { OR = { original_tag = ARG original_tag = AGJ original_tag = AGR original_tag = AGN original_tag = AGC original_tag = AGP original_tag = AGL original_tag = AGQ original_tag = AGH original_tag = AGT original_tag = AGF } }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			modifier = {
+				stability_factor = 0.06
+				political_power_factor = -0.1
+				society_development_monthly = 0.02
+			}
+		}
+
+		AGXI_g_anarquia = {
+			picture = AGXI_g_anarquia
+			allowed = { OR = { original_tag = ARG original_tag = AGJ original_tag = AGR original_tag = AGN original_tag = AGC original_tag = AGP original_tag = AGL original_tag = AGQ original_tag = AGH original_tag = AGT original_tag = AGF } }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			modifier = {
+				stability_factor = 0.12
+				society_development_monthly = 0.03
+				industrial_capacity_factory = 0.04
+			}
+		}
+
+		AGXI_pais_em_choque = {
+			picture = AGXI_pais_em_choque
+			allowed = { OR = { original_tag = ARG original_tag = AGJ original_tag = AGR original_tag = AGN original_tag = AGC original_tag = AGP original_tag = AGL original_tag = AGQ original_tag = AGH original_tag = AGT original_tag = AGF } }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			modifier = {
+				stability_factor = -0.05
+				war_support_factor = 0.04
+				political_power_factor = -0.05
+			}
+		}
+
+		AGXI_investigacao = {
+			picture = AGXI_investigacao
+			allowed = { OR = { original_tag = ARG original_tag = AGJ original_tag = AGR original_tag = AGN original_tag = AGC original_tag = AGP original_tag = AGL original_tag = AGQ original_tag = AGH original_tag = AGT original_tag = AGF } }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			modifier = {
+				stability_factor = 0.02
+				drift_defence_factor = 0.1
+			}
+		}
+
+		AGXI_gov_forte = {
+			picture = AGXI_gov_forte
+			allowed = { OR = { original_tag = ARG original_tag = AGJ original_tag = AGR original_tag = AGN original_tag = AGC original_tag = AGP original_tag = AGL original_tag = AGQ original_tag = AGH original_tag = AGT original_tag = AGF } }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			modifier = {
+				political_power_factor = 0.12
+				stability_factor = 0.04
+			}
+		}
+
+		AGXI_gov_fraco = {
+			picture = AGXI_gov_fraco
+			allowed = { OR = { original_tag = ARG original_tag = AGJ original_tag = AGR original_tag = AGN original_tag = AGC original_tag = AGP original_tag = AGL original_tag = AGQ original_tag = AGH original_tag = AGT original_tag = AGF } }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			modifier = {
+				political_power_factor = -0.15
+				stability_factor = -0.05
+			}
+		}
+
+		AGXI_rua_ao_rubro = {
+			picture = AGXI_rua_ao_rubro
+			allowed = { OR = { original_tag = ARG original_tag = AGJ original_tag = AGR original_tag = AGN original_tag = AGC original_tag = AGP original_tag = AGL original_tag = AGQ original_tag = AGH original_tag = AGT original_tag = AGF } }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			modifier = {
+				stability_factor = -0.08
+				production_speed_buildings_factor = -0.08
+				consumer_goods_factor = 0.02
+			}
+		}
+
+		AGXI_leg_alta = {
+			picture = AGXI_leg_alta
+			allowed = { OR = { original_tag = ARG original_tag = AGJ original_tag = AGR original_tag = AGN original_tag = AGC original_tag = AGP original_tag = AGL original_tag = AGQ original_tag = AGH original_tag = AGT original_tag = AGF } }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			modifier = {
+				conscription_factor = 0.1
+				army_morale_factor = 0.08
+				stability_factor = 0.05
+			}
+		}
+
+		AGXI_leg_baixa = {
+			picture = AGXI_leg_baixa
+			allowed = { OR = { original_tag = ARG original_tag = AGJ original_tag = AGR original_tag = AGN original_tag = AGC original_tag = AGP original_tag = AGL original_tag = AGQ original_tag = AGH original_tag = AGT original_tag = AGF } }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			modifier = {
+				conscription_factor = -0.12
+				army_org_factor = -0.05
+				stability_factor = -0.06
+			}
+		}
+
+		AGXI_mil_arg = {
+			picture = AGXI_mil_arg
+			allowed = { OR = { original_tag = ARG original_tag = AGJ original_tag = AGR original_tag = AGN original_tag = AGC original_tag = AGP original_tag = AGL original_tag = AGQ original_tag = AGH original_tag = AGT original_tag = AGF } }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			modifier = {
+				army_core_defence_factor = 0.06
+				army_morale_factor = 0.04
+			}
+		}
+
+		AGXI_eco_arg = {
+			picture = AGXI_eco_arg
+			allowed = { OR = { original_tag = ARG original_tag = AGJ original_tag = AGR original_tag = AGN original_tag = AGC original_tag = AGP original_tag = AGL original_tag = AGQ original_tag = AGH original_tag = AGT original_tag = AGF } }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			modifier = {
+				consumer_goods_factor = -0.03
+				production_speed_buildings_factor = 0.08
+			}
+		}
+
+		AGXI_mil_pj = {
+			picture = AGXI_mil_pj
+			allowed = { OR = { original_tag = ARG original_tag = AGJ original_tag = AGR original_tag = AGN original_tag = AGC original_tag = AGP original_tag = AGL original_tag = AGQ original_tag = AGH original_tag = AGT original_tag = AGF } }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			modifier = {
+				army_org_factor = 0.04
+				army_core_attack_factor = 0.05
+			}
+		}
+
+		AGXI_eco_pj = {
+			picture = AGXI_eco_pj
+			allowed = { OR = { original_tag = ARG original_tag = AGJ original_tag = AGR original_tag = AGN original_tag = AGC original_tag = AGP original_tag = AGL original_tag = AGQ original_tag = AGH original_tag = AGT original_tag = AGF } }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			modifier = {
+				consumer_goods_factor = -0.03
+				production_speed_buildings_factor = 0.08
+			}
+		}
+
+		AGXI_mil_ros = {
+			picture = AGXI_mil_ros
+			allowed = { OR = { original_tag = ARG original_tag = AGJ original_tag = AGR original_tag = AGN original_tag = AGC original_tag = AGP original_tag = AGL original_tag = AGQ original_tag = AGH original_tag = AGT original_tag = AGF } }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			modifier = {
+				conscription_factor = 0.08
+				army_org_factor = 0.03
+			}
+		}
+
+		AGXI_eco_ros = {
+			picture = AGXI_eco_ros
+			allowed = { OR = { original_tag = ARG original_tag = AGJ original_tag = AGR original_tag = AGN original_tag = AGC original_tag = AGP original_tag = AGL original_tag = AGQ original_tag = AGH original_tag = AGT original_tag = AGF } }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			modifier = {
+				consumer_goods_factor = -0.03
+				production_speed_buildings_factor = 0.08
+			}
+		}
+
+		AGXI_mil_jun = {
+			picture = AGXI_mil_jun
+			allowed = { OR = { original_tag = ARG original_tag = AGJ original_tag = AGR original_tag = AGN original_tag = AGC original_tag = AGP original_tag = AGL original_tag = AGQ original_tag = AGH original_tag = AGT original_tag = AGF } }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			modifier = {
+				army_core_defence_factor = 0.06
+				army_morale_factor = 0.04
+			}
+		}
+
+		AGXI_eco_jun = {
+			picture = AGXI_eco_jun
+			allowed = { OR = { original_tag = ARG original_tag = AGJ original_tag = AGR original_tag = AGN original_tag = AGC original_tag = AGP original_tag = AGL original_tag = AGQ original_tag = AGH original_tag = AGT original_tag = AGF } }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			modifier = {
+				consumer_goods_factor = -0.03
+				production_speed_buildings_factor = 0.08
+			}
+		}
+
+		AGXI_mil_cuy = {
+			picture = AGXI_mil_cuy
+			allowed = { OR = { original_tag = ARG original_tag = AGJ original_tag = AGR original_tag = AGN original_tag = AGC original_tag = AGP original_tag = AGL original_tag = AGQ original_tag = AGH original_tag = AGT original_tag = AGF } }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			modifier = {
+				army_org_factor = 0.04
+				army_core_attack_factor = 0.05
+			}
+		}
+
+		AGXI_eco_cuy = {
+			picture = AGXI_eco_cuy
+			allowed = { OR = { original_tag = ARG original_tag = AGJ original_tag = AGR original_tag = AGN original_tag = AGC original_tag = AGP original_tag = AGL original_tag = AGQ original_tag = AGH original_tag = AGT original_tag = AGF } }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			modifier = {
+				consumer_goods_factor = -0.03
+				production_speed_buildings_factor = 0.08
+			}
+		}
+
+		AGXI_mil_pat = {
+			picture = AGXI_mil_pat
+			allowed = { OR = { original_tag = ARG original_tag = AGJ original_tag = AGR original_tag = AGN original_tag = AGC original_tag = AGP original_tag = AGL original_tag = AGQ original_tag = AGH original_tag = AGT original_tag = AGF } }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			modifier = {
+				conscription_factor = 0.08
+				army_org_factor = 0.03
+			}
+		}
+
+		AGXI_eco_pat = {
+			picture = AGXI_eco_pat
+			allowed = { OR = { original_tag = ARG original_tag = AGJ original_tag = AGR original_tag = AGN original_tag = AGC original_tag = AGP original_tag = AGL original_tag = AGQ original_tag = AGH original_tag = AGT original_tag = AGF } }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			modifier = {
+				consumer_goods_factor = -0.03
+				production_speed_buildings_factor = 0.08
+			}
+		}
+
+		AGXI_mil_con = {
+			picture = AGXI_mil_con
+			allowed = { OR = { original_tag = ARG original_tag = AGJ original_tag = AGR original_tag = AGN original_tag = AGC original_tag = AGP original_tag = AGL original_tag = AGQ original_tag = AGH original_tag = AGT original_tag = AGF } }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			modifier = {
+				army_core_defence_factor = 0.06
+				army_morale_factor = 0.04
+			}
+		}
+
+		AGXI_eco_con = {
+			picture = AGXI_eco_con
+			allowed = { OR = { original_tag = ARG original_tag = AGJ original_tag = AGR original_tag = AGN original_tag = AGC original_tag = AGP original_tag = AGL original_tag = AGQ original_tag = AGH original_tag = AGT original_tag = AGF } }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			modifier = {
+				consumer_goods_factor = -0.03
+				production_speed_buildings_factor = 0.08
+			}
+		}
+
+		AGXI_mil_nor = {
+			picture = AGXI_mil_nor
+			allowed = { OR = { original_tag = ARG original_tag = AGJ original_tag = AGR original_tag = AGN original_tag = AGC original_tag = AGP original_tag = AGL original_tag = AGQ original_tag = AGH original_tag = AGT original_tag = AGF } }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			modifier = {
+				army_org_factor = 0.04
+				army_core_attack_factor = 0.05
+			}
+		}
+
+		AGXI_eco_nor = {
+			picture = AGXI_eco_nor
+			allowed = { OR = { original_tag = ARG original_tag = AGJ original_tag = AGR original_tag = AGN original_tag = AGC original_tag = AGP original_tag = AGL original_tag = AGQ original_tag = AGH original_tag = AGT original_tag = AGF } }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			modifier = {
+				consumer_goods_factor = -0.03
+				production_speed_buildings_factor = 0.08
+			}
+		}
+
+		AGXI_mil_cha = {
+			picture = AGXI_mil_cha
+			allowed = { OR = { original_tag = ARG original_tag = AGJ original_tag = AGR original_tag = AGN original_tag = AGC original_tag = AGP original_tag = AGL original_tag = AGQ original_tag = AGH original_tag = AGT original_tag = AGF } }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			modifier = {
+				conscription_factor = 0.08
+				army_org_factor = 0.03
+			}
+		}
+
+		AGXI_eco_cha = {
+			picture = AGXI_eco_cha
+			allowed = { OR = { original_tag = ARG original_tag = AGJ original_tag = AGR original_tag = AGN original_tag = AGC original_tag = AGP original_tag = AGL original_tag = AGQ original_tag = AGH original_tag = AGT original_tag = AGF } }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			modifier = {
+				consumer_goods_factor = -0.03
+				production_speed_buildings_factor = 0.08
+			}
+		}
+
+		AGXI_mil_tac = {
+			picture = AGXI_mil_tac
+			allowed = { OR = { original_tag = ARG original_tag = AGJ original_tag = AGR original_tag = AGN original_tag = AGC original_tag = AGP original_tag = AGL original_tag = AGQ original_tag = AGH original_tag = AGT original_tag = AGF } }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			modifier = {
+				army_core_defence_factor = 0.06
+				army_morale_factor = 0.04
+			}
+		}
+
+		AGXI_eco_tac = {
+			picture = AGXI_eco_tac
+			allowed = { OR = { original_tag = ARG original_tag = AGJ original_tag = AGR original_tag = AGN original_tag = AGC original_tag = AGP original_tag = AGL original_tag = AGQ original_tag = AGH original_tag = AGT original_tag = AGF } }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			modifier = {
+				consumer_goods_factor = 0.05
+				production_speed_buildings_factor = 0.05
+				trade_opinion_factor = -0.2
+			}
+		}
+
+		AGXI_mil_for = {
+			picture = AGXI_mil_for
+			allowed = { OR = { original_tag = ARG original_tag = AGJ original_tag = AGR original_tag = AGN original_tag = AGC original_tag = AGP original_tag = AGL original_tag = AGQ original_tag = AGH original_tag = AGT original_tag = AGF } }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			modifier = {
+				army_org_factor = 0.04
+				army_core_attack_factor = 0.05
+			}
+		}
+
+		AGXI_eco_for = {
+			picture = AGXI_eco_for
+			allowed = { OR = { original_tag = ARG original_tag = AGJ original_tag = AGR original_tag = AGN original_tag = AGC original_tag = AGP original_tag = AGL original_tag = AGQ original_tag = AGH original_tag = AGT original_tag = AGF } }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			modifier = {
+				consumer_goods_factor = -0.03
+				production_speed_buildings_factor = 0.08
+			}
+		}
+	}
+}

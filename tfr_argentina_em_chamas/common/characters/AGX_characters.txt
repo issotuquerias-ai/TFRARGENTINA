@@ -1,0 +1,256 @@
+# The Fire Rises: Argentina em Chamas 3.1
+# Submod nao oficial. Requer The Fire Rises e The Fire Redux.
+
+characters = {
+	AGX_bullrich = {
+		name = AGX_bullrich
+		portraits = {
+			civilian = { large = "gfx/leaders/AGX/bullrich.png" }
+		}
+		country_leader = {
+			ideology = constitutionalist
+			traits = { AGX_chefe_governo }
+			desc = AGX_bullrich_desc
+			expire = "2100.1.1.1"
+			id = -1
+		}
+	}
+
+	AGX_larreta = {
+		name = AGX_larreta
+		portraits = {
+			civilian = { large = "gfx/leaders/AGX/larreta.png" }
+		}
+		country_leader = {
+			ideology = right_centrist
+			traits = { AGX_chefe_governo }
+			desc = AGX_larreta_desc
+			expire = "2100.1.1.1"
+			id = -1
+		}
+	}
+
+	AGX_massa = {
+		name = AGX_massa
+		portraits = {
+			civilian = { large = "gfx/leaders/ARG/ARG_massa_base.png" }
+		}
+		country_leader = {
+			ideology = reformist_socialism
+			traits = { AGX_chefe_governo }
+			desc = AGX_massa_desc
+			expire = "2100.1.1.1"
+			id = -1
+		}
+	}
+
+	AGX_milei = {
+		name = AGX_milei
+		portraits = {
+			civilian = { large = "gfx/leaders/ARG/ARG_Javier_Milei.png" }
+		}
+		country_leader = {
+			ideology = right_libertarianism
+			traits = { AGX_chefe_governo }
+			desc = AGX_milei_desc
+			expire = "2100.1.1.1"
+			id = -1
+		}
+	}
+
+	AGX_bregman = {
+		name = AGX_bregman
+		portraits = {
+			civilian = { large = "gfx/leaders/AGX/bregman.png" }
+		}
+		country_leader = {
+			ideology = trotskyism
+			traits = { AGX_chefe_governo }
+			desc = AGX_bregman_desc
+			expire = "2100.1.1.1"
+			id = -1
+		}
+	}
+
+	AGX_schiaretti = {
+		name = AGX_schiaretti
+		portraits = {
+			civilian = { large = "gfx/leaders/AGX/schiaretti.png" }
+		}
+		country_leader = {
+			ideology = centrist
+			traits = { AGX_chefe_governo }
+			desc = AGX_schiaretti_desc
+			expire = "2100.1.1.1"
+			id = -1
+		}
+	}
+
+	AGX_fx_arg = {
+		name = AGX_fx_arg
+		portraits = {
+			civilian = { large = "gfx/Leaders/BRA/generic/BRA_genericgeneral_2.png" }
+		}
+		country_leader = {
+			ideology = centrist_pluralism
+			traits = { AGX_comandante }
+			desc = AGX_fx_arg_desc
+			expire = "2100.1.1.1"
+			id = -1
+		}
+	}
+
+	AGX_fx_pj = {
+		name = AGX_fx_pj
+		portraits = {
+			civilian = { large = "gfx/Leaders/BRA/generic/BRA_genericgeneral_7.png" }
+		}
+		country_leader = {
+			ideology = popular_front_socialism
+			traits = { AGX_comandante }
+			desc = AGX_fx_pj_desc
+			expire = "2100.1.1.1"
+			id = -1
+		}
+	}
+
+	AGX_fx_ros = {
+		name = AGX_fx_ros
+		portraits = {
+			civilian = { large = "gfx/Leaders/BRA/generic/BRA_genericsoldier_3.png" }
+		}
+		country_leader = {
+			ideology = trotskyism
+			traits = { AGX_comandante }
+			desc = AGX_fx_ros_desc
+			expire = "2100.1.1.1"
+			id = -1
+		}
+	}
+
+	AGX_fx_jun = {
+		name = AGX_fx_jun
+		portraits = {
+			civilian = { large = "gfx/Leaders/BRA/generic/BRA_genericgeneral_1.png" }
+		}
+		country_leader = {
+			ideology = military_junta
+			traits = { AGX_comandante }
+			desc = AGX_fx_jun_desc
+			expire = "2100.1.1.1"
+			id = -1
+		}
+	}
+
+	AGX_fx_cuy = {
+		name = AGX_fx_cuy
+		portraits = {
+			civilian = { large = "gfx/Leaders/BRA/generic/BRA_genericgeneral_3.png" }
+		}
+		country_leader = {
+			ideology = classical_liberalism
+			traits = { AGX_comandante }
+			desc = AGX_fx_cuy_desc
+			expire = "2100.1.1.1"
+			id = -1
+		}
+	}
+
+	AGX_fx_pat = {
+		name = AGX_fx_pat
+		portraits = {
+			civilian = { large = "gfx/Leaders/BRA/generic/BRA_genericgeneral_female_1.png" }
+		}
+		country_leader = {
+			ideology = progressivism
+			traits = { AGX_comandante }
+			desc = AGX_fx_pat_desc
+			expire = "2100.1.1.1"
+			id = -1
+		}
+	}
+
+	AGX_fx_con = {
+		name = AGX_fx_con
+		portraits = {
+			civilian = { large = "gfx/Leaders/BRA/generic/BRA_genericgeneral_4.png" }
+		}
+		country_leader = {
+			ideology = constitutionalist
+			traits = { AGX_comandante }
+			desc = AGX_fx_con_desc
+			expire = "2100.1.1.1"
+			id = -1
+		}
+	}
+
+	AGX_fx_nor = {
+		name = AGX_fx_nor
+		portraits = {
+			civilian = { large = "gfx/Leaders/BRA/generic/BRA_genericsoldier_6.png" }
+		}
+		country_leader = {
+			ideology = eco_socialism
+			traits = { AGX_comandante }
+			desc = AGX_fx_nor_desc
+			expire = "2100.1.1.1"
+			id = -1
+		}
+	}
+
+	AGX_fx_cha = {
+		name = AGX_fx_cha
+		portraits = {
+			civilian = { large = "gfx/Leaders/BRA/generic/BRA_genericsoldier_5.png" }
+		}
+		country_leader = {
+			ideology = oligarchist
+			traits = { AGX_comandante }
+			desc = AGX_fx_cha_desc
+			expire = "2100.1.1.1"
+			id = -1
+		}
+	}
+
+	AGX_fx_tac = {
+		name = AGX_fx_tac
+		portraits = {
+			civilian = { large = "gfx/Leaders/BRA/generic/BRA_genericsoldier_4.png" }
+		}
+		country_leader = {
+			ideology = falangist
+			traits = { AGX_comandante }
+			desc = AGX_fx_tac_desc
+			expire = "2100.1.1.1"
+			id = -1
+		}
+	}
+
+	AGX_fx_for = {
+		name = AGX_fx_for
+		portraits = {
+			civilian = { large = "gfx/Leaders/BRA/generic/BRA_genericsoldier_7.png" }
+		}
+		country_leader = {
+			ideology = left_anarchist
+			traits = { AGX_comandante }
+			desc = AGX_fx_for_desc
+			expire = "2100.1.1.1"
+			id = -1
+		}
+	}
+
+	AGX_conselho_federal = {
+		name = AGX_conselho_federal
+		portraits = {
+			civilian = { large = "gfx/leaders/AGX/conselho_federal.png" }
+		}
+		country_leader = {
+			ideology = constitutionalist
+			traits = { AGX_conselho }
+			desc = AGX_conselho_federal_desc
+			expire = "2100.1.1.1"
+			id = -1
+		}
+	}
+}

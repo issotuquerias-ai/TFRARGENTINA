@@ -1,0 +1,124 @@
+# The Fire Rises: Argentina em Chamas 3.1
+# Submod nao oficial. Requer The Fire Rises e The Fire Redux.
+
+music_station = "agx_radio_argentina"
+
+music = {
+	song = "agx_m_novo_mundo"
+	chance = {
+		modifier = { factor = 1 }
+	}
+}
+
+music = {
+	song = "agx_m_mundo"
+	chance = {
+		modifier = { factor = 1 }
+	}
+}
+
+music = {
+	song = "agx_m_atlantico"
+	chance = {
+		modifier = { factor = 1 }
+	}
+}
+
+music = {
+	song = "agx_m_montanha"
+	chance = {
+		modifier = { factor = 1 }
+	}
+}
+
+music = {
+	song = "agx_m_ase"
+	chance = {
+		modifier = { factor = 1 }
+	}
+}
+
+music = {
+	song = "agx_m_mundial"
+	chance = {
+		modifier = { factor = 1 }
+	}
+}
+
+music = {
+	song = "agx_m_tango"
+	chance = {
+		modifier = { factor = 1 }
+	}
+}
+
+music = {
+	song = "agx_m_danubio"
+	chance = {
+		modifier = { factor = 1 }
+	}
+}
+
+music = {
+	song = "agx_m_choque"
+	chance = {
+		modifier = { factor = 1 }
+	}
+}
+
+music = {
+	song = "agx_m_internacional"
+	chance = {
+		modifier = { factor = 1 }
+	}
+}
+
+music = {
+	song = "agx_m_abril"
+	chance = {
+		modifier = { factor = 1 }
+	}
+}
+
+music = {
+	song = "agx_m_reino"
+	chance = {
+		modifier = { factor = 1 }
+	}
+}
+
+music = {
+	song = "agx_m_rejouissance"
+	chance = {
+		modifier = { factor = 1 }
+	}
+}
+
+music = {
+	song = "agx_m_rosa"
+	chance = {
+		modifier = { factor = 1 }
+	}
+}
+
+music = {
+	song = "agx_m_quarteis"
+	chance = {
+		modifier = { factor = 1 }
+	}
+}
+
+music = {
+	song = "agx_m_capricho"
+	chance = {
+		modifier = { factor = 1 }
+	}
+}
+
+music = {
+	song = "agx_m_toccata"
+	chance = {
+		modifier = { factor = 1 }
+	}
+}
+

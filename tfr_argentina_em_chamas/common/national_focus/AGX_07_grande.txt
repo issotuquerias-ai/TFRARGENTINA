@@ -1,0 +1,349 @@
+# The Fire Rises: Argentina em Chamas 3.1
+# Submod nao oficial. Requer The Fire Rises e The Fire Redux.
+
+focus_tree = {
+	id = agx_arvore_grande
+	country = {
+		factor = 0
+	}
+	default = no
+	reset_on_civilwar = no
+	continuous_focus_position = { x = 3000 y = 1400 }
+	initial_show_position = { focus = AGX_gr_raiz }
+	shared_focus = AGX_pampa
+	shared_focus = AGX_ffaa
+	shared_focus = AGX_cancilleria
+
+	focus = {
+		id = AGX_gr_raiz
+		icon = GFX_focus_AGX_gr_raiz
+		x = 12
+		y = 0
+		cost = 5
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		completion_reward = {
+			add_political_power = 60
+			add_war_support = 0.05
+		}
+		ai_will_do = { factor = 10 }
+	}
+
+	focus = {
+		id = AGX_gr_urg_paz
+		icon = GFX_focus_AGX_gr_urg_paz
+		x = 3
+		y = 1
+		cost = 5
+		prerequisite = { focus = AGX_gr_raiz }
+		mutually_exclusive = { focus = AGX_gr_urg_guerra }
+		bypass = { NOT = { country_exists = URG } }
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		completion_reward = {
+			add_political_power = -20
+			if = {
+				limit = { country_exists = URG }
+				URG = { add_opinion_modifier = { target = ROOT modifier = AGX_op_p20 } }
+			}
+			hidden_effect = {
+				if = {
+					limit = { country_exists = URG }
+					URG = { country_event = { id = agx.40 days = 14 } }
+				}
+			}
+		}
+		ai_will_do = { factor = 2 }
+	}
+
+	focus = {
+		id = AGX_gr_urg_guerra
+		icon = GFX_focus_AGX_gr_urg_guerra
+		x = 7
+		y = 1
+		cost = 5
+		prerequisite = { focus = AGX_gr_raiz }
+		mutually_exclusive = { focus = AGX_gr_urg_paz }
+		bypass = { NOT = { country_exists = URG } }
+		will_lead_to_war_with = URG
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		completion_reward = {
+			300 = { add_claim_by = ROOT }
+			if = {
+				limit = { country_exists = URG }
+				create_wargoal = { type = take_claimed_state target = URG }
+			}
+			add_war_support = 0.03
+			custom_effect_tooltip = AGX_tt_reclama
+		}
+		ai_will_do = { factor = 2 }
+	}
+
+	focus = {
+		id = AGX_gr_par_paz
+		icon = GFX_focus_AGX_gr_par_paz
+		x = 12
+		y = 1
+		cost = 5
+		prerequisite = { focus = AGX_gr_raiz }
+		mutually_exclusive = { focus = AGX_gr_par_guerra }
+		bypass = { NOT = { country_exists = PAR } }
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		completion_reward = {
+			add_political_power = -20
+			if = {
+				limit = { country_exists = PAR }
+				PAR = { add_opinion_modifier = { target = ROOT modifier = AGX_op_p20 } }
+			}
+			hidden_effect = {
+				if = {
+					limit = { country_exists = PAR }
+					PAR = { country_event = { id = agx.41 days = 14 } }
+				}
+			}
+		}
+		ai_will_do = { factor = 2 }
+	}
+
+	focus = {
+		id = AGX_gr_par_guerra
+		icon = GFX_focus_AGX_gr_par_guerra
+		x = 16
+		y = 1
+		cost = 5
+		prerequisite = { focus = AGX_gr_raiz }
+		mutually_exclusive = { focus = AGX_gr_par_paz }
+		bypass = { NOT = { country_exists = PAR } }
+		will_lead_to_war_with = PAR
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		completion_reward = {
+			301 = { add_claim_by = ROOT }
+			1536 = { add_claim_by = ROOT }
+			1537 = { add_claim_by = ROOT }
+			1538 = { add_claim_by = ROOT }
+			688 = { add_claim_by = ROOT }
+			if = {
+				limit = { country_exists = PAR }
+				create_wargoal = { type = take_claimed_state target = PAR }
+			}
+			add_war_support = 0.03
+			custom_effect_tooltip = AGX_tt_reclama
+		}
+		ai_will_do = { factor = 2 }
+	}
+
+	focus = {
+		id = AGX_gr_tarija
+		icon = GFX_focus_AGX_gr_tarija
+		x = 21
+		y = 1
+		cost = 5
+		prerequisite = { focus = AGX_gr_raiz }
+		bypass = { NOT = { country_exists = BOL } }
+		will_lead_to_war_with = BOL
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		completion_reward = {
+			1535 = { add_claim_by = ROOT }
+			if = {
+				limit = { country_exists = BOL }
+				create_wargoal = { type = take_claimed_state target = BOL }
+			}
+			if = {
+				limit = { country_exists = BOL }
+				BOL = { add_opinion_modifier = { target = ROOT modifier = AGX_op_m30 } }
+			}
+			custom_effect_tooltip = AGX_tt_reclama
+		}
+		ai_will_do = { factor = 2 }
+	}
+
+	focus = {
+		id = AGX_gr_malv
+		icon = GFX_focus_AGX_gr_malv
+		x = 26
+		y = 1
+		cost = 5
+		prerequisite = { focus = AGX_gr_raiz }
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		completion_reward = {
+			299 = { add_claim_by = ROOT }
+			720 = { add_claim_by = ROOT }
+			navy_experience = 20
+			add_war_support = 0.05
+			custom_effect_tooltip = AGX_tt_reclama
+		}
+		ai_will_do = { factor = 2 }
+	}
+
+	focus = {
+		id = AGX_gr_fund
+		icon = GFX_focus_AGX_gr_fund
+		x = 5
+		y = 2
+		cost = 5
+		prerequisite = { focus = AGX_gr_urg_paz focus = AGX_gr_urg_guerra }
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+		completion_reward = {
+			if = {
+				limit = { owns_state = 300 }
+				add_state_core = 300
+			}
+			set_temp_variable = { income_var_temp = 6 }
+			add_income = yes
+			add_stability = 0.03
+		}
+		ai_will_do = { factor = 2 }
+	}
+
+	focus = {
+		id = AGX_gr_guarani
+		icon = GFX_focus_AGX_gr_guarani
+		x = 14
+		y = 2
+		cost = 5
+		prerequisite = { focus = AGX_gr_par_paz focus = AGX_gr_par_guerra }
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+		completion_reward = {
+			if = {
+				limit = { owns_state = 301 }
+				add_state_core = 301
+			}
+			if = {
+				limit = { owns_state = 1536 }
+				add_state_core = 1536
+			}
+			if = {
+				limit = { owns_state = 1537 }
+				add_state_core = 1537
+			}
+			if = {
+				limit = { owns_state = 1538 }
+				add_state_core = 1538
+			}
+			if = {
+				limit = { owns_state = 688 }
+				add_state_core = 688
+			}
+			set_temp_variable = { industrial_development_var_temp = 0.05 }
+			add_industrial_development = yes
+			add_stability = 0.03
+		}
+		ai_will_do = { factor = 2 }
+	}
+
+	focus = {
+		id = AGX_gr_salta
+		icon = GFX_focus_AGX_gr_salta
+		x = 21
+		y = 2
+		cost = 5
+		prerequisite = { focus = AGX_gr_tarija }
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		completion_reward = {
+			if = {
+				limit = { owns_state = 1535 }
+				add_state_core = 1535
+			}
+			army_experience = 15
+			set_temp_variable = { farming_development_var_temp = 0.04 }
+			add_farming_development = yes
+		}
+		ai_will_do = { factor = 2 }
+	}
+
+	focus = {
+		id = AGX_gr_desembarque
+		icon = GFX_focus_AGX_gr_desembarque
+		x = 26
+		y = 2
+		cost = 5
+		prerequisite = { focus = AGX_gr_malv }
+		available = {
+			NOT = { owns_state = 299 }
+		}
+		bypass = { NOT = { country_exists = ENG } }
+		will_lead_to_war_with = ENG
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		completion_reward = {
+			if = {
+				limit = { country_exists = ENG }
+				create_wargoal = { type = take_claimed_state target = ENG }
+			}
+			navy_experience = 20
+			custom_effect_tooltip = AGX_tt_malvinas_guerra
+		}
+		ai_will_do = { factor = 2 }
+	}
+
+	focus = {
+		id = AGX_gr_brasil
+		icon = GFX_focus_AGX_gr_brasil
+		x = 9
+		y = 3
+		cost = 5
+		prerequisite = { focus = AGX_gr_fund focus = AGX_gr_guarani }
+		allow_branch = {
+			has_country_flag = agx_ato2
+		}
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		completion_reward = {
+			if = {
+				limit = { country_exists = BRA }
+				BRA = { add_opinion_modifier = { target = ROOT modifier = AGX_op_m25 } }
+			}
+			add_war_support = 0.05
+			agx_fabrica_militar = yes
+			army_experience = 20
+		}
+		ai_will_do = { factor = 2 }
+	}
+
+	focus = {
+		id = AGX_gr_frota
+		icon = GFX_focus_AGX_gr_frota
+		x = 22
+		y = 3
+		cost = 5
+		prerequisite = { focus = AGX_gr_desembarque focus = AGX_gr_salta }
+		allow_branch = {
+			has_country_flag = agx_ato2
+		}
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		completion_reward = {
+			agx_estaleiro = yes
+			agx_estaleiro = yes
+			navy_experience = 20
+		}
+		ai_will_do = { factor = 2 }
+	}
+
+	focus = {
+		id = AGX_gr_estado
+		icon = GFX_focus_AGX_gr_estado
+		x = 15
+		y = 4
+		cost = 5
+		prerequisite = { focus = AGX_gr_brasil }
+		prerequisite = { focus = AGX_gr_frota }
+		allow_branch = {
+			has_country_flag = agx_ato2
+		}
+		available = {
+			OR = {
+				owns_state = 300
+				owns_state = 301
+				owns_state = 1536
+				owns_state = 1535
+				owns_state = 299
+			}
+		}
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		completion_reward = {
+			add_stability = 0.06
+			add_political_power = 100
+			add_ideas = AGXI_provincias_unidas
+			set_cosmetic_tag = AGX_VIRREINATO
+			agx_se_virreinato = yes
+		}
+		ai_will_do = { factor = 2 }
+	}
+
+}

@@ -1,0 +1,918 @@
+spriteTypes = {
+	spriteType = {
+		name = "GFX_decision_category_AGX_cat_economia"
+		texturefile = "gfx/interface/decisions/VEN/VEN_economic_recovery.png"
+	}
+	spriteType = {
+		name = "GFX_decision_AGX_dec_acordo_precos"
+		texturefile = "gfx/interface/decisions/AGX/dec_acordo_precos.png"
+	}
+	spriteType = {
+		name = "GFX_decision_AGX_dec_swap"
+		texturefile = "gfx/interface/decisions/AGX/dec_swap.png"
+	}
+	spriteType = {
+		name = "GFX_decision_AGX_dec_dolar_soja"
+		texturefile = "gfx/interface/decisions/AGX/dec_dolar_soja.png"
+	}
+	spriteType = {
+		name = "GFX_decision_AGX_dec_bono"
+		texturefile = "gfx/interface/decisions/AGX/dec_bono.png"
+	}
+	spriteType = {
+		name = "GFX_decision_AGX_dec_missao_fmi"
+		texturefile = "gfx/interface/decisions/AGX/dec_missao_fmi.png"
+	}
+	spriteType = {
+		name = "GFX_decision_AGX_dec_obra_dec"
+		texturefile = "gfx/interface/decisions/AGX/dec_obra_dec.png"
+	}
+	spriteType = {
+		name = "GFX_decision_AGX_dec_vaca_dec"
+		texturefile = "gfx/interface/decisions/AGX/dec_vaca_dec.png"
+	}
+	spriteType = {
+		name = "GFX_decision_AGX_dec_litio_dec"
+		texturefile = "gfx/interface/decisions/AGX/dec_litio_dec.png"
+	}
+	spriteType = {
+		name = "GFX_decision_category_AGX_cat_campanha"
+		texturefile = "gfx/interface/decisions/AGX/cat_campanha.png"
+	}
+	spriteType = {
+		name = "GFX_decision_AGX_dec_comicio_pj"
+		texturefile = "gfx/interface/decisions/AGX/dec_comicio_pj.png"
+	}
+	spriteType = {
+		name = "GFX_decision_AGX_dec_comicio_jxc"
+		texturefile = "gfx/interface/decisions/AGX/dec_comicio_jxc.png"
+	}
+	spriteType = {
+		name = "GFX_decision_AGX_dec_comicio_lla"
+		texturefile = "gfx/interface/decisions/AGX/dec_comicio_lla.png"
+	}
+	spriteType = {
+		name = "GFX_decision_AGX_dec_comicio_fit"
+		texturefile = "gfx/interface/decisions/AGX/dec_comicio_fit.png"
+	}
+	spriteType = {
+		name = "GFX_decision_AGX_dec_comicio_fed"
+		texturefile = "gfx/interface/decisions/AGX/dec_comicio_fed.png"
+	}
+	spriteType = {
+		name = "GFX_decision_AGX_dec_debate"
+		texturefile = "gfx/interface/decisions/AGX/dec_debate.png"
+	}
+	spriteType = {
+		name = "GFX_decision_category_AGX_cat_guerra"
+		texturefile = "gfx/interface/decisions/BRA/BRA_brazilian_civil_war_cat.png"
+	}
+	spriteType = {
+		name = "GFX_decision_AGX_dec_voluntarios"
+		texturefile = "gfx/interface/decisions/AGX/dec_voluntarios.png"
+	}
+	spriteType = {
+		name = "GFX_decision_AGX_dec_contrabando"
+		texturefile = "gfx/interface/decisions/AGX/dec_contrabando.png"
+	}
+	spriteType = {
+		name = "GFX_decision_AGX_dec_desertores"
+		texturefile = "gfx/interface/decisions/AGX/dec_desertores.png"
+	}
+	spriteType = {
+		name = "GFX_decision_AGX_dec_corredor"
+		texturefile = "gfx/interface/decisions/AGX/dec_corredor.png"
+	}
+	spriteType = {
+		name = "GFX_decision_AGX_dec_oficinas"
+		texturefile = "gfx/interface/decisions/AGX/dec_oficinas.png"
+	}
+	spriteType = {
+		name = "GFX_decision_category_AGX_cat_confederacao"
+		texturefile = "gfx/interface/decisions/AGX/cat_confederacao.png"
+	}
+	spriteType = {
+		name = "GFX_decision_AGX_dec_sessao"
+		texturefile = "gfx/interface/decisions/AGX/dec_sessao.png"
+	}
+	spriteType = {
+		name = "GFX_decision_AGX_dec_fundo_norte"
+		texturefile = "gfx/interface/decisions/AGX/dec_fundo_norte.png"
+	}
+	spriteType = {
+		name = "GFX_decision_AGX_dec_milicia_dec"
+		texturefile = "gfx/interface/decisions/AGX/dec_milicia_dec.png"
+	}
+	spriteType = {
+		name = "GFX_decision_AGX_dec_rios_dec"
+		texturefile = "gfx/interface/decisions/AGX/dec_rios_dec.png"
+	}
+	spriteType = {
+		name = "GFX_decision_category_AGX_cat_governar"
+		texturefile = "gfx/interface/decisions/BRA/BRA_chamber_of_deputies_cat.png"
+	}
+	spriteType = {
+		name = "GFX_decision_AGX_dec_g_liga"
+		texturefile = "gfx/interface/decisions/BRA/Meet_With_the_Presidents_of_Congress.png"
+	}
+	spriteType = {
+		name = "GFX_decision_AGX_dec_g_dnu"
+		texturefile = "gfx/interface/decisions/BRA/BRA_judiciary_intervention.png"
+	}
+	spriteType = {
+		name = "GFX_decision_AGX_dec_g_cadeia"
+		texturefile = "gfx/interface/decisions/VEN/VEN_propaganda.png"
+	}
+	spriteType = {
+		name = "GFX_decision_AGX_dec_g_cgt"
+		texturefile = "gfx/interface/decisions/BCW/BCW_improve_work_conditions.png"
+	}
+	spriteType = {
+		name = "GFX_decision_AGX_dec_g_plano"
+		texturefile = "gfx/interface/decisions/BRA/Covid_Welfare_Fund.png"
+	}
+	spriteType = {
+		name = "GFX_decision_AGX_dec_g_rusga"
+		texturefile = "gfx/interface/decisions/BRA/BRA_deploy_nation_wide_patrols.png"
+	}
+	spriteType = {
+		name = "GFX_decision_AGX_dec_g_oposicao"
+		texturefile = "gfx/interface/decisions/BRA/Secret_Budget_Arrengements.png"
+	}
+	spriteType = {
+		name = "GFX_decision_AGX_dec_g_vetar"
+		texturefile = "gfx/interface/decisions/BRA/BRA_martial_law.png"
+	}
+	spriteType = {
+		name = "GFX_decision_AGX_dec_g_dialogo"
+		texturefile = "gfx/interface/decisions/BCW/BCW_reestablish_local_administrations.png"
+	}
+	spriteType = {
+		name = "GFX_decision_AGX_dec_g_servicos"
+		texturefile = "gfx/interface/decisions/BCW/BCW_crackdown_on_insurgent_groups.png"
+	}
+	spriteType = {
+		name = "GFX_decision_AGX_dec_g_futebol"
+		texturefile = "gfx/interface/decisions/VEN/VEN_chavist_march_icon.png"
+	}
+	spriteType = {
+		name = "GFX_decision_AGX_dec_g_austeridade"
+		texturefile = "gfx/interface/decisions/BRA/Demand_Opening_of_the_Economy.png"
+	}
+	spriteType = {
+		name = "GFX_decision_AGX_dec_e_fmi"
+		texturefile = "gfx/interface/decisions/BRA/Secret_Budget_Arrengements.png"
+	}
+	spriteType = {
+		name = "GFX_decision_AGX_dec_e_pedir"
+		texturefile = "gfx/interface/decisions/BRA/Meet_With_the_Presidents_of_Congress.png"
+	}
+	spriteType = {
+		name = "GFX_decision_AGX_dec_e_imprimir"
+		texturefile = "gfx/interface/decisions/VEN/VEN_liquidity_gain.png"
+	}
+	spriteType = {
+		name = "GFX_decision_AGX_dec_e_letras"
+		texturefile = "gfx/interface/decisions/BRA/BRA_Form_New_Public_Companies.png"
+	}
+	spriteType = {
+		name = "GFX_decision_AGX_dec_e_tarifas"
+		texturefile = "gfx/interface/decisions/VEN/VEN_distribute_fuel.png"
+	}
+	spriteType = {
+		name = "GFX_decision_AGX_dec_e_blanqueo"
+		texturefile = "gfx/interface/decisions/BCW/BCW_seize_civilian_assets.png"
+	}
+	spriteType = {
+		name = "GFX_decision_AGX_dec_e_industria"
+		texturefile = "gfx/interface/decisions/BCW/BCW_enforce_overtime_hours.png"
+	}
+	spriteType = {
+		name = "GFX_decision_AGX_dec_e_campo"
+		texturefile = "gfx/interface/decisions/BRA/Expand_the_SAFRA_plan.png"
+	}
+	spriteType = {
+		name = "GFX_decision_AGX_dec_e_ciencia"
+		texturefile = "gfx/interface/decisions/BCW/BCW_refurbish_public_schools.png"
+	}
+	spriteType = {
+		name = "GFX_decision_category_AGX_cat_exterior"
+		texturefile = "gfx/interface/decisions/BRA/BRA_south_american_sphere_cat.png"
+	}
+	spriteType = {
+		name = "GFX_decision_AGX_dec_x_brasilia"
+		texturefile = "gfx/interface/decisions/BRA/BCW_call_ally.png"
+	}
+	spriteType = {
+		name = "GFX_decision_AGX_dec_x_washington"
+		texturefile = "gfx/interface/decisions/BRA/BRA_martial_law.png"
+	}
+	spriteType = {
+		name = "GFX_decision_AGX_dec_x_pequim"
+		texturefile = "gfx/interface/decisions/RFB/RFB_generic_china_decision.png"
+	}
+	spriteType = {
+		name = "GFX_decision_AGX_dec_x_c24"
+		texturefile = "gfx/interface/decisions/BCW/BCW_reestablish_local_administrations.png"
+	}
+	spriteType = {
+		name = "GFX_decision_AGX_dec_x_vizinhos"
+		texturefile = "gfx/interface/decisions/BCW/BCW_distribute_humanitarian_aid.png"
+	}
+	spriteType = {
+		name = "GFX_decision_AGX_dec_x_patrulha"
+		texturefile = "gfx/interface/decisions/RFB/RFB_wagner_planes_decision.png"
+	}
+	spriteType = {
+		name = "GFX_decision_category_AGX_cat_provincias"
+		texturefile = "gfx/interface/decisions/BRA/BRA_political_radicalization_icon.png"
+	}
+	spriteType = {
+		name = "GFX_decision_category_AGX_cat_gabinete"
+		texturefile = "gfx/interface/decisions/BRA/Meet_With_the_Presidents_of_Congress.png"
+	}
+	spriteType = {
+		name = "GFX_decision_AGX_dec_p_pj1"
+		texturefile = "gfx/interface/decisions/VEN/VEN_chavist_march_icon.png"
+	}
+	spriteType = {
+		name = "GFX_decision_AGX_dec_p_pj2"
+		texturefile = "gfx/interface/decisions/BRA/BRA_Form_New_Public_Companies.png"
+	}
+	spriteType = {
+		name = "GFX_decision_AGX_dec_p_pj3"
+		texturefile = "gfx/interface/decisions/BCW/BCW_improve_work_conditions.png"
+	}
+	spriteType = {
+		name = "GFX_decision_AGX_dec_p_jxc1"
+		texturefile = "gfx/interface/decisions/BRA/BRA_deploy_nation_wide_patrols.png"
+	}
+	spriteType = {
+		name = "GFX_decision_AGX_dec_p_jxc2"
+		texturefile = "gfx/interface/decisions/BRA/Meet_With_the_Presidents_of_Congress.png"
+	}
+	spriteType = {
+		name = "GFX_decision_AGX_dec_p_jxc3"
+		texturefile = "gfx/interface/decisions/BRA/BRA_judiciary_intervention.png"
+	}
+	spriteType = {
+		name = "GFX_decision_AGX_dec_p_lla1"
+		texturefile = "gfx/interface/decisions/BRA/BRA_lockdown.png"
+	}
+	spriteType = {
+		name = "GFX_decision_AGX_dec_p_lla2"
+		texturefile = "gfx/interface/decisions/VEN/VEN_propaganda.png"
+	}
+	spriteType = {
+		name = "GFX_decision_AGX_dec_p_lla3"
+		texturefile = "gfx/interface/decisions/BRA/Demand_Opening_of_the_Economy.png"
+	}
+	spriteType = {
+		name = "GFX_decision_AGX_dec_p_fit1"
+		texturefile = "gfx/interface/decisions/RFB/RFB_the_fight_goes_on.png"
+	}
+	spriteType = {
+		name = "GFX_decision_AGX_dec_p_fit2"
+		texturefile = "gfx/interface/decisions/BCW/BCW_seize_civilian_assets.png"
+	}
+	spriteType = {
+		name = "GFX_decision_AGX_dec_p_fit3"
+		texturefile = "gfx/interface/decisions/BRA/BCW_call_ally.png"
+	}
+	spriteType = {
+		name = "GFX_decision_AGX_dec_w_linha"
+		texturefile = "gfx/interface/decisions/BCW/BCW_hold_the_line.png"
+	}
+	spriteType = {
+		name = "GFX_decision_AGX_dec_w_assalto"
+		texturefile = "gfx/interface/decisions/BCW/BCW_unrelenting_assault.png"
+	}
+	spriteType = {
+		name = "GFX_decision_AGX_dec_w_farinha"
+		texturefile = "gfx/interface/decisions/BCW/BCW_distribute_humanitarian_aid.png"
+	}
+	spriteType = {
+		name = "GFX_decision_AGX_dec_w_discurso"
+		texturefile = "gfx/interface/decisions/VEN/VEN_propaganda.png"
+	}
+	spriteType = {
+		name = "GFX_decision_AGX_dec_w_turnos"
+		texturefile = "gfx/interface/decisions/BCW/BCW_enforce_overtime_hours.png"
+	}
+	spriteType = {
+		name = "GFX_decision_AGX_dec_w_embaixada"
+		texturefile = "gfx/interface/decisions/BRA/BCW_call_ally.png"
+	}
+	spriteType = {
+		name = "GFX_decision_AGX_dec_w_prisioneiros"
+		texturefile = "gfx/interface/decisions/VEN/VEN_arrest_political_opponents.png"
+	}
+	spriteType = {
+		name = "GFX_decision_AGX_dec_w_confisco"
+		texturefile = "gfx/interface/decisions/BCW/BCW_seize_civilian_assets.png"
+	}
+	spriteType = {
+		name = "GFX_decision_AGX_dec_w_moral"
+		texturefile = "gfx/interface/decisions/RFB/RFB_the_fight_goes_on.png"
+	}
+	spriteType = {
+		name = "GFX_decision_AGX_dec_f_arg1"
+		texturefile = "gfx/interface/decisions/BRA/BCW_reintegrate.png"
+	}
+	spriteType = {
+		name = "GFX_decision_AGX_dec_f_arg2"
+		texturefile = "gfx/interface/decisions/RFB/RFB_wagner_planes_decision.png"
+	}
+	spriteType = {
+		name = "GFX_decision_AGX_dec_f_pj1"
+		texturefile = "gfx/interface/decisions/VEN/VEN_chavist_march_icon.png"
+	}
+	spriteType = {
+		name = "GFX_decision_AGX_dec_f_pj2"
+		texturefile = "gfx/interface/decisions/BCW/BCW_improve_work_conditions.png"
+	}
+	spriteType = {
+		name = "GFX_decision_AGX_dec_f_ros1"
+		texturefile = "gfx/interface/decisions/VEN/VEN_army_decision_generic1.png"
+	}
+	spriteType = {
+		name = "GFX_decision_AGX_dec_f_ros2"
+		texturefile = "gfx/interface/decisions/BCW/BCW_crackdown_on_insurgent_groups.png"
+	}
+	spriteType = {
+		name = "GFX_decision_AGX_dec_f_jun1"
+		texturefile = "gfx/interface/decisions/BRA/BRA_martial_law.png"
+	}
+	spriteType = {
+		name = "GFX_decision_AGX_dec_f_jun2"
+		texturefile = "gfx/interface/decisions/RFB/RFB_wagner_guns_decision.png"
+	}
+	spriteType = {
+		name = "GFX_decision_AGX_dec_f_cuy1"
+		texturefile = "gfx/interface/decisions/BRA/Secret_Budget_Arrengements.png"
+	}
+	spriteType = {
+		name = "GFX_decision_AGX_dec_f_cuy2"
+		texturefile = "gfx/interface/decisions/BRA/BCW_reintegrate.png"
+	}
+	spriteType = {
+		name = "GFX_decision_AGX_dec_f_pat1"
+		texturefile = "gfx/interface/decisions/VEN/VEN_economic_recovery.png"
+	}
+	spriteType = {
+		name = "GFX_decision_AGX_dec_f_pat2"
+		texturefile = "gfx/interface/decisions/BRA/Designate_a_Protected_Area.png"
+	}
+	spriteType = {
+		name = "GFX_decision_AGX_dec_f_con1"
+		texturefile = "gfx/interface/decisions/BRA/BCW_reintegrate.png"
+	}
+	spriteType = {
+		name = "GFX_decision_AGX_dec_f_con2"
+		texturefile = "gfx/interface/decisions/BCW/BCW_start_a_recruitment_drive.png"
+	}
+	spriteType = {
+		name = "GFX_decision_AGX_dec_f_nor1"
+		texturefile = "gfx/interface/decisions/BRA/Designate_a_Protected_Area.png"
+	}
+	spriteType = {
+		name = "GFX_decision_AGX_dec_f_nor2"
+		texturefile = "gfx/interface/decisions/BCW/BCW_crackdown_on_insurgent_groups.png"
+	}
+	spriteType = {
+		name = "GFX_decision_AGX_dec_f_cha1"
+		texturefile = "gfx/interface/decisions/BCW/BCW_seize_civilian_assets.png"
+	}
+	spriteType = {
+		name = "GFX_decision_AGX_dec_f_cha2"
+		texturefile = "gfx/interface/decisions/BCW/BCW_subsidize_farming.png"
+	}
+	spriteType = {
+		name = "GFX_decision_AGX_dec_f_tac1"
+		texturefile = "gfx/interface/decisions/BRA/BRA_lockdown.png"
+	}
+	spriteType = {
+		name = "GFX_decision_AGX_dec_f_tac2"
+		texturefile = "gfx/interface/decisions/VEN/VEN_arrest_political_opponents.png"
+	}
+	spriteType = {
+		name = "GFX_decision_AGX_dec_f_for1"
+		texturefile = "gfx/interface/decisions/VEN/VEN_army_decision_generic1.png"
+	}
+	spriteType = {
+		name = "GFX_decision_AGX_dec_f_for2"
+		texturefile = "gfx/interface/decisions/BRA/BRA_fuel_supply_crisis.png"
+	}
+	spriteType = {
+		name = "GFX_decision_category_AGX_cat_reconstruir"
+		texturefile = "gfx/interface/decisions/VEN/VEN_economic_recovery.png"
+	}
+	spriteType = {
+		name = "GFX_decision_AGX_dec_r_pontes"
+		texturefile = "gfx/interface/decisions/BCW/BCW_enforce_overtime_hours.png"
+	}
+	spriteType = {
+		name = "GFX_decision_AGX_dec_r_fabrica"
+		texturefile = "gfx/interface/decisions/BRA/BRA_Form_New_Public_Companies.png"
+	}
+	spriteType = {
+		name = "GFX_decision_AGX_dec_r_verdade"
+		texturefile = "gfx/interface/decisions/BRA/BRA_judiciary_intervention.png"
+	}
+	spriteType = {
+		name = "GFX_decision_AGX_dec_r_armas"
+		texturefile = "gfx/interface/decisions/BCW/BCW_crackdown_on_insurgent_groups.png"
+	}
+	spriteType = {
+		name = "GFX_decision_AGX_dec_r_hospital"
+		texturefile = "gfx/interface/decisions/BRA/BRA_military_hospitals.png"
+	}
+	spriteType = {
+		name = "GFX_decision_AGX_dec_r_exilio"
+		texturefile = "gfx/interface/decisions/BRA/BCW_call_ally.png"
+	}
+	spriteType = {
+		name = "GFX_decision_AGX_dec_v_visita"
+		texturefile = "gfx/interface/decisions/BRA/Meet_With_the_Presidents_of_Congress.png"
+	}
+	spriteType = {
+		name = "GFX_decision_AGX_dec_v_obra"
+		texturefile = "gfx/interface/decisions/BCW/BCW_enforce_overtime_hours.png"
+	}
+	spriteType = {
+		name = "GFX_decision_AGX_dec_v_forca"
+		texturefile = "gfx/interface/decisions/BRA/BRA_deploy_nation_wide_patrols.png"
+	}
+	spriteType = {
+		name = "GFX_decision_AGX_dec_w_leva"
+		texturefile = "gfx/interface/decisions/BCW/BCW_start_a_recruitment_drive.png"
+	}
+	spriteType = {
+		name = "GFX_decision_AGX_dec_w_admin"
+		texturefile = "gfx/interface/decisions/BCW/BCW_reestablish_local_administrations.png"
+	}
+	spriteType = {
+		name = "GFX_decision_AGX_dec_m_fmi"
+		texturefile = "gfx/interface/decisions/BRA/BRA_fuel_supply_crisis.png"
+	}
+	spriteType = {
+		name = "GFX_decision_AGX_dec_m_urnas"
+		texturefile = "gfx/interface/decisions/VEN/VEN_propaganda.png"
+	}
+	spriteType = {
+		name = "GFX_decision_category_AGX_cat_lados"
+		texturefile = "gfx/interface/decisions/AGX/cat_lados.png"
+	}
+	spriteType = {
+		name = "GFX_decision_AGX_dec_lado_arg"
+		texturefile = "gfx/interface/decisions/AGX/dec_lado_arg.png"
+	}
+	spriteType = {
+		name = "GFX_decision_AGX_dec_lado_pj"
+		texturefile = "gfx/interface/decisions/AGX/dec_lado_pj.png"
+	}
+	spriteType = {
+		name = "GFX_decision_AGX_dec_lado_ros"
+		texturefile = "gfx/interface/decisions/AGX/dec_lado_ros.png"
+	}
+	spriteType = {
+		name = "GFX_decision_AGX_dec_lado_jun"
+		texturefile = "gfx/interface/decisions/AGX/dec_lado_jun.png"
+	}
+	spriteType = {
+		name = "GFX_decision_AGX_dec_lado_cuy"
+		texturefile = "gfx/interface/decisions/AGX/dec_lado_cuy.png"
+	}
+	spriteType = {
+		name = "GFX_decision_AGX_dec_lado_pat"
+		texturefile = "gfx/interface/decisions/AGX/dec_lado_pat.png"
+	}
+	spriteType = {
+		name = "GFX_decision_AGX_dec_lado_con"
+		texturefile = "gfx/interface/decisions/AGX/dec_lado_con.png"
+	}
+	spriteType = {
+		name = "GFX_decision_AGX_dec_lado_nor"
+		texturefile = "gfx/interface/decisions/AGX/dec_lado_nor.png"
+	}
+	spriteType = {
+		name = "GFX_decision_AGX_dec_lado_cha"
+		texturefile = "gfx/interface/decisions/AGX/dec_lado_cha.png"
+	}
+	spriteType = {
+		name = "GFX_decision_AGX_dec_lado_tac"
+		texturefile = "gfx/interface/decisions/AGX/dec_lado_tac.png"
+	}
+	spriteType = {
+		name = "GFX_decision_AGX_dec_lado_for"
+		texturefile = "gfx/interface/decisions/AGX/dec_lado_for.png"
+	}
+	spriteType = {
+		name = "GFX_agx_evento_a_praca"
+		texturefile = "gfx/event_pictures/AGX/a_praca.png"
+	}
+	spriteType = {
+		name = "GFX_agx_evento_a_urna"
+		texturefile = "gfx/event_pictures/AGX/a_urna.png"
+	}
+	spriteType = {
+		name = "GFX_agx_evento_campo"
+		texturefile = "gfx/event_pictures/AGX/campo.png"
+	}
+	spriteType = {
+		name = "GFX_agx_evento_guerra"
+		texturefile = "gfx/event_pictures/AGX/guerra.png"
+	}
+	spriteType = {
+		name = "GFX_agx_evento_motim"
+		texturefile = "gfx/event_pictures/AGX/motim.png"
+	}
+	spriteType = {
+		name = "GFX_agx_evento_noite"
+		texturefile = "gfx/event_pictures/AGX/noite.png"
+	}
+	spriteType = {
+		name = "GFX_agx_evento_policia"
+		texturefile = "gfx/event_pictures/AGX/policia.png"
+	}
+	spriteType = {
+		name = "GFX_agx_evento_porto"
+		texturefile = "gfx/event_pictures/AGX/porto.png"
+	}
+	spriteType = {
+		name = "GFX_agx_evento_rio"
+		texturefile = "gfx/event_pictures/AGX/rio.png"
+	}
+	spriteType = {
+		name = "GFX_agx_evento_sul"
+		texturefile = "gfx/event_pictures/AGX/sul.png"
+	}
+	spriteType = {
+		name = "GFX_agx_noticia_campo"
+		texturefile = "gfx/event_pictures/news_event/ARG_news_banderazo_2020.png"
+	}
+	spriteType = {
+		name = "GFX_agx_noticia_guerra"
+		texturefile = "gfx/event_pictures/news_event/portenazo-argentinazo_de_2022.png"
+	}
+	spriteType = {
+		name = "GFX_agx_noticia_leg_ganha"
+		texturefile = "gfx/event_pictures/news_event/la_victoria_de_alberto_en_las_elecciones_de_2021.png"
+	}
+	spriteType = {
+		name = "GFX_agx_noticia_leg_perde"
+		texturefile = "gfx/event_pictures/news_event/la_derrota_de_alberto_en_las_elecciones_de_2021.png"
+	}
+	spriteType = {
+		name = "GFX_agx_noticia_massa"
+		texturefile = "gfx/event_pictures/news_event/victoria_de_massa_falopa.png"
+	}
+	spriteType = {
+		name = "GFX_agx_noticia_milei"
+		texturefile = "gfx/event_pictures/news_event/victoria_de_muygay.png"
+	}
+	spriteType = {
+		name = "GFX_agx_noticia_rio"
+		texturefile = "gfx/event_pictures/AGX/noticias/rio.png"
+	}
+	spriteType = {
+		name = "GFX_agx_noticia_sul"
+		texturefile = "gfx/event_pictures/AGX/noticias/sul.png"
+	}
+	spriteType = {
+		name = "GFX_ideology_ARG_constitutionalist"
+		texturefile = "gfx/interface/ideologies/AGX/jxc.png"
+	}
+	spriteType = {
+		name = "GFX_ideology_ARG_right_centrist"
+		texturefile = "gfx/interface/ideologies/AGX/jxc.png"
+	}
+	spriteType = {
+		name = "GFX_ideology_ARG_trotskyism"
+		texturefile = "gfx/interface/ideologies/AGX/fit.png"
+	}
+	spriteType = {
+		name = "GFX_ideology_ARG_centrist"
+		texturefile = "gfx/interface/ideologies/AGX/hnp.png"
+	}
+	spriteType = {
+		name = "GFX_ideology_ARG_centrist_pluralism"
+		texturefile = "gfx/interface/ideologies/AGX/unidade.png"
+	}
+	spriteType = {
+		name = "GFX_ideology_ARG_reformist_socialism"
+		texturefile = "gfx/interface/ideologies/ARG/ARG_pragmatic_peronism.png"
+	}
+	spriteType = {
+		name = "GFX_ideology_AGJ_popular_front_socialism"
+		texturefile = "gfx/interface/ideologies/AGX/pj.png"
+	}
+	spriteType = {
+		name = "GFX_ideology_AGJ_constitutionalist"
+		texturefile = "gfx/interface/ideologies/AGX/jxc.png"
+	}
+	spriteType = {
+		name = "GFX_ideology_AGJ_right_centrist"
+		texturefile = "gfx/interface/ideologies/AGX/jxc.png"
+	}
+	spriteType = {
+		name = "GFX_ideology_AGJ_trotskyism"
+		texturefile = "gfx/interface/ideologies/AGX/fit.png"
+	}
+	spriteType = {
+		name = "GFX_ideology_AGJ_centrist"
+		texturefile = "gfx/interface/ideologies/AGX/hnp.png"
+	}
+	spriteType = {
+		name = "GFX_ideology_AGJ_centrist_pluralism"
+		texturefile = "gfx/interface/ideologies/AGX/unidade.png"
+	}
+	spriteType = {
+		name = "GFX_ideology_AGJ_reformist_socialism"
+		texturefile = "gfx/interface/ideologies/ARG/ARG_pragmatic_peronism.png"
+	}
+	spriteType = {
+		name = "GFX_ideology_AGJ_right_libertarianism"
+		texturefile = "gfx/interface/ideologies/ARG/ARG_idealistic_milei.png"
+	}
+	spriteType = {
+		name = "GFX_ideology_AGR_trotskyism"
+		texturefile = "gfx/interface/ideologies/AGX/ros.png"
+	}
+	spriteType = {
+		name = "GFX_ideology_AGR_constitutionalist"
+		texturefile = "gfx/interface/ideologies/AGX/jxc.png"
+	}
+	spriteType = {
+		name = "GFX_ideology_AGR_right_centrist"
+		texturefile = "gfx/interface/ideologies/AGX/jxc.png"
+	}
+	spriteType = {
+		name = "GFX_ideology_AGR_centrist"
+		texturefile = "gfx/interface/ideologies/AGX/hnp.png"
+	}
+	spriteType = {
+		name = "GFX_ideology_AGR_centrist_pluralism"
+		texturefile = "gfx/interface/ideologies/AGX/unidade.png"
+	}
+	spriteType = {
+		name = "GFX_ideology_AGR_reformist_socialism"
+		texturefile = "gfx/interface/ideologies/ARG/ARG_pragmatic_peronism.png"
+	}
+	spriteType = {
+		name = "GFX_ideology_AGR_right_libertarianism"
+		texturefile = "gfx/interface/ideologies/ARG/ARG_idealistic_milei.png"
+	}
+	spriteType = {
+		name = "GFX_ideology_AGN_military_junta"
+		texturefile = "gfx/interface/ideologies/AGX/jun.png"
+	}
+	spriteType = {
+		name = "GFX_ideology_AGN_constitutionalist"
+		texturefile = "gfx/interface/ideologies/AGX/jxc.png"
+	}
+	spriteType = {
+		name = "GFX_ideology_AGN_right_centrist"
+		texturefile = "gfx/interface/ideologies/AGX/jxc.png"
+	}
+	spriteType = {
+		name = "GFX_ideology_AGN_trotskyism"
+		texturefile = "gfx/interface/ideologies/AGX/fit.png"
+	}
+	spriteType = {
+		name = "GFX_ideology_AGN_centrist"
+		texturefile = "gfx/interface/ideologies/AGX/hnp.png"
+	}
+	spriteType = {
+		name = "GFX_ideology_AGN_centrist_pluralism"
+		texturefile = "gfx/interface/ideologies/AGX/unidade.png"
+	}
+	spriteType = {
+		name = "GFX_ideology_AGN_reformist_socialism"
+		texturefile = "gfx/interface/ideologies/ARG/ARG_pragmatic_peronism.png"
+	}
+	spriteType = {
+		name = "GFX_ideology_AGN_right_libertarianism"
+		texturefile = "gfx/interface/ideologies/ARG/ARG_idealistic_milei.png"
+	}
+	spriteType = {
+		name = "GFX_ideology_AGC_classical_liberalism"
+		texturefile = "gfx/interface/ideologies/AGX/cuy.png"
+	}
+	spriteType = {
+		name = "GFX_ideology_AGC_constitutionalist"
+		texturefile = "gfx/interface/ideologies/AGX/jxc.png"
+	}
+	spriteType = {
+		name = "GFX_ideology_AGC_right_centrist"
+		texturefile = "gfx/interface/ideologies/AGX/jxc.png"
+	}
+	spriteType = {
+		name = "GFX_ideology_AGC_trotskyism"
+		texturefile = "gfx/interface/ideologies/AGX/fit.png"
+	}
+	spriteType = {
+		name = "GFX_ideology_AGC_centrist"
+		texturefile = "gfx/interface/ideologies/AGX/hnp.png"
+	}
+	spriteType = {
+		name = "GFX_ideology_AGC_centrist_pluralism"
+		texturefile = "gfx/interface/ideologies/AGX/unidade.png"
+	}
+	spriteType = {
+		name = "GFX_ideology_AGC_reformist_socialism"
+		texturefile = "gfx/interface/ideologies/ARG/ARG_pragmatic_peronism.png"
+	}
+	spriteType = {
+		name = "GFX_ideology_AGC_right_libertarianism"
+		texturefile = "gfx/interface/ideologies/ARG/ARG_idealistic_milei.png"
+	}
+	spriteType = {
+		name = "GFX_ideology_AGP_progressivism"
+		texturefile = "gfx/interface/ideologies/AGX/pat.png"
+	}
+	spriteType = {
+		name = "GFX_ideology_AGP_constitutionalist"
+		texturefile = "gfx/interface/ideologies/AGX/jxc.png"
+	}
+	spriteType = {
+		name = "GFX_ideology_AGP_right_centrist"
+		texturefile = "gfx/interface/ideologies/AGX/jxc.png"
+	}
+	spriteType = {
+		name = "GFX_ideology_AGP_trotskyism"
+		texturefile = "gfx/interface/ideologies/AGX/fit.png"
+	}
+	spriteType = {
+		name = "GFX_ideology_AGP_centrist"
+		texturefile = "gfx/interface/ideologies/AGX/hnp.png"
+	}
+	spriteType = {
+		name = "GFX_ideology_AGP_centrist_pluralism"
+		texturefile = "gfx/interface/ideologies/AGX/unidade.png"
+	}
+	spriteType = {
+		name = "GFX_ideology_AGP_reformist_socialism"
+		texturefile = "gfx/interface/ideologies/ARG/ARG_pragmatic_peronism.png"
+	}
+	spriteType = {
+		name = "GFX_ideology_AGP_right_libertarianism"
+		texturefile = "gfx/interface/ideologies/ARG/ARG_idealistic_milei.png"
+	}
+	spriteType = {
+		name = "GFX_ideology_AGL_constitutionalist"
+		texturefile = "gfx/interface/ideologies/AGX/conf.png"
+	}
+	spriteType = {
+		name = "GFX_ideology_AGL_right_centrist"
+		texturefile = "gfx/interface/ideologies/AGX/jxc.png"
+	}
+	spriteType = {
+		name = "GFX_ideology_AGL_trotskyism"
+		texturefile = "gfx/interface/ideologies/AGX/fit.png"
+	}
+	spriteType = {
+		name = "GFX_ideology_AGL_centrist"
+		texturefile = "gfx/interface/ideologies/AGX/hnp.png"
+	}
+	spriteType = {
+		name = "GFX_ideology_AGL_centrist_pluralism"
+		texturefile = "gfx/interface/ideologies/AGX/unidade.png"
+	}
+	spriteType = {
+		name = "GFX_ideology_AGL_reformist_socialism"
+		texturefile = "gfx/interface/ideologies/ARG/ARG_pragmatic_peronism.png"
+	}
+	spriteType = {
+		name = "GFX_ideology_AGL_right_libertarianism"
+		texturefile = "gfx/interface/ideologies/ARG/ARG_idealistic_milei.png"
+	}
+	spriteType = {
+		name = "GFX_ideology_AGQ_eco_socialism"
+		texturefile = "gfx/interface/ideologies/AGX/nor.png"
+	}
+	spriteType = {
+		name = "GFX_ideology_AGQ_constitutionalist"
+		texturefile = "gfx/interface/ideologies/AGX/jxc.png"
+	}
+	spriteType = {
+		name = "GFX_ideology_AGQ_right_centrist"
+		texturefile = "gfx/interface/ideologies/AGX/jxc.png"
+	}
+	spriteType = {
+		name = "GFX_ideology_AGQ_trotskyism"
+		texturefile = "gfx/interface/ideologies/AGX/fit.png"
+	}
+	spriteType = {
+		name = "GFX_ideology_AGQ_centrist"
+		texturefile = "gfx/interface/ideologies/AGX/hnp.png"
+	}
+	spriteType = {
+		name = "GFX_ideology_AGQ_centrist_pluralism"
+		texturefile = "gfx/interface/ideologies/AGX/unidade.png"
+	}
+	spriteType = {
+		name = "GFX_ideology_AGQ_reformist_socialism"
+		texturefile = "gfx/interface/ideologies/ARG/ARG_pragmatic_peronism.png"
+	}
+	spriteType = {
+		name = "GFX_ideology_AGQ_right_libertarianism"
+		texturefile = "gfx/interface/ideologies/ARG/ARG_idealistic_milei.png"
+	}
+	spriteType = {
+		name = "GFX_ideology_AGH_oligarchist"
+		texturefile = "gfx/interface/ideologies/AGX/cha.png"
+	}
+	spriteType = {
+		name = "GFX_ideology_AGH_constitutionalist"
+		texturefile = "gfx/interface/ideologies/AGX/jxc.png"
+	}
+	spriteType = {
+		name = "GFX_ideology_AGH_right_centrist"
+		texturefile = "gfx/interface/ideologies/AGX/jxc.png"
+	}
+	spriteType = {
+		name = "GFX_ideology_AGH_trotskyism"
+		texturefile = "gfx/interface/ideologies/AGX/fit.png"
+	}
+	spriteType = {
+		name = "GFX_ideology_AGH_centrist"
+		texturefile = "gfx/interface/ideologies/AGX/hnp.png"
+	}
+	spriteType = {
+		name = "GFX_ideology_AGH_centrist_pluralism"
+		texturefile = "gfx/interface/ideologies/AGX/unidade.png"
+	}
+	spriteType = {
+		name = "GFX_ideology_AGH_reformist_socialism"
+		texturefile = "gfx/interface/ideologies/ARG/ARG_pragmatic_peronism.png"
+	}
+	spriteType = {
+		name = "GFX_ideology_AGH_right_libertarianism"
+		texturefile = "gfx/interface/ideologies/ARG/ARG_idealistic_milei.png"
+	}
+	spriteType = {
+		name = "GFX_ideology_AGT_falangist"
+		texturefile = "gfx/interface/ideologies/AGX/tac.png"
+	}
+	spriteType = {
+		name = "GFX_ideology_AGT_constitutionalist"
+		texturefile = "gfx/interface/ideologies/AGX/jxc.png"
+	}
+	spriteType = {
+		name = "GFX_ideology_AGT_right_centrist"
+		texturefile = "gfx/interface/ideologies/AGX/jxc.png"
+	}
+	spriteType = {
+		name = "GFX_ideology_AGT_trotskyism"
+		texturefile = "gfx/interface/ideologies/AGX/fit.png"
+	}
+	spriteType = {
+		name = "GFX_ideology_AGT_centrist"
+		texturefile = "gfx/interface/ideologies/AGX/hnp.png"
+	}
+	spriteType = {
+		name = "GFX_ideology_AGT_centrist_pluralism"
+		texturefile = "gfx/interface/ideologies/AGX/unidade.png"
+	}
+	spriteType = {
+		name = "GFX_ideology_AGT_reformist_socialism"
+		texturefile = "gfx/interface/ideologies/ARG/ARG_pragmatic_peronism.png"
+	}
+	spriteType = {
+		name = "GFX_ideology_AGT_right_libertarianism"
+		texturefile = "gfx/interface/ideologies/ARG/ARG_idealistic_milei.png"
+	}
+	spriteType = {
+		name = "GFX_ideology_AGF_left_anarchist"
+		texturefile = "gfx/interface/ideologies/AGX/for.png"
+	}
+	spriteType = {
+		name = "GFX_ideology_AGF_constitutionalist"
+		texturefile = "gfx/interface/ideologies/AGX/jxc.png"
+	}
+	spriteType = {
+		name = "GFX_ideology_AGF_right_centrist"
+		texturefile = "gfx/interface/ideologies/AGX/jxc.png"
+	}
+	spriteType = {
+		name = "GFX_ideology_AGF_trotskyism"
+		texturefile = "gfx/interface/ideologies/AGX/fit.png"
+	}
+	spriteType = {
+		name = "GFX_ideology_AGF_centrist"
+		texturefile = "gfx/interface/ideologies/AGX/hnp.png"
+	}
+	spriteType = {
+		name = "GFX_ideology_AGF_centrist_pluralism"
+		texturefile = "gfx/interface/ideologies/AGX/unidade.png"
+	}
+	spriteType = {
+		name = "GFX_ideology_AGF_reformist_socialism"
+		texturefile = "gfx/interface/ideologies/ARG/ARG_pragmatic_peronism.png"
+	}
+	spriteType = {
+		name = "GFX_ideology_AGF_right_libertarianism"
+		texturefile = "gfx/interface/ideologies/ARG/ARG_idealistic_milei.png"
+	}
+}

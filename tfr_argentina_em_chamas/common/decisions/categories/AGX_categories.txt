@@ -1,0 +1,75 @@
+# The Fire Rises: Argentina em Chamas 3.1
+# Submod nao oficial. Requer The Fire Rises e The Fire Redux.
+
+AGX_cat_economia = {
+	icon = AGX_cat_economia
+	allowed = { OR = { original_tag = ARG original_tag = AGJ original_tag = AGR original_tag = AGN original_tag = AGC original_tag = AGP original_tag = AGL original_tag = AGQ original_tag = AGH original_tag = AGT original_tag = AGF } }
+
+}
+
+AGX_cat_campanha = {
+	icon = AGX_cat_campanha
+	allowed = { OR = { original_tag = ARG original_tag = AGJ original_tag = AGR original_tag = AGN original_tag = AGC original_tag = AGP original_tag = AGL original_tag = AGQ original_tag = AGH original_tag = AGT original_tag = AGF } }
+	visible = { has_country_flag = agx_campanha }
+}
+
+AGX_cat_guerra = {
+	icon = AGX_cat_guerra
+	allowed = { OR = { original_tag = ARG original_tag = AGJ original_tag = AGR original_tag = AGN original_tag = AGC original_tag = AGP original_tag = AGL original_tag = AGQ original_tag = AGH original_tag = AGT original_tag = AGF } }
+	visible = { has_country_flag = agx_em_guerra }
+}
+
+AGX_cat_confederacao = {
+	icon = AGX_cat_confederacao
+	allowed = { OR = { original_tag = ARG original_tag = AGJ original_tag = AGR original_tag = AGN original_tag = AGC original_tag = AGP original_tag = AGL original_tag = AGQ original_tag = AGH original_tag = AGT original_tag = AGF } }
+	visible = { has_country_flag = agx_confederada }
+}
+
+AGX_cat_governar = {
+	icon = AGX_cat_governar
+	allowed = { OR = { original_tag = ARG original_tag = AGJ original_tag = AGR original_tag = AGN original_tag = AGC original_tag = AGP original_tag = AGL original_tag = AGQ original_tag = AGH original_tag = AGT original_tag = AGF } }
+	visible = { NOT = { has_country_flag = agx_em_guerra } }
+}
+
+AGX_cat_exterior = {
+	icon = AGX_cat_exterior
+	allowed = { OR = { original_tag = ARG original_tag = AGJ original_tag = AGR original_tag = AGN original_tag = AGC original_tag = AGP original_tag = AGL original_tag = AGQ original_tag = AGH original_tag = AGT original_tag = AGF } }
+	visible = { NOT = { has_country_flag = agx_em_guerra } }
+}
+
+AGX_cat_provincias = {
+	icon = AGX_cat_provincias
+	allowed = { OR = { original_tag = ARG original_tag = AGJ original_tag = AGR original_tag = AGN original_tag = AGC original_tag = AGP original_tag = AGL original_tag = AGQ original_tag = AGH original_tag = AGT original_tag = AGF } }
+	visible = { NOT = { has_country_flag = agx_em_guerra } }
+}
+
+AGX_cat_gabinete = {
+	icon = AGX_cat_gabinete
+	allowed = { OR = { original_tag = ARG original_tag = AGJ original_tag = AGR original_tag = AGN original_tag = AGC original_tag = AGP original_tag = AGL original_tag = AGQ original_tag = AGH original_tag = AGT original_tag = AGF } }
+	visible = {
+		NOT = { has_country_flag = agx_em_guerra }
+		OR = {
+			has_country_flag = agx_g_pj
+			has_country_flag = agx_g_jxc
+			has_country_flag = agx_g_lla
+			has_country_flag = agx_g_fit
+		}
+	}
+}
+
+AGX_cat_reconstruir = {
+	icon = AGX_cat_reconstruir
+	allowed = { OR = { original_tag = ARG original_tag = AGJ original_tag = AGR original_tag = AGN original_tag = AGC original_tag = AGP original_tag = AGL original_tag = AGQ original_tag = AGH original_tag = AGT original_tag = AGF } }
+	visible = { has_country_flag = agx_unificador }
+}
+
+AGX_cat_lados = {
+	icon = AGX_cat_lados
+	allowed = { OR = { original_tag = ARG original_tag = AGJ original_tag = AGR original_tag = AGN original_tag = AGC original_tag = AGP original_tag = AGL original_tag = AGQ original_tag = AGH original_tag = AGT original_tag = AGF } }
+	visible = {
+		has_country_flag = agx_em_guerra
+		has_global_flag = agx_guerra_preparacao
+		is_ai = no
+	}
+}
+

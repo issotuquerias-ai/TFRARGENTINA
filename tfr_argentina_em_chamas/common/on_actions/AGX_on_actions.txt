@@ -1,0 +1,678 @@
+# The Fire Rises: Argentina em Chamas 3.1
+# Submod nao oficial. Requer The Fire Rises e The Fire Redux.
+
+on_actions = {
+	on_startup = {
+		effect = {
+			if = {
+				limit = { country_exists = ARG }
+				ARG = {
+					load_focus_tree = { tree = agx_arvore_inicio }
+					agx_arranque = yes
+					set_country_flag = agx_submod
+					# o Redux tem eleicoes proprias por data: ficam desligadas, este mod faz as suas
+					set_country_flag = arg_election1_fired
+					set_country_flag = arg_election3_fired
+					set_country_flag = arg_election4_fired
+					set_country_flag = arg_election5_fired
+					set_country_flag = arg_election6_fired
+					add_ideas = AGXI_divida
+					add_ideas = AGXI_peso_doente
+					add_ideas = AGXI_hospitais
+					add_ideas = AGXI_ferida_covid
+					set_variable = { agx_gvn = 45 }
+					set_variable = { agx_tsn = 38 }
+					add_to_array = { agx_provincias = 278 }
+					add_to_array = { agx_provincias = 508 }
+					add_to_array = { agx_provincias = 509 }
+					add_to_array = { agx_provincias = 510 }
+					add_to_array = { agx_provincias = 511 }
+					add_to_array = { agx_provincias = 512 }
+					add_to_array = { agx_provincias = 847 }
+					add_to_array = { agx_provincias = 1549 }
+					add_to_array = { agx_provincias = 1550 }
+					add_to_array = { agx_provincias = 1551 }
+					add_to_array = { agx_provincias = 1552 }
+					add_to_array = { agx_provincias = 1553 }
+					add_to_array = { agx_provincias = 1554 }
+					add_to_array = { agx_provincias = 1555 }
+					add_to_array = { agx_provincias = 1565 }
+					add_to_array = { agx_provincias = 1566 }
+					add_to_array = { agx_provincias = 1567 }
+					add_to_array = { agx_provincias = 1568 }
+					add_to_array = { agx_provincias = 1569 }
+					add_to_array = { agx_provincias = 1570 }
+					add_to_array = { agx_provincias = 1571 }
+					add_to_array = { agx_provincias = 1572 }
+					add_to_array = { agx_provincias = 1573 }
+					add_to_array = { agx_provincias = 1574 }
+					country_event = { id = agx.1 days = 2 }
+				}
+			}
+		}
+	}
+
+	on_weekly_ARG = {
+		effect = {
+			agx_semana = yes
+			agx_malvinas = yes
+			agx_pulso = yes
+			if = {
+				limit = {
+					date > 2020.3.20
+					NOT = { has_country_flag = agx_sh_eco }
+					NOT = { has_country_flag = agx_em_guerra }
+				}
+				set_country_flag = agx_sh_eco
+				mark_focus_tree_layout_dirty = yes
+				if = {
+					limit = { is_ai = no }
+					country_event = { id = agx.236 hours = 2 }
+				}
+			}
+			if = {
+				limit = {
+					date > 2020.6.10
+					NOT = { has_country_flag = agx_ini_rua }
+					NOT = { has_country_flag = agx_em_guerra }
+				}
+				set_country_flag = agx_ini_rua
+				mark_focus_tree_layout_dirty = yes
+				if = {
+					limit = { is_ai = no }
+					country_event = { id = agx.235 hours = 2 }
+				}
+			}
+			if = {
+				limit = {
+					date > 2020.8.5
+					NOT = { has_country_flag = agx_ini2 }
+					NOT = { has_country_flag = agx_em_guerra }
+				}
+				set_country_flag = agx_ini2
+				mark_focus_tree_layout_dirty = yes
+				if = {
+					limit = { is_ai = no }
+					country_event = { id = agx.233 hours = 2 }
+				}
+			}
+			if = {
+				limit = {
+					date > 2020.10.15
+					NOT = { has_country_flag = agx_sh_mil }
+					NOT = { has_country_flag = agx_em_guerra }
+				}
+				set_country_flag = agx_sh_mil
+				mark_focus_tree_layout_dirty = yes
+				if = {
+					limit = { is_ai = no }
+					country_event = { id = agx.237 hours = 2 }
+				}
+			}
+			if = {
+				limit = {
+					date > 2021.2.1
+					NOT = { has_country_flag = agx_sh_mundo }
+					NOT = { has_country_flag = agx_em_guerra }
+				}
+				set_country_flag = agx_sh_mundo
+				mark_focus_tree_layout_dirty = yes
+				if = {
+					limit = { is_ai = no }
+					country_event = { id = agx.238 hours = 2 }
+				}
+			}
+			if = {
+				limit = {
+					date > 2021.4.10
+					NOT = { has_country_flag = agx_sh_soc }
+					NOT = { has_country_flag = agx_em_guerra }
+				}
+				set_country_flag = agx_sh_soc
+				mark_focus_tree_layout_dirty = yes
+				if = {
+					limit = { is_ai = no }
+					country_event = { id = agx.239 hours = 2 }
+				}
+			}
+			if = {
+				limit = {
+					date > 2021.7.1
+					NOT = { has_country_flag = agx_ini3 }
+					NOT = { has_country_flag = agx_em_guerra }
+				}
+				set_country_flag = agx_ini3
+				mark_focus_tree_layout_dirty = yes
+				if = {
+					limit = { is_ai = no }
+					country_event = { id = agx.234 hours = 2 }
+				}
+			}
+			if = {
+				limit = {
+					date > 2021.3.1
+					NOT = { has_country_flag = agx_fmi_2021_3_1 }
+					NOT = { has_country_flag = agx_em_guerra }
+					OR = {
+						has_idea = AGXI_divida
+						has_idea = AGXI_programa_fmi
+					}
+				}
+				set_country_flag = agx_fmi_2021_3_1
+				set_country_flag = agx_fmi_prazo
+				country_event = { id = agx.117 hours = 8 }
+			}
+			if = {
+				limit = {
+					date > 2022.3.1
+					NOT = { has_country_flag = agx_fmi_2022_3_1 }
+					NOT = { has_country_flag = agx_em_guerra }
+					OR = {
+						has_idea = AGXI_divida
+						has_idea = AGXI_programa_fmi
+					}
+				}
+				set_country_flag = agx_fmi_2022_3_1
+				set_country_flag = agx_fmi_prazo
+				country_event = { id = agx.117 hours = 8 }
+			}
+			if = {
+				limit = {
+					date > 2022.9.1
+					NOT = { has_country_flag = agx_fmi_2022_9_1 }
+					NOT = { has_country_flag = agx_em_guerra }
+					OR = {
+						has_idea = AGXI_divida
+						has_idea = AGXI_programa_fmi
+					}
+				}
+				set_country_flag = agx_fmi_2022_9_1
+				set_country_flag = agx_fmi_prazo
+				country_event = { id = agx.117 hours = 8 }
+			}
+			if = {
+				limit = {
+					date > 2023.3.1
+					NOT = { has_country_flag = agx_fmi_2023_3_1 }
+					NOT = { has_country_flag = agx_em_guerra }
+					OR = {
+						has_idea = AGXI_divida
+						has_idea = AGXI_programa_fmi
+					}
+				}
+				set_country_flag = agx_fmi_2023_3_1
+				set_country_flag = agx_fmi_prazo
+				country_event = { id = agx.117 hours = 8 }
+			}
+			if = {
+				limit = {
+					date > 2023.5.1
+					NOT = { has_country_flag = agx_corrida_viu }
+					NOT = { has_country_flag = agx_em_guerra }
+					NOT = { has_country_flag = agx_presidenciais }
+				}
+				set_country_flag = agx_corrida_viu
+				set_country_flag = agx_corrida
+			}
+			if = {
+				limit = {
+					date > 2020.7.20
+					NOT = { has_country_flag = agx_data_73 }
+					NOT = { has_country_flag = agx_em_guerra }
+				}
+				set_country_flag = agx_data_73
+				country_event = { id = agx.73 hours = 6 }
+			}
+			if = {
+				limit = {
+					date > 2021.9.1
+					NOT = { has_country_flag = agx_data_c }
+					NOT = { has_country_flag = agx_em_guerra }
+				}
+				set_country_flag = agx_data_c
+				agx_campanha_abre = yes
+			}
+			if = {
+				limit = {
+					date > 2021.11.13
+					NOT = { has_country_flag = agx_data_10 }
+					NOT = { has_country_flag = agx_em_guerra }
+				}
+				set_country_flag = agx_data_10
+				country_event = { id = agx.10 hours = 6 }
+			}
+			if = {
+				limit = {
+					date > 2022.12.17
+					NOT = { has_country_flag = agx_data_70 }
+					NOT = { has_country_flag = agx_em_guerra }
+				}
+				set_country_flag = agx_data_70
+				country_event = { id = agx.70 hours = 6 }
+			}
+			if = {
+				limit = {
+					date > 2023.2.1
+					NOT = { has_country_flag = agx_data_71 }
+					NOT = { has_country_flag = agx_em_guerra }
+				}
+				set_country_flag = agx_data_71
+				country_event = { id = agx.71 hours = 6 }
+			}
+			if = {
+				limit = {
+					date > 2023.10.21
+					NOT = { has_country_flag = agx_presidenciais }
+					NOT = { has_country_flag = agx_em_guerra }
+					NOT = { has_country_flag = agx_confederada }
+				}
+				set_country_flag = agx_presidenciais
+				country_event = { id = agx.20 hours = 6 }
+			}
+		}
+	}
+	on_monthly_ARG = {
+		random_events = {
+			60 = 0
+			5 = agx.80
+			5 = agx.81
+			5 = agx.82
+			5 = agx.83
+			5 = agx.84
+			5 = agx.85
+			5 = agx.86
+			5 = agx.87
+			5 = agx.88
+			5 = agx.89
+			5 = agx.90
+			5 = agx.91
+			5 = agx.111
+			5 = agx.112
+			5 = agx.113
+			5 = agx.95
+			5 = agx.96
+			5 = agx.97
+			5 = agx.98
+			5 = agx.114
+			5 = agx.115
+			5 = agx.116
+		}
+	}
+
+	on_weekly_AGJ = {
+		effect = {
+			agx_semana = yes
+			agx_malvinas = yes
+			agx_pulso = yes
+		}
+	}
+	on_monthly_AGJ = {
+		random_events = {
+			60 = 0
+			5 = agx.80
+			5 = agx.81
+			5 = agx.82
+			5 = agx.83
+			5 = agx.84
+			5 = agx.85
+			5 = agx.86
+			5 = agx.87
+			5 = agx.88
+			5 = agx.89
+			5 = agx.90
+			5 = agx.91
+			5 = agx.111
+			5 = agx.112
+			5 = agx.113
+			5 = agx.95
+			5 = agx.96
+			5 = agx.97
+			5 = agx.98
+			5 = agx.114
+			5 = agx.115
+			5 = agx.116
+		}
+	}
+
+	on_weekly_AGR = {
+		effect = {
+			agx_semana = yes
+			agx_malvinas = yes
+			agx_pulso = yes
+		}
+	}
+	on_monthly_AGR = {
+		random_events = {
+			60 = 0
+			5 = agx.80
+			5 = agx.81
+			5 = agx.82
+			5 = agx.83
+			5 = agx.84
+			5 = agx.85
+			5 = agx.86
+			5 = agx.87
+			5 = agx.88
+			5 = agx.89
+			5 = agx.90
+			5 = agx.91
+			5 = agx.111
+			5 = agx.112
+			5 = agx.113
+			5 = agx.95
+			5 = agx.96
+			5 = agx.97
+			5 = agx.98
+			5 = agx.114
+			5 = agx.115
+			5 = agx.116
+		}
+	}
+
+	on_weekly_AGN = {
+		effect = {
+			agx_semana = yes
+			agx_malvinas = yes
+			agx_pulso = yes
+		}
+	}
+	on_monthly_AGN = {
+		random_events = {
+			60 = 0
+			5 = agx.80
+			5 = agx.81
+			5 = agx.82
+			5 = agx.83
+			5 = agx.84
+			5 = agx.85
+			5 = agx.86
+			5 = agx.87
+			5 = agx.88
+			5 = agx.89
+			5 = agx.90
+			5 = agx.91
+			5 = agx.111
+			5 = agx.112
+			5 = agx.113
+			5 = agx.95
+			5 = agx.96
+			5 = agx.97
+			5 = agx.98
+			5 = agx.114
+			5 = agx.115
+			5 = agx.116
+		}
+	}
+
+	on_weekly_AGC = {
+		effect = {
+			agx_semana = yes
+			agx_malvinas = yes
+			agx_pulso = yes
+		}
+	}
+	on_monthly_AGC = {
+		random_events = {
+			60 = 0
+			5 = agx.80
+			5 = agx.81
+			5 = agx.82
+			5 = agx.83
+			5 = agx.84
+			5 = agx.85
+			5 = agx.86
+			5 = agx.87
+			5 = agx.88
+			5 = agx.89
+			5 = agx.90
+			5 = agx.91
+			5 = agx.111
+			5 = agx.112
+			5 = agx.113
+			5 = agx.95
+			5 = agx.96
+			5 = agx.97
+			5 = agx.98
+			5 = agx.114
+			5 = agx.115
+			5 = agx.116
+		}
+	}
+
+	on_weekly_AGP = {
+		effect = {
+			agx_semana = yes
+			agx_malvinas = yes
+			agx_pulso = yes
+		}
+	}
+	on_monthly_AGP = {
+		random_events = {
+			60 = 0
+			5 = agx.80
+			5 = agx.81
+			5 = agx.82
+			5 = agx.83
+			5 = agx.84
+			5 = agx.85
+			5 = agx.86
+			5 = agx.87
+			5 = agx.88
+			5 = agx.89
+			5 = agx.90
+			5 = agx.91
+			5 = agx.111
+			5 = agx.112
+			5 = agx.113
+			5 = agx.95
+			5 = agx.96
+			5 = agx.97
+			5 = agx.98
+			5 = agx.114
+			5 = agx.115
+			5 = agx.116
+		}
+	}
+
+	on_weekly_AGL = {
+		effect = {
+			agx_semana = yes
+			agx_malvinas = yes
+			agx_pulso = yes
+		}
+	}
+	on_monthly_AGL = {
+		random_events = {
+			60 = 0
+			5 = agx.80
+			5 = agx.81
+			5 = agx.82
+			5 = agx.83
+			5 = agx.84
+			5 = agx.85
+			5 = agx.86
+			5 = agx.87
+			5 = agx.88
+			5 = agx.89
+			5 = agx.90
+			5 = agx.91
+			5 = agx.111
+			5 = agx.112
+			5 = agx.113
+			5 = agx.95
+			5 = agx.96
+			5 = agx.97
+			5 = agx.98
+			5 = agx.114
+			5 = agx.115
+			5 = agx.116
+		}
+	}
+
+	on_weekly_AGQ = {
+		effect = {
+			agx_semana = yes
+			agx_malvinas = yes
+			agx_pulso = yes
+		}
+	}
+	on_monthly_AGQ = {
+		random_events = {
+			60 = 0
+			5 = agx.80
+			5 = agx.81
+			5 = agx.82
+			5 = agx.83
+			5 = agx.84
+			5 = agx.85
+			5 = agx.86
+			5 = agx.87
+			5 = agx.88
+			5 = agx.89
+			5 = agx.90
+			5 = agx.91
+			5 = agx.111
+			5 = agx.112
+			5 = agx.113
+			5 = agx.95
+			5 = agx.96
+			5 = agx.97
+			5 = agx.98
+			5 = agx.114
+			5 = agx.115
+			5 = agx.116
+		}
+	}
+
+	on_weekly_AGH = {
+		effect = {
+			agx_semana = yes
+			agx_malvinas = yes
+			agx_pulso = yes
+		}
+	}
+	on_monthly_AGH = {
+		random_events = {
+			60 = 0
+			5 = agx.80
+			5 = agx.81
+			5 = agx.82
+			5 = agx.83
+			5 = agx.84
+			5 = agx.85
+			5 = agx.86
+			5 = agx.87
+			5 = agx.88
+			5 = agx.89
+			5 = agx.90
+			5 = agx.91
+			5 = agx.111
+			5 = agx.112
+			5 = agx.113
+			5 = agx.95
+			5 = agx.96
+			5 = agx.97
+			5 = agx.98
+			5 = agx.114
+			5 = agx.115
+			5 = agx.116
+		}
+	}
+
+	on_weekly_AGT = {
+		effect = {
+			agx_semana = yes
+			agx_malvinas = yes
+			agx_pulso = yes
+		}
+	}
+	on_monthly_AGT = {
+		random_events = {
+			60 = 0
+			5 = agx.80
+			5 = agx.81
+			5 = agx.82
+			5 = agx.83
+			5 = agx.84
+			5 = agx.85
+			5 = agx.86
+			5 = agx.87
+			5 = agx.88
+			5 = agx.89
+			5 = agx.90
+			5 = agx.91
+			5 = agx.111
+			5 = agx.112
+			5 = agx.113
+			5 = agx.95
+			5 = agx.96
+			5 = agx.97
+			5 = agx.98
+			5 = agx.114
+			5 = agx.115
+			5 = agx.116
+		}
+	}
+
+	on_weekly_AGF = {
+		effect = {
+			agx_semana = yes
+			agx_malvinas = yes
+			agx_pulso = yes
+		}
+	}
+	on_monthly_AGF = {
+		random_events = {
+			60 = 0
+			5 = agx.80
+			5 = agx.81
+			5 = agx.82
+			5 = agx.83
+			5 = agx.84
+			5 = agx.85
+			5 = agx.86
+			5 = agx.87
+			5 = agx.88
+			5 = agx.89
+			5 = agx.90
+			5 = agx.91
+			5 = agx.111
+			5 = agx.112
+			5 = agx.113
+			5 = agx.95
+			5 = agx.96
+			5 = agx.97
+			5 = agx.98
+			5 = agx.114
+			5 = agx.115
+			5 = agx.116
+		}
+	}
+
+	on_capitulation = {
+		effect = {
+			if = {
+				limit = {
+					has_global_flag = agx_guerra
+					ROOT = { has_country_flag = agx_fac }
+				}
+				set_global_flag = skip_default_capitulation
+				if = {
+					limit = { FROM = { has_country_flag = agx_fac } }
+					FROM = { agx_rendicao = yes }
+				}
+				else = {
+					ROOT = {
+						random_other_country = {
+							limit = {
+								has_country_flag = agx_fac
+								has_war_with = ROOT
+							}
+							agx_rendicao = yes
+						}
+					}
+				}
+			}
+		}
+	}
+}

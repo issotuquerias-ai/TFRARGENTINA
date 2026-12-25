@@ -1,0 +1,708 @@
+# The Fire Rises: Argentina em Chamas 3.1
+# Submod nao oficial. Requer The Fire Rises e The Fire Redux.
+
+focus_tree = {
+	id = agx_arvore_gov_lla
+	country = {
+		factor = 0
+	}
+	default = no
+	reset_on_civilwar = no
+	continuous_focus_position = { x = 3000 y = 1400 }
+	initial_show_position = { focus = AGX_lla_raiz }
+	shared_focus = AGX_pampa
+	shared_focus = AGX_ffaa
+	shared_focus = AGX_cancilleria
+
+	focus = {
+		id = AGX_lla_raiz
+		icon = GFX_focus_AGX_lla_raiz
+		x = 12
+		y = 0
+		cost = 5
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		completion_reward = {
+			add_political_power = 80
+			add_ideas = AGXI_gov_lla
+			add_popularity = { ideology = market_liberal popularity = 0.05 }
+		}
+		ai_will_do = { factor = 10 }
+	}
+
+	focus = {
+		id = AGX_lla_serra
+		icon = GFX_focus_AGX_lla_serra
+		x = 4
+		y = 1
+		cost = 5
+		prerequisite = { focus = AGX_lla_raiz }
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+		completion_reward = {
+			set_temp_variable = { debt_var_temp = -8 }
+			add_debt = yes
+			set_temp_variable = { income_var_temp = 8 }
+			add_income = yes
+			add_stability = -0.05
+			add_ideas = AGXI_motosserra
+			if = {
+				limit = { has_idea = ARG_sinecure_nation }
+				remove_ideas = ARG_sinecure_nation
+			}
+		}
+		ai_will_do = { factor = 2 }
+	}
+
+	focus = {
+		id = AGX_lla_dnu
+		icon = GFX_focus_AGX_lla_dnu
+		x = 12
+		y = 1
+		cost = 5
+		prerequisite = { focus = AGX_lla_raiz }
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		completion_reward = {
+			add_political_power = 50
+			add_stability = -0.03
+		}
+		ai_will_do = { factor = 2 }
+	}
+
+	focus = {
+		id = AGX_lla_liqui
+		icon = GFX_focus_AGX_lla_liqui
+		x = 20
+		y = 1
+		cost = 5
+		prerequisite = { focus = AGX_lla_raiz }
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		completion_reward = {
+			set_temp_variable = { inflation_var_temp = 0.04 }
+			add_inflation = yes
+			set_temp_variable = { debt_var_temp = -10 }
+			add_debt = yes
+			add_stability = -0.03
+		}
+		ai_will_do = { factor = 2 }
+	}
+
+	focus = {
+		id = AGX_lla_estado
+		icon = GFX_focus_AGX_lla_estado
+		x = 2
+		y = 2
+		cost = 5
+		prerequisite = { focus = AGX_lla_serra }
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+		completion_reward = {
+			set_temp_variable = { debt_var_temp = -6 }
+			add_debt = yes
+			set_temp_variable = { poverty_development_var_temp = -0.05 }
+			add_poverty_development = yes
+			set_temp_variable = { income_var_temp = 5 }
+			add_income = yes
+		}
+		ai_will_do = { factor = 2 }
+	}
+
+	focus = {
+		id = AGX_lla_priv
+		icon = GFX_focus_AGX_lla_priv
+		x = 6
+		y = 2
+		cost = 5
+		prerequisite = { focus = AGX_lla_serra }
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+		completion_reward = {
+			set_temp_variable = { income_var_temp = 6 }
+			add_income = yes
+			add_stability = -0.03
+			if = {
+				limit = { has_idea = AGXI_ypf }
+				swap_ideas = { remove_idea = AGXI_ypf add_idea = AGXI_ypf_privada }
+			}
+			else_if = {
+				limit = { NOT = { has_idea = AGXI_ypf_privada } }
+				add_ideas = AGXI_ypf_privada
+			}
+		}
+		ai_will_do = { factor = 2 }
+	}
+
+	focus = {
+		id = AGX_lla_bases
+		icon = GFX_focus_AGX_lla_bases
+		x = 11
+		y = 2
+		cost = 5
+		prerequisite = { focus = AGX_lla_dnu }
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+		completion_reward = {
+			add_political_power = 40
+			set_temp_variable = { industrial_development_var_temp = 0.04 }
+			add_industrial_development = yes
+			add_ideas = AGXI_rigi
+			if = {
+				limit = { has_idea = ARG_syndicalist_mafia }
+				remove_ideas = ARG_syndicalist_mafia
+			}
+		}
+		ai_will_do = { factor = 2 }
+	}
+
+	focus = {
+		id = AGX_lla_ancap
+		icon = GFX_focus_AGX_lla_ancap
+		x = 16
+		y = 2
+		cost = 5
+		prerequisite = { focus = AGX_lla_dnu }
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		completion_reward = {
+			set_temp_variable = { academic_development_var_temp = -0.04 }
+			add_academic_development = yes
+			add_popularity = { ideology = market_liberal popularity = 0.04 }
+			add_stability = -0.02
+		}
+		ai_will_do = { factor = 2 }
+	}
+
+	focus = {
+		id = AGX_lla_carry
+		icon = GFX_focus_AGX_lla_carry
+		x = 21
+		y = 2
+		cost = 5
+		prerequisite = { focus = AGX_lla_liqui }
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+		completion_reward = {
+			set_temp_variable = { inflation_var_temp = -0.08 }
+			add_inflation = yes
+			set_temp_variable = { income_var_temp = 4 }
+			add_income = yes
+		}
+		ai_will_do = { factor = 2 }
+	}
+
+	focus = {
+		id = AGX_lla_dolar
+		icon = GFX_focus_AGX_lla_dolar
+		x = 10
+		y = 3
+		cost = 5
+		prerequisite = { focus = AGX_lla_bases }
+		mutually_exclusive = { focus = AGX_lla_peso }
+		allow_branch = {
+			has_country_flag = agx_ato2
+		}
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+		completion_reward = {
+			set_temp_variable = { inflation_var_temp = -0.12 }
+			add_inflation = yes
+			add_stability = -0.03
+			set_temp_variable = { income_var_temp = 4 }
+			add_income = yes
+			add_ideas = AGXI_dolarizacao
+			if = {
+				limit = { has_idea = ARG_argentinean_peso }
+				remove_ideas = ARG_argentinean_peso
+			}
+		}
+		ai_will_do = { factor = 2 }
+	}
+
+	focus = {
+		id = AGX_lla_peso
+		icon = GFX_focus_AGX_lla_peso
+		x = 15
+		y = 3
+		cost = 5
+		prerequisite = { focus = AGX_lla_bases }
+		mutually_exclusive = { focus = AGX_lla_dolar }
+		allow_branch = {
+			has_country_flag = agx_ato2
+		}
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+		completion_reward = {
+			set_temp_variable = { inflation_var_temp = -0.06 }
+			add_inflation = yes
+			set_temp_variable = { income_var_temp = 6 }
+			add_income = yes
+			add_stability = 0.02
+			add_ideas = AGXI_bandas
+		}
+		ai_will_do = { factor = 2 }
+	}
+
+	focus = {
+		id = AGX_lla_ocidente
+		icon = GFX_focus_AGX_lla_ocidente
+		x = 20
+		y = 3
+		cost = 5
+		prerequisite = { focus = AGX_lla_ancap focus = AGX_lla_carry }
+		allow_branch = {
+			has_country_flag = agx_ato2
+		}
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		completion_reward = {
+			if = {
+				limit = { country_exists = USA }
+				USA = { add_opinion_modifier = { target = ROOT modifier = AGX_op_p30 } }
+			}
+			if = {
+				limit = { country_exists = ISR }
+				ISR = { add_opinion_modifier = { target = ROOT modifier = AGX_op_p25 } }
+			}
+			if = {
+				limit = { country_exists = PRC }
+				PRC = { add_opinion_modifier = { target = ROOT modifier = AGX_op_m15 } }
+			}
+			add_political_power = 30
+		}
+		ai_will_do = { factor = 2 }
+	}
+
+	focus = {
+		id = AGX_lla_escolas
+		icon = GFX_focus_AGX_lla_escolas
+		x = 4
+		y = 4
+		cost = 5
+		prerequisite = { focus = AGX_lla_estado focus = AGX_lla_priv }
+		allow_branch = {
+			has_country_flag = agx_ato2
+		}
+		search_filters = { FOCUS_FILTER_RESEARCH }
+		completion_reward = {
+			set_temp_variable = { academic_development_var_temp = 0.05 }
+			add_academic_development = yes
+			add_stability = -0.03
+		}
+		ai_will_do = { factor = 2 }
+	}
+
+	focus = {
+		id = AGX_lla_rigi
+		icon = GFX_focus_AGX_lla_rigi
+		x = 10
+		y = 4
+		cost = 5
+		prerequisite = { focus = AGX_lla_dolar focus = AGX_lla_peso }
+		allow_branch = {
+			has_country_flag = agx_ato2
+		}
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+		completion_reward = {
+			set_temp_variable = { income_var_temp = 8 }
+			add_income = yes
+			agx_fabrica_civil = yes
+			agx_fabrica_civil = yes
+			set_temp_variable = { industrial_development_var_temp = 0.05 }
+			add_industrial_development = yes
+		}
+		ai_will_do = { factor = 2 }
+	}
+
+	focus = {
+		id = AGX_lla_nuclear
+		icon = GFX_focus_AGX_lla_nuclear
+		x = 18
+		y = 4
+		cost = 5
+		prerequisite = { focus = AGX_lla_ocidente }
+		allow_branch = {
+			has_country_flag = agx_ato2
+		}
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+		completion_reward = {
+			set_temp_variable = { academic_development_var_temp = 0.06 }
+			add_academic_development = yes
+			agx_escritorios = yes
+			agx_escritorios = yes
+		}
+		ai_will_do = { factor = 2 }
+	}
+
+	focus = {
+		id = AGX_lla_plebiscito
+		icon = GFX_focus_AGX_lla_plebiscito
+		x = 7
+		y = 5
+		cost = 5
+		prerequisite = { focus = AGX_lla_escolas }
+		prerequisite = { focus = AGX_lla_rigi }
+		allow_branch = {
+			has_country_flag = agx_ato3
+		}
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		completion_reward = {
+			add_popularity = { ideology = market_liberal popularity = 0.08 }
+			add_political_power = 60
+			add_stability = 0.04
+		}
+		ai_will_do = { factor = 2 }
+	}
+
+	focus = {
+		id = AGX_lla_fim
+		icon = GFX_focus_AGX_lla_fim
+		x = 13
+		y = 6
+		cost = 5
+		prerequisite = { focus = AGX_lla_plebiscito }
+		prerequisite = { focus = AGX_lla_nuclear }
+		allow_branch = {
+			has_country_flag = agx_ato3
+		}
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+		completion_reward = {
+			set_temp_variable = { income_var_temp = 14 }
+			add_income = yes
+			set_temp_variable = { inflation_var_temp = -0.08 }
+			add_inflation = yes
+			add_stability = 0.06
+			agx_se_fim_lla = yes
+			add_ideas = AGXI_alberdi
+		}
+		ai_will_do = { factor = 2 }
+	}
+
+	focus = {
+		id = AGX_llx1
+		icon = GFX_focus_AGX_llx1
+		x = 28
+		y = 1
+		cost = 5
+		prerequisite = { focus = AGX_lla_raiz }
+		allow_branch = {
+			has_country_flag = agx_ato2
+		}
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		completion_reward = {
+			custom_effect_tooltip = AGX_tt_gvn_m4
+			hidden_effect = {
+				add_to_variable = { agx_gvn = -4 }
+				clamp_variable = {
+					var = agx_gvn
+					min = 0
+					max = 100
+				}
+			}
+			add_political_power = 45
+		}
+		ai_will_do = { factor = 2 }
+	}
+
+	focus = {
+		id = AGX_llx2
+		icon = GFX_focus_AGX_llx2
+		x = 26
+		y = 2
+		cost = 5
+		prerequisite = { focus = AGX_llx1 }
+		mutually_exclusive = { focus = AGX_llx3 }
+		allow_branch = {
+			has_country_flag = agx_ato2
+		}
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		completion_reward = {
+			add_popularity = { ideology = market_liberal popularity = 0.05 }
+			custom_effect_tooltip = AGX_tt_gvn_m4
+			hidden_effect = {
+				add_to_variable = { agx_gvn = -4 }
+				clamp_variable = {
+					var = agx_gvn
+					min = 0
+					max = 100
+				}
+			}
+			custom_effect_tooltip = AGX_tt_tsn_p4
+			hidden_effect = {
+				add_to_variable = { agx_tsn = 4 }
+				clamp_variable = {
+					var = agx_tsn
+					min = 0
+					max = 100
+				}
+			}
+			add_political_power = 30
+		}
+		ai_will_do = { factor = 2 }
+	}
+
+	focus = {
+		id = AGX_llx3
+		icon = GFX_focus_AGX_llx3
+		x = 30
+		y = 2
+		cost = 5
+		prerequisite = { focus = AGX_llx1 }
+		mutually_exclusive = { focus = AGX_llx2 }
+		allow_branch = {
+			has_country_flag = agx_ato2
+		}
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		completion_reward = {
+			custom_effect_tooltip = AGX_tt_gvn_p10
+			hidden_effect = {
+				add_to_variable = { agx_gvn = 10 }
+				clamp_variable = {
+					var = agx_gvn
+					min = 0
+					max = 100
+				}
+			}
+			add_stability = 0.03
+		}
+		ai_will_do = { factor = 2 }
+	}
+
+	focus = {
+		id = AGX_llx4
+		icon = GFX_focus_AGX_llx4
+		x = 26
+		y = 3
+		cost = 5
+		prerequisite = { focus = AGX_llx2 focus = AGX_llx3 }
+		allow_branch = {
+			has_country_flag = agx_ato2
+		}
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		completion_reward = {
+			custom_effect_tooltip = AGX_tt_gvn_m3
+			hidden_effect = {
+				add_to_variable = { agx_gvn = -3 }
+				clamp_variable = {
+					var = agx_gvn
+					min = 0
+					max = 100
+				}
+			}
+			add_war_support = 0.04
+			army_experience = 10
+		}
+		ai_will_do = { factor = 2 }
+	}
+
+	focus = {
+		id = AGX_llx5
+		icon = GFX_focus_AGX_llx5
+		x = 30
+		y = 3
+		cost = 5
+		prerequisite = { focus = AGX_llx2 focus = AGX_llx3 }
+		allow_branch = {
+			has_country_flag = agx_ato2
+		}
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		completion_reward = {
+			custom_effect_tooltip = AGX_tt_tsn_p4
+			hidden_effect = {
+				add_to_variable = { agx_tsn = 4 }
+				clamp_variable = {
+					var = agx_tsn
+					min = 0
+					max = 100
+				}
+			}
+			add_popularity = { ideology = market_liberal popularity = 0.04 }
+			add_political_power = 20
+		}
+		ai_will_do = { factor = 2 }
+	}
+
+	focus = {
+		id = AGX_llx6
+		icon = GFX_focus_AGX_llx6
+		x = 28
+		y = 4
+		cost = 5
+		prerequisite = { focus = AGX_llx4 }
+		prerequisite = { focus = AGX_llx5 }
+		allow_branch = {
+			has_country_flag = agx_ato2
+		}
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		completion_reward = {
+			custom_effect_tooltip = AGX_tt_gvn_p8
+			hidden_effect = {
+				add_to_variable = { agx_gvn = 8 }
+				clamp_variable = {
+					var = agx_gvn
+					min = 0
+					max = 100
+				}
+			}
+			add_popularity = { ideology = market_liberal popularity = 0.05 }
+			add_stability = 0.03
+			add_political_power = 40
+		}
+		ai_will_do = { factor = 2 }
+	}
+
+	focus = {
+		id = AGX_lly1
+		icon = GFX_focus_AGX_lly1
+		x = 28
+		y = 6
+		cost = 5
+		prerequisite = { focus = AGX_lla_dolar focus = AGX_lla_peso }
+		allow_branch = {
+			has_country_flag = agx_ato3
+		}
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+		completion_reward = {
+			set_temp_variable = { income_var_temp = 8 }
+			add_income = yes
+			set_temp_variable = { debt_var_temp = 3 }
+			add_debt = yes
+		}
+		ai_will_do = { factor = 2 }
+	}
+
+	focus = {
+		id = AGX_lly2
+		icon = GFX_focus_AGX_lly2
+		x = 26
+		y = 7
+		cost = 5
+		prerequisite = { focus = AGX_lly1 }
+		allow_branch = {
+			has_country_flag = agx_ato3
+		}
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+		completion_reward = {
+			set_temp_variable = { industrial_development_var_temp = 0.05 }
+			add_industrial_development = yes
+			set_temp_variable = { income_var_temp = 4 }
+			add_income = yes
+			custom_effect_tooltip = AGX_tt_gvn_p2
+			hidden_effect = {
+				add_to_variable = { agx_gvn = 2 }
+				clamp_variable = {
+					var = agx_gvn
+					min = 0
+					max = 100
+				}
+			}
+		}
+		ai_will_do = { factor = 2 }
+	}
+
+	focus = {
+		id = AGX_lly3
+		icon = GFX_focus_AGX_lly3
+		x = 30
+		y = 7
+		cost = 5
+		prerequisite = { focus = AGX_lly1 }
+		allow_branch = {
+			has_country_flag = agx_ato3
+		}
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+		completion_reward = {
+			set_temp_variable = { income_var_temp = 8 }
+			add_income = yes
+			custom_effect_tooltip = AGX_tt_tsn_p5
+			hidden_effect = {
+				add_to_variable = { agx_tsn = 5 }
+				clamp_variable = {
+					var = agx_tsn
+					min = 0
+					max = 100
+				}
+			}
+			if = {
+				limit = { country_exists = USA }
+				USA = { add_opinion_modifier = { target = ROOT modifier = AGX_op_p5 } }
+			}
+		}
+		ai_will_do = { factor = 2 }
+	}
+
+	focus = {
+		id = AGX_lly4
+		icon = GFX_focus_AGX_lly4
+		x = 26
+		y = 8
+		cost = 5
+		prerequisite = { focus = AGX_lly2 }
+		allow_branch = {
+			has_country_flag = agx_ato3
+		}
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+		completion_reward = {
+			agx_fabrica_civil = yes
+			set_temp_variable = { income_var_temp = 6 }
+			add_income = yes
+			set_temp_variable = { industrial_development_var_temp = 0.03 }
+			add_industrial_development = yes
+		}
+		ai_will_do = { factor = 2 }
+	}
+
+	focus = {
+		id = AGX_lly5
+		icon = GFX_focus_AGX_lly5
+		x = 30
+		y = 8
+		cost = 5
+		prerequisite = { focus = AGX_lly3 }
+		allow_branch = {
+			has_country_flag = agx_ato3
+		}
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+		completion_reward = {
+			set_temp_variable = { debt_var_temp = -8 }
+			add_debt = yes
+			set_temp_variable = { income_var_temp = 6 }
+			add_income = yes
+			custom_effect_tooltip = AGX_tt_tsn_p8
+			hidden_effect = {
+				add_to_variable = { agx_tsn = 8 }
+				clamp_variable = {
+					var = agx_tsn
+					min = 0
+					max = 100
+				}
+			}
+			set_temp_variable = { poverty_development_var_temp = -0.04 }
+			add_poverty_development = yes
+		}
+		ai_will_do = { factor = 2 }
+	}
+
+	focus = {
+		id = AGX_lly6
+		icon = GFX_focus_AGX_lly6
+		x = 28
+		y = 9
+		cost = 5
+		prerequisite = { focus = AGX_lly4 }
+		prerequisite = { focus = AGX_lly5 }
+		allow_branch = {
+			has_country_flag = agx_ato3
+		}
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+		completion_reward = {
+			set_temp_variable = { income_var_temp = 10 }
+			add_income = yes
+			custom_effect_tooltip = AGX_tt_gvn_p8
+			hidden_effect = {
+				add_to_variable = { agx_gvn = 8 }
+				clamp_variable = {
+					var = agx_gvn
+					min = 0
+					max = 100
+				}
+			}
+			add_stability = 0.04
+			if = {
+				limit = { country_exists = USA }
+				USA = { add_opinion_modifier = { target = ROOT modifier = AGX_op_p10 } }
+			}
+		}
+		ai_will_do = { factor = 2 }
+	}
+
+}

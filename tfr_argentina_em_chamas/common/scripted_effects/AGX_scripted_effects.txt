@@ -1,0 +1,2315 @@
+# The Fire Rises: Argentina em Chamas 3.1
+# Submod nao oficial. Requer The Fire Rises e The Fire Redux.
+
+
+agx_fabrica_civil = {
+	random_owned_controlled_state = {
+		limit = {
+			is_core_of = ROOT
+		}
+		add_extra_state_shared_building_slots = 1
+		add_building_construction = { type = industrial_complex level = 1 instant_build = yes }
+	}
+}
+
+agx_fabrica_militar = {
+	random_owned_controlled_state = {
+		limit = {
+			is_core_of = ROOT
+		}
+		add_extra_state_shared_building_slots = 1
+		add_building_construction = { type = arms_factory level = 1 instant_build = yes }
+	}
+}
+
+agx_estaleiro = {
+	random_owned_controlled_state = {
+		limit = {
+			is_core_of = ROOT
+			is_coastal = yes
+		}
+		add_extra_state_shared_building_slots = 1
+		add_building_construction = { type = dockyard level = 1 instant_build = yes }
+	}
+}
+
+agx_escritorios = {
+	random_owned_controlled_state = {
+		limit = {
+			is_core_of = ROOT
+		}
+		add_extra_state_shared_building_slots = 1
+		add_building_construction = { type = office_park level = 1 instant_build = yes }
+	}
+}
+
+agx_infraestrutura = {
+	random_owned_controlled_state = {
+		limit = {
+			is_core_of = ROOT
+			infrastructure < 5
+		}
+		add_building_construction = { type = infrastructure level = 1 instant_build = yes }
+	}
+}
+
+agx_div_regular = {
+	hidden_effect = {
+		if = {
+			limit = { NOT = { has_template = "Regimento de Infantaria" } }
+			division_template = {
+				name = "Regimento de Infantaria"
+				regiments = {
+					infantry = { x = 0 y = 0 }
+					infantry = { x = 0 y = 1 }
+					infantry = { x = 1 y = 0 }
+					motorized = { x = 1 y = 1 }
+				}
+				support = {
+					artillery = { x = 0 y = 0 }
+					engineer = { x = 0 y = 1 }
+				}
+			}
+		}
+		random_owned_controlled_state = {
+			limit = { is_core_of = PREV }
+			create_unit = {
+				division = "name = \"Regimento de Infantaria\" division_template = \"Regimento de Infantaria\" start_experience_factor = 0.3 start_equipment_factor = 0.8"
+				owner = PREV
+			}
+		}
+	}
+}
+
+agx_div_milicia = {
+	hidden_effect = {
+		if = {
+			limit = { NOT = { has_template = "Milícia" } }
+			division_template = {
+				name = "Milícia"
+				regiments = {
+					militia = { x = 0 y = 0 }
+					militia = { x = 0 y = 1 }
+					militia = { x = 0 y = 2 }
+				}
+				support = {
+					recon = { x = 0 y = 0 }
+				}
+			}
+		}
+		random_owned_controlled_state = {
+			limit = { is_core_of = PREV }
+			create_unit = {
+				division = "name = \"Milícia\" division_template = \"Milícia\" start_experience_factor = 0.3 start_equipment_factor = 0.8"
+				owner = PREV
+			}
+		}
+	}
+}
+
+agx_div_federal = {
+	hidden_effect = {
+		if = {
+			limit = { NOT = { has_template = "Montonera" } }
+			division_template = {
+				name = "Montonera"
+				regiments = {
+					motorized = { x = 0 y = 0 }
+					motorized = { x = 0 y = 1 }
+					militia = { x = 1 y = 0 }
+				}
+				support = {
+					recon = { x = 0 y = 0 }
+				}
+			}
+		}
+		random_owned_controlled_state = {
+			limit = { is_core_of = PREV }
+			create_unit = {
+				division = "name = \"Montonera\" division_template = \"Montonera\" start_experience_factor = 0.3 start_equipment_factor = 0.8"
+				owner = PREV
+			}
+		}
+	}
+}
+
+agx_div_montanha = {
+	hidden_effect = {
+		if = {
+			limit = { NOT = { has_template = "Caçadores de Montanha" } }
+			division_template = {
+				name = "Caçadores de Montanha"
+				regiments = {
+					mountaineers = { x = 0 y = 0 }
+					mountaineers = { x = 0 y = 1 }
+					mountaineers = { x = 0 y = 2 }
+				}
+				support = {
+					engineer = { x = 0 y = 0 }
+					recon = { x = 0 y = 1 }
+				}
+			}
+		}
+		random_owned_controlled_state = {
+			limit = { is_core_of = PREV }
+			create_unit = {
+				division = "name = \"Caçadores de Montanha\" division_template = \"Caçadores de Montanha\" start_experience_factor = 0.3 start_equipment_factor = 0.8"
+				owner = PREV
+			}
+		}
+	}
+}
+
+agx_div_comandos = {
+	hidden_effect = {
+		if = {
+			limit = { NOT = { has_template = "Força de Intervenção Rápida" } }
+			division_template = {
+				name = "Força de Intervenção Rápida"
+				regiments = {
+					special_forces = { x = 0 y = 0 }
+					special_forces = { x = 0 y = 1 }
+					special_forces = { x = 1 y = 0 }
+				}
+				support = {
+					recon = { x = 0 y = 0 }
+					engineer = { x = 0 y = 1 }
+				}
+			}
+		}
+		random_owned_controlled_state = {
+			limit = { is_core_of = PREV }
+			create_unit = {
+				division = "name = \"Força de Intervenção Rápida\" division_template = \"Força de Intervenção Rápida\" start_experience_factor = 0.3 start_equipment_factor = 0.8"
+				owner = PREV
+			}
+		}
+	}
+}
+
+agx_se_confederacao = {
+	custom_effect_tooltip = AGX_tt_super
+	hidden_effect = {
+		every_country = {
+			limit = { is_ai = no }
+			set_country_flag = agx_se_confederacao_aberto
+			scoped_play_song = agx_m_novo_mundo
+		}
+	}
+}
+
+agx_se_virreinato = {
+	custom_effect_tooltip = AGX_tt_super
+	hidden_effect = {
+		every_country = {
+			limit = { is_ai = no }
+			set_country_flag = agx_se_virreinato_aberto
+			scoped_play_song = agx_m_mundo
+		}
+	}
+}
+
+agx_se_malvinas = {
+	custom_effect_tooltip = AGX_tt_super
+	hidden_effect = {
+		every_country = {
+			limit = { is_ai = no }
+			set_country_flag = agx_se_malvinas_aberto
+			scoped_play_song = agx_m_atlantico
+		}
+	}
+}
+
+agx_se_guerra = {
+	custom_effect_tooltip = AGX_tt_super
+	hidden_effect = {
+		every_country = {
+			limit = { is_ai = no }
+			set_country_flag = agx_se_guerra_aberto
+			scoped_play_song = agx_m_montanha
+		}
+	}
+}
+
+agx_se_paz = {
+	custom_effect_tooltip = AGX_tt_super
+	hidden_effect = {
+		every_country = {
+			limit = { is_ai = no }
+			set_country_flag = agx_se_paz_aberto
+			scoped_play_song = agx_m_ase
+		}
+	}
+}
+
+agx_se_mundial = {
+	custom_effect_tooltip = AGX_tt_super
+	hidden_effect = {
+		every_country = {
+			limit = { is_ai = no }
+			set_country_flag = agx_se_mundial_aberto
+			scoped_play_song = agx_m_mundial
+		}
+	}
+}
+
+agx_se_gov_pj = {
+	custom_effect_tooltip = AGX_tt_super
+	hidden_effect = {
+		every_country = {
+			limit = { is_ai = no }
+			set_country_flag = agx_se_gov_pj_aberto
+			scoped_play_song = agx_m_tango
+		}
+	}
+}
+
+agx_se_gov_jxc = {
+	custom_effect_tooltip = AGX_tt_super
+	hidden_effect = {
+		every_country = {
+			limit = { is_ai = no }
+			set_country_flag = agx_se_gov_jxc_aberto
+			scoped_play_song = agx_m_danubio
+		}
+	}
+}
+
+agx_se_gov_lla = {
+	custom_effect_tooltip = AGX_tt_super
+	hidden_effect = {
+		every_country = {
+			limit = { is_ai = no }
+			set_country_flag = agx_se_gov_lla_aberto
+			scoped_play_song = agx_m_choque
+		}
+	}
+}
+
+agx_se_gov_fit = {
+	custom_effect_tooltip = AGX_tt_super
+	hidden_effect = {
+		every_country = {
+			limit = { is_ai = no }
+			set_country_flag = agx_se_gov_fit_aberto
+			scoped_play_song = agx_m_internacional
+		}
+	}
+}
+
+agx_se_gov_fed = {
+	custom_effect_tooltip = AGX_tt_super
+	hidden_effect = {
+		every_country = {
+			limit = { is_ai = no }
+			set_country_flag = agx_se_gov_fed_aberto
+			scoped_play_song = agx_m_novo_mundo
+		}
+	}
+}
+
+agx_se_fim_pj = {
+	custom_effect_tooltip = AGX_tt_super
+	hidden_effect = {
+		every_country = {
+			limit = { is_ai = no }
+			set_country_flag = agx_se_fim_pj_aberto
+			scoped_play_song = agx_m_abril
+		}
+	}
+}
+
+agx_se_fim_jxc = {
+	custom_effect_tooltip = AGX_tt_super
+	hidden_effect = {
+		every_country = {
+			limit = { is_ai = no }
+			set_country_flag = agx_se_fim_jxc_aberto
+			scoped_play_song = agx_m_reino
+		}
+	}
+}
+
+agx_se_fim_lla = {
+	custom_effect_tooltip = AGX_tt_super
+	hidden_effect = {
+		every_country = {
+			limit = { is_ai = no }
+			set_country_flag = agx_se_fim_lla_aberto
+			scoped_play_song = agx_m_rejouissance
+		}
+	}
+}
+
+agx_se_fim_fit = {
+	custom_effect_tooltip = AGX_tt_super
+	hidden_effect = {
+		every_country = {
+			limit = { is_ai = no }
+			set_country_flag = agx_se_fim_fit_aberto
+			scoped_play_song = agx_m_internacional
+		}
+	}
+}
+
+agx_se_fim_conf = {
+	custom_effect_tooltip = AGX_tt_super
+	hidden_effect = {
+		every_country = {
+			limit = { is_ai = no }
+			set_country_flag = agx_se_fim_conf_aberto
+			scoped_play_song = agx_m_abril
+		}
+	}
+}
+
+agx_se_v_arg = {
+	custom_effect_tooltip = AGX_tt_super
+	hidden_effect = {
+		every_country = {
+			limit = { is_ai = no }
+			set_country_flag = agx_se_v_arg_aberto
+			scoped_play_song = agx_m_abril
+		}
+	}
+}
+
+agx_se_v_pj = {
+	custom_effect_tooltip = AGX_tt_super
+	hidden_effect = {
+		every_country = {
+			limit = { is_ai = no }
+			set_country_flag = agx_se_v_pj_aberto
+			scoped_play_song = agx_m_rosa
+		}
+	}
+}
+
+agx_se_v_ros = {
+	custom_effect_tooltip = AGX_tt_super
+	hidden_effect = {
+		every_country = {
+			limit = { is_ai = no }
+			set_country_flag = agx_se_v_ros_aberto
+			scoped_play_song = agx_m_internacional
+		}
+	}
+}
+
+agx_se_v_jun = {
+	custom_effect_tooltip = AGX_tt_super
+	hidden_effect = {
+		every_country = {
+			limit = { is_ai = no }
+			set_country_flag = agx_se_v_jun_aberto
+			scoped_play_song = agx_m_quarteis
+		}
+	}
+}
+
+agx_se_v_cuy = {
+	custom_effect_tooltip = AGX_tt_super
+	hidden_effect = {
+		every_country = {
+			limit = { is_ai = no }
+			set_country_flag = agx_se_v_cuy_aberto
+			scoped_play_song = agx_m_montanha
+		}
+	}
+}
+
+agx_se_v_pat = {
+	custom_effect_tooltip = AGX_tt_super
+	hidden_effect = {
+		every_country = {
+			limit = { is_ai = no }
+			set_country_flag = agx_se_v_pat_aberto
+			scoped_play_song = agx_m_atlantico
+		}
+	}
+}
+
+agx_se_v_con = {
+	custom_effect_tooltip = AGX_tt_super
+	hidden_effect = {
+		every_country = {
+			limit = { is_ai = no }
+			set_country_flag = agx_se_v_con_aberto
+			scoped_play_song = agx_m_novo_mundo
+		}
+	}
+}
+
+agx_se_v_nor = {
+	custom_effect_tooltip = AGX_tt_super
+	hidden_effect = {
+		every_country = {
+			limit = { is_ai = no }
+			set_country_flag = agx_se_v_nor_aberto
+			scoped_play_song = agx_m_capricho
+		}
+	}
+}
+
+agx_se_v_cha = {
+	custom_effect_tooltip = AGX_tt_super
+	hidden_effect = {
+		every_country = {
+			limit = { is_ai = no }
+			set_country_flag = agx_se_v_cha_aberto
+			scoped_play_song = agx_m_toccata
+		}
+	}
+}
+
+agx_se_v_tac = {
+	custom_effect_tooltip = AGX_tt_super
+	hidden_effect = {
+		every_country = {
+			limit = { is_ai = no }
+			set_country_flag = agx_se_v_tac_aberto
+			scoped_play_song = agx_m_toccata
+		}
+	}
+}
+
+agx_se_v_for = {
+	custom_effect_tooltip = AGX_tt_super
+	hidden_effect = {
+		every_country = {
+			limit = { is_ai = no }
+			set_country_flag = agx_se_v_for_aberto
+			scoped_play_song = agx_m_rosa
+		}
+	}
+}
+
+agx_arranque = {
+	# Portugal nao esta na lista de paises com conteudo do The Fire Rises: repoe o que esse estatuto lhe tira
+	if = {
+		limit = {
+			has_idea = ai_disabled_production
+		}
+		remove_ideas = ai_disabled_production
+	}
+	country_lock_all_division_template = no
+	if = {
+		limit = {
+			amount_research_slots < 3
+		}
+		set_research_slots = 4
+	}
+	if = {
+		limit = {
+			NOT = { is_in_array = { economic_actions_array = token:print_money_economic_action } }
+		}
+		add_to_array = { economic_actions_array = token:print_money_economic_action }
+	}
+	if = {
+		limit = {
+			NOT = { is_in_array = { economic_actions_array = token:quantitative_tightening_economic_action } }
+		}
+		add_to_array = { economic_actions_array = token:quantitative_tightening_economic_action }
+	}
+	if = {
+		limit = {
+			NOT = { is_in_array = { economic_actions_array = token:war_taxes_economic_action } }
+		}
+		add_to_array = { economic_actions_array = token:war_taxes_economic_action }
+	}
+	if = {
+		limit = {
+			NOT = { is_in_array = { economic_actions_array = token:develop_state_economic_action } }
+		}
+		add_to_array = { economic_actions_array = token:develop_state_economic_action }
+	}
+}
+
+agx_gov_pj = {
+	add_popularity = { ideology = libertarian_socialist popularity = 0.25 }
+	hidden_effect = {
+		if = {
+			limit = { NOT = { has_character = AGX_massa } }
+			recruit_character = AGX_massa
+		}
+	}
+	promote_character = { character = AGX_massa ideology = reformist_socialism }
+	set_politics = { ruling_party = libertarian_socialist elections_allowed = yes }
+	change_government_type_presidential_republic = yes
+	set_party_name = { ideology = libertarian_socialist long_name = AGX_gpart_pj_longo name = AGX_gpart_pj }
+	clr_country_flag = agx_campanha
+	hidden_effect = {
+		if = {
+			limit = {
+				has_government = libertarian_socialist
+				NOT = { has_country_leader = { character = AGX_massa ruling_only = yes } }
+				NOT = { has_country_leader = { name = AGX_massa ruling_only = yes } }
+			}
+			create_country_leader = {
+				name = AGX_massa
+				desc = AGX_massa_desc
+				picture = "gfx/leaders/ARG/ARG_massa_base.png"
+				expire = "2100.1.1.1"
+				ideology = reformist_socialism
+				traits = { AGX_chefe_governo }
+			}
+		}
+	}
+	hidden_effect = {
+		agx_atos_zero = yes
+		clr_country_flag = agx_g_pj
+		clr_country_flag = agx_g_jxc
+		clr_country_flag = agx_g_lla
+		clr_country_flag = agx_g_fit
+		set_country_flag = agx_g_pj
+		set_variable = { agx_gvn = 60 }
+		set_variable = { agx_tsn = 35 }
+		load_focus_tree = { tree = agx_arvore_gov_pj keep_completed = yes }
+		mark_focus_tree_layout_dirty = yes
+	}
+	agx_se_gov_pj = yes
+}
+
+agx_gov_jxc_b = {
+	add_popularity = { ideology = conservative popularity = 0.25 }
+	hidden_effect = {
+		if = {
+			limit = { NOT = { has_character = AGX_bullrich } }
+			recruit_character = AGX_bullrich
+		}
+	}
+	promote_character = { character = AGX_bullrich ideology = constitutionalist }
+	set_politics = { ruling_party = conservative elections_allowed = yes }
+	change_government_type_presidential_republic = yes
+	set_party_name = { ideology = conservative long_name = AGX_gpart_jxc_b_longo name = AGX_gpart_jxc_b }
+	clr_country_flag = agx_campanha
+	hidden_effect = {
+		if = {
+			limit = {
+				has_government = conservative
+				NOT = { has_country_leader = { character = AGX_bullrich ruling_only = yes } }
+				NOT = { has_country_leader = { name = AGX_bullrich ruling_only = yes } }
+			}
+			create_country_leader = {
+				name = AGX_bullrich
+				desc = AGX_bullrich_desc
+				picture = "gfx/leaders/AGX/bullrich.png"
+				expire = "2100.1.1.1"
+				ideology = constitutionalist
+				traits = { AGX_chefe_governo }
+			}
+		}
+	}
+	hidden_effect = {
+		agx_atos_zero = yes
+		clr_country_flag = agx_g_pj
+		clr_country_flag = agx_g_jxc
+		clr_country_flag = agx_g_lla
+		clr_country_flag = agx_g_fit
+		set_country_flag = agx_g_jxc
+		set_variable = { agx_gvn = 60 }
+		set_variable = { agx_tsn = 35 }
+		load_focus_tree = { tree = agx_arvore_gov_jxc keep_completed = yes }
+		mark_focus_tree_layout_dirty = yes
+	}
+	agx_se_gov_jxc = yes
+}
+
+agx_gov_jxc_l = {
+	add_popularity = { ideology = conservative popularity = 0.25 }
+	hidden_effect = {
+		if = {
+			limit = { NOT = { has_character = AGX_larreta } }
+			recruit_character = AGX_larreta
+		}
+	}
+	promote_character = { character = AGX_larreta ideology = right_centrist }
+	set_politics = { ruling_party = conservative elections_allowed = yes }
+	change_government_type_presidential_republic = yes
+	set_party_name = { ideology = conservative long_name = AGX_gpart_jxc_l_longo name = AGX_gpart_jxc_l }
+	clr_country_flag = agx_campanha
+	hidden_effect = {
+		if = {
+			limit = {
+				has_government = conservative
+				NOT = { has_country_leader = { character = AGX_larreta ruling_only = yes } }
+				NOT = { has_country_leader = { name = AGX_larreta ruling_only = yes } }
+			}
+			create_country_leader = {
+				name = AGX_larreta
+				desc = AGX_larreta_desc
+				picture = "gfx/leaders/AGX/larreta.png"
+				expire = "2100.1.1.1"
+				ideology = right_centrist
+				traits = { AGX_chefe_governo }
+			}
+		}
+	}
+	hidden_effect = {
+		agx_atos_zero = yes
+		clr_country_flag = agx_g_pj
+		clr_country_flag = agx_g_jxc
+		clr_country_flag = agx_g_lla
+		clr_country_flag = agx_g_fit
+		set_country_flag = agx_g_jxc
+		set_variable = { agx_gvn = 60 }
+		set_variable = { agx_tsn = 35 }
+		load_focus_tree = { tree = agx_arvore_gov_jxc keep_completed = yes }
+		mark_focus_tree_layout_dirty = yes
+	}
+	agx_se_gov_jxc = yes
+}
+
+agx_gov_lla = {
+	add_popularity = { ideology = market_liberal popularity = 0.25 }
+	hidden_effect = {
+		if = {
+			limit = { NOT = { has_character = AGX_milei } }
+			recruit_character = AGX_milei
+		}
+	}
+	promote_character = { character = AGX_milei ideology = right_libertarianism }
+	set_politics = { ruling_party = market_liberal elections_allowed = yes }
+	change_government_type_presidential_republic = yes
+	set_party_name = { ideology = market_liberal long_name = AGX_gpart_lla_longo name = AGX_gpart_lla }
+	clr_country_flag = agx_campanha
+	hidden_effect = {
+		if = {
+			limit = {
+				has_government = market_liberal
+				NOT = { has_country_leader = { character = AGX_milei ruling_only = yes } }
+				NOT = { has_country_leader = { name = AGX_milei ruling_only = yes } }
+			}
+			create_country_leader = {
+				name = AGX_milei
+				desc = AGX_milei_desc
+				picture = "gfx/leaders/ARG/ARG_Javier_Milei.png"
+				expire = "2100.1.1.1"
+				ideology = right_libertarianism
+				traits = { AGX_chefe_governo }
+			}
+		}
+	}
+	hidden_effect = {
+		agx_atos_zero = yes
+		clr_country_flag = agx_g_pj
+		clr_country_flag = agx_g_jxc
+		clr_country_flag = agx_g_lla
+		clr_country_flag = agx_g_fit
+		set_country_flag = agx_g_lla
+		set_variable = { agx_gvn = 60 }
+		set_variable = { agx_tsn = 35 }
+		load_focus_tree = { tree = agx_arvore_gov_lla keep_completed = yes }
+		mark_focus_tree_layout_dirty = yes
+	}
+	agx_se_gov_lla = yes
+}
+
+agx_gov_fit = {
+	add_popularity = { ideology = communist popularity = 0.25 }
+	hidden_effect = {
+		if = {
+			limit = { NOT = { has_character = AGX_bregman } }
+			recruit_character = AGX_bregman
+		}
+	}
+	promote_character = { character = AGX_bregman ideology = trotskyism }
+	set_politics = { ruling_party = communist elections_allowed = yes }
+	change_government_type_presidential_republic = yes
+	set_party_name = { ideology = communist long_name = AGX_gpart_fit_longo name = AGX_gpart_fit }
+	clr_country_flag = agx_campanha
+	hidden_effect = {
+		if = {
+			limit = {
+				has_government = communist
+				NOT = { has_country_leader = { character = AGX_bregman ruling_only = yes } }
+				NOT = { has_country_leader = { name = AGX_bregman ruling_only = yes } }
+			}
+			create_country_leader = {
+				name = AGX_bregman
+				desc = AGX_bregman_desc
+				picture = "gfx/leaders/AGX/bregman.png"
+				expire = "2100.1.1.1"
+				ideology = trotskyism
+				traits = { AGX_chefe_governo }
+			}
+		}
+	}
+	hidden_effect = {
+		agx_atos_zero = yes
+		clr_country_flag = agx_g_pj
+		clr_country_flag = agx_g_jxc
+		clr_country_flag = agx_g_lla
+		clr_country_flag = agx_g_fit
+		set_country_flag = agx_g_fit
+		set_variable = { agx_gvn = 60 }
+		set_variable = { agx_tsn = 35 }
+		load_focus_tree = { tree = agx_arvore_gov_fit keep_completed = yes }
+		mark_focus_tree_layout_dirty = yes
+	}
+	agx_se_gov_fit = yes
+}
+
+agx_gov_fed = {
+	add_popularity = { ideology = social_liberal popularity = 0.25 }
+	hidden_effect = {
+		if = {
+			limit = { NOT = { has_character = AGX_schiaretti } }
+			recruit_character = AGX_schiaretti
+		}
+	}
+	promote_character = { character = AGX_schiaretti ideology = centrist }
+	set_politics = { ruling_party = social_liberal elections_allowed = yes }
+	change_government_type_presidential_republic = yes
+	set_party_name = { ideology = social_liberal long_name = AGX_gpart_fed_longo name = AGX_gpart_fed }
+	clr_country_flag = agx_campanha
+	hidden_effect = {
+		if = {
+			limit = {
+				has_government = social_liberal
+				NOT = { has_country_leader = { character = AGX_schiaretti ruling_only = yes } }
+				NOT = { has_country_leader = { name = AGX_schiaretti ruling_only = yes } }
+			}
+			create_country_leader = {
+				name = AGX_schiaretti
+				desc = AGX_schiaretti_desc
+				picture = "gfx/leaders/AGX/schiaretti.png"
+				expire = "2100.1.1.1"
+				ideology = centrist
+				traits = { AGX_chefe_governo }
+			}
+		}
+	}
+	hidden_effect = {
+		agx_atos_zero = yes
+		clr_country_flag = agx_g_pj
+		clr_country_flag = agx_g_jxc
+		clr_country_flag = agx_g_lla
+		clr_country_flag = agx_g_fit
+		set_country_flag = agx_g_fed
+		set_variable = { agx_gvn = 60 }
+		set_variable = { agx_tsn = 35 }
+	}
+	custom_effect_tooltip = AGX_tt_fed
+	set_country_flag = agx_liga
+	hidden_effect = {
+		if = {
+			limit = { has_country_flag = agx_unificador }
+			agx_abre_confederacao = yes
+		}
+	}
+	agx_se_gov_fed = yes
+}
+
+agx_campanha_abre = {
+	custom_effect_tooltip = AGX_tt_campanha
+	set_country_flag = agx_campanha
+}
+
+agx_abre_confederacao = {
+	if = {
+		limit = { NOT = { has_country_flag = agx_confederada } }
+		set_country_flag = agx_confederada
+		clr_country_flag = agx_campanha
+		add_popularity = { ideology = conservative popularity = 0.25 }
+		hidden_effect = {
+			if = {
+				limit = { NOT = { has_character = AGX_conselho_federal } }
+				recruit_character = AGX_conselho_federal
+			}
+		}
+		promote_character = { character = AGX_conselho_federal ideology = constitutionalist }
+		set_politics = { ruling_party = conservative elections_allowed = yes }
+		set_party_name = { ideology = conservative long_name = AGX_partido_con_longo name = AGX_partido_con }
+		change_government_type_directorial_system = yes
+		hidden_effect = {
+			if = {
+				limit = {
+					has_government = conservative
+					NOT = { has_country_leader = { character = AGX_conselho_federal ruling_only = yes } }
+					NOT = { has_country_leader = { name = AGX_conselho_federal ruling_only = yes } }
+				}
+				create_country_leader = {
+					name = AGX_conselho_federal
+					desc = AGX_conselho_federal_desc
+					picture = "gfx/leaders/AGX/conselho_federal.png"
+					expire = "2100.1.1.1"
+					ideology = constitutionalist
+					traits = { AGX_conselho }
+				}
+			}
+		}
+		set_cosmetic_tag = AGX_CONFEDERACAO
+		hidden_effect = {
+			agx_atos_zero = yes
+			load_focus_tree = { tree = agx_arvore_conf keep_completed = yes }
+			mark_focus_tree_layout_dirty = yes
+			news_event = { id = agx.61 hours = 6 }
+		}
+	}
+}
+
+agx_abre_grande = {
+	hidden_effect = {
+		agx_atos_zero = yes
+		load_focus_tree = { tree = agx_arvore_grande keep_completed = yes }
+		mark_focus_tree_layout_dirty = yes
+	}
+}
+
+agx_malvinas = {
+	hidden_effect = {
+		if = {
+			limit = {
+				owns_state = 299
+				NOT = { has_country_flag = agx_malvinas_nossas }
+			}
+			set_country_flag = agx_malvinas_nossas
+			add_state_core = 299
+			if = {
+				limit = { owns_state = 720 }
+				add_state_core = 720
+			}
+			add_stability = 0.05
+			add_political_power = 50
+			agx_se_malvinas = yes
+			news_event = { id = agx.64 hours = 6 }
+		}
+	}
+}
+
+agx_fac_base = {
+	set_country_flag = agx_fac
+	set_country_flag = agx_em_guerra
+	agx_atos_zero = yes
+	set_variable = { agx_leg = 40 }
+	if = {
+		limit = { NOT = { original_tag = ARG } }
+		inherit_technology = ARG
+		new_country = yes
+	}
+	if = {
+		limit = { has_idea = ai_disabled_production }
+		remove_ideas = ai_disabled_production
+	}
+	country_lock_all_division_template = no
+	add_equipment_to_stockpile = { type = infantry_equipment amount = 4000 producer = ARG }
+	add_equipment_to_stockpile = { type = support_equipment amount = 150 producer = ARG }
+	add_equipment_to_stockpile = { type = motorized_equipment amount = 200 producer = ARG }
+	add_equipment_to_stockpile = { type = artillery_equipment amount = 80 producer = ARG }
+	add_manpower = 18000
+	add_political_power = 60
+	add_command_power = 30
+	add_ideas = AGXI_cercada
+	set_rule = { can_create_factions = no }
+}
+
+agx_nasce_pj = {
+	AGJ = {
+		if = {
+			limit = { NOT = { country_exists = AGJ } }
+			set_country_flag = agx_f_pj
+			add_state_core = 511
+			if = {
+				limit = { ARG = { OR = { owns_state = 511 controls_state = 511 } } }
+				transfer_state = 511
+			}
+			add_state_core = 1573
+			if = {
+				limit = { ARG = { OR = { owns_state = 1573 controls_state = 1573 } } }
+				transfer_state = 1573
+			}
+			add_state_core = 1574
+			if = {
+				limit = { ARG = { OR = { owns_state = 1574 controls_state = 1574 } } }
+				transfer_state = 1574
+			}
+			add_state_core = 1555
+			if = {
+				limit = { ARG = { OR = { owns_state = 1555 controls_state = 1555 } } }
+				transfer_state = 1555
+			}
+			agx_fac_base = yes
+			set_variable = { agx_leg = 42 }
+			load_oob = "AGX_AGJ"
+			change_government_type_provisional_government = yes
+			set_party_name = { ideology = libertarian_socialist long_name = AGX_partido_pj_longo name = AGX_partido_pj }
+			load_focus_tree = { tree = agx_arvore_g_pj keep_completed = yes }
+		}
+	}
+}
+
+agx_nasce_ros = {
+	AGR = {
+		if = {
+			limit = { NOT = { country_exists = AGR } }
+			set_country_flag = agx_f_ros
+			add_state_core = 1553
+			if = {
+				limit = { ARG = { OR = { owns_state = 1553 controls_state = 1553 } } }
+				transfer_state = 1553
+			}
+			agx_fac_base = yes
+			set_variable = { agx_leg = 42 }
+			load_oob = "AGX_AGR"
+			change_government_type_revolutionary_front = yes
+			set_party_name = { ideology = communist long_name = AGX_partido_ros_longo name = AGX_partido_ros }
+			load_focus_tree = { tree = agx_arvore_g_ros keep_completed = yes }
+		}
+	}
+}
+
+agx_nasce_jun = {
+	AGN = {
+		if = {
+			limit = { NOT = { country_exists = AGN } }
+			set_country_flag = agx_f_jun
+			add_state_core = 1552
+			if = {
+				limit = { ARG = { OR = { owns_state = 1552 controls_state = 1552 } } }
+				transfer_state = 1552
+			}
+			agx_fac_base = yes
+			set_variable = { agx_leg = 28 }
+			load_oob = "AGX_AGN"
+			change_government_type_military_dictatorship = yes
+			set_party_name = { ideology = nationalist long_name = AGX_partido_jun_longo name = AGX_partido_jun }
+			load_focus_tree = { tree = agx_arvore_g_jun keep_completed = yes }
+		}
+	}
+}
+
+agx_nasce_cuy = {
+	AGC = {
+		if = {
+			limit = { NOT = { country_exists = AGC } }
+			set_country_flag = agx_f_cuy
+			add_state_core = 1550
+			if = {
+				limit = { ARG = { OR = { owns_state = 1550 controls_state = 1550 } } }
+				transfer_state = 1550
+			}
+			add_state_core = 1551
+			if = {
+				limit = { ARG = { OR = { owns_state = 1551 controls_state = 1551 } } }
+				transfer_state = 1551
+			}
+			agx_fac_base = yes
+			set_variable = { agx_leg = 42 }
+			load_oob = "AGX_AGC"
+			change_government_type_presidential_republic = yes
+			set_party_name = { ideology = market_liberal long_name = AGX_partido_cuy_longo name = AGX_partido_cuy }
+			load_focus_tree = { tree = agx_arvore_g_cuy keep_completed = yes }
+		}
+	}
+}
+
+agx_nasce_pat = {
+	AGP = {
+		if = {
+			limit = { NOT = { country_exists = AGP } }
+			set_country_flag = agx_f_pat
+			add_state_core = 1549
+			if = {
+				limit = { ARG = { OR = { owns_state = 1549 controls_state = 1549 } } }
+				transfer_state = 1549
+			}
+			add_state_core = 1570
+			if = {
+				limit = { ARG = { OR = { owns_state = 1570 controls_state = 1570 } } }
+				transfer_state = 1570
+			}
+			add_state_core = 512
+			if = {
+				limit = { ARG = { OR = { owns_state = 512 controls_state = 512 } } }
+				transfer_state = 512
+			}
+			agx_fac_base = yes
+			set_variable = { agx_leg = 42 }
+			load_oob = "AGX_AGP"
+			change_government_type_directorial_system = yes
+			set_party_name = { ideology = social_democrat long_name = AGX_partido_pat_longo name = AGX_partido_pat }
+			load_focus_tree = { tree = agx_arvore_g_pat keep_completed = yes }
+		}
+	}
+}
+
+agx_nasce_con = {
+	AGL = {
+		if = {
+			limit = { NOT = { country_exists = AGL } }
+			set_country_flag = agx_f_con
+			add_state_core = 1554
+			if = {
+				limit = { ARG = { OR = { owns_state = 1554 controls_state = 1554 } } }
+				transfer_state = 1554
+			}
+			add_state_core = 510
+			if = {
+				limit = { ARG = { OR = { owns_state = 510 controls_state = 510 } } }
+				transfer_state = 510
+			}
+			add_state_core = 1567
+			if = {
+				limit = { ARG = { OR = { owns_state = 1567 controls_state = 1567 } } }
+				transfer_state = 1567
+			}
+			agx_fac_base = yes
+			set_variable = { agx_leg = 42 }
+			load_oob = "AGX_AGL"
+			change_government_type_directorial_system = yes
+			set_party_name = { ideology = conservative long_name = AGX_partido_con_longo name = AGX_partido_con }
+			load_focus_tree = { tree = agx_arvore_g_con keep_completed = yes }
+		}
+	}
+}
+
+agx_nasce_nor = {
+	AGQ = {
+		if = {
+			limit = { NOT = { country_exists = AGQ } }
+			set_country_flag = agx_f_nor
+			add_state_core = 1566
+			if = {
+				limit = { ARG = { OR = { owns_state = 1566 controls_state = 1566 } } }
+				transfer_state = 1566
+			}
+			add_state_core = 508
+			if = {
+				limit = { ARG = { OR = { owns_state = 508 controls_state = 508 } } }
+				transfer_state = 508
+			}
+			agx_fac_base = yes
+			set_variable = { agx_leg = 42 }
+			load_oob = "AGX_AGQ"
+			change_government_type_provisional_government = yes
+			set_party_name = { ideology = libertarian_socialist long_name = AGX_partido_nor_longo name = AGX_partido_nor }
+			load_focus_tree = { tree = agx_arvore_g_nor keep_completed = yes }
+		}
+	}
+}
+
+agx_nasce_cha = {
+	AGH = {
+		if = {
+			limit = { NOT = { country_exists = AGH } }
+			set_country_flag = agx_f_cha
+			add_state_core = 509
+			if = {
+				limit = { ARG = { OR = { owns_state = 509 controls_state = 509 } } }
+				transfer_state = 509
+			}
+			add_state_core = 1565
+			if = {
+				limit = { ARG = { OR = { owns_state = 1565 controls_state = 1565 } } }
+				transfer_state = 1565
+			}
+			agx_fac_base = yes
+			set_variable = { agx_leg = 30 }
+			load_oob = "AGX_AGH"
+			change_government_type_presidential_dictatorship = yes
+			set_party_name = { ideology = authoritarian_democrat long_name = AGX_partido_cha_longo name = AGX_partido_cha }
+			load_focus_tree = { tree = agx_arvore_g_cha keep_completed = yes }
+		}
+	}
+}
+
+agx_nasce_tac = {
+	AGT = {
+		if = {
+			limit = { NOT = { country_exists = AGT } }
+			set_country_flag = agx_f_tac
+			add_state_core = 1572
+			if = {
+				limit = { ARG = { OR = { owns_state = 1572 controls_state = 1572 } } }
+				transfer_state = 1572
+			}
+			agx_fac_base = yes
+			set_variable = { agx_leg = 15 }
+			load_oob = "AGX_AGT"
+			change_government_type_fascist_dictatorship = yes
+			set_party_name = { ideology = fascist long_name = AGX_partido_tac_longo name = AGX_partido_tac }
+			load_focus_tree = { tree = agx_arvore_g_tac keep_completed = yes }
+		}
+	}
+}
+
+agx_nasce_for = {
+	AGF = {
+		if = {
+			limit = { NOT = { country_exists = AGF } }
+			set_country_flag = agx_f_for
+			add_state_core = 1568
+			if = {
+				limit = { ARG = { OR = { owns_state = 1568 controls_state = 1568 } } }
+				transfer_state = 1568
+			}
+			add_state_core = 1569
+			if = {
+				limit = { ARG = { OR = { owns_state = 1569 controls_state = 1569 } } }
+				transfer_state = 1569
+			}
+			agx_fac_base = yes
+			set_variable = { agx_leg = 42 }
+			load_oob = "AGX_AGF"
+			change_government_type_left_free_territory = yes
+			set_party_name = { ideology = libertarian_socialist long_name = AGX_partido_for_longo name = AGX_partido_for }
+			load_focus_tree = { tree = agx_arvore_g_for keep_completed = yes }
+		}
+	}
+}
+
+agx_guerra_comeca = {
+	custom_effect_tooltip = AGX_tt_guerra_comeca
+	hidden_effect = {
+		if = {
+			limit = {
+				original_tag = ARG
+				NOT = { has_global_flag = agx_guerra }
+			}
+			set_global_flag = agx_guerra
+			set_global_flag = agx_guerra_preparacao
+			set_country_flag = agx_f_arg
+			clr_country_flag = agx_campanha
+			set_country_flag = agx_presidenciais
+			508 = {
+				teleport_armies = {
+					to_state = 278
+					limit = { original_tag = ARG }
+				}
+			}
+			509 = {
+				teleport_armies = {
+					to_state = 278
+					limit = { original_tag = ARG }
+				}
+			}
+			510 = {
+				teleport_armies = {
+					to_state = 278
+					limit = { original_tag = ARG }
+				}
+			}
+			511 = {
+				teleport_armies = {
+					to_state = 278
+					limit = { original_tag = ARG }
+				}
+			}
+			512 = {
+				teleport_armies = {
+					to_state = 278
+					limit = { original_tag = ARG }
+				}
+			}
+			1549 = {
+				teleport_armies = {
+					to_state = 278
+					limit = { original_tag = ARG }
+				}
+			}
+			1550 = {
+				teleport_armies = {
+					to_state = 278
+					limit = { original_tag = ARG }
+				}
+			}
+			1551 = {
+				teleport_armies = {
+					to_state = 278
+					limit = { original_tag = ARG }
+				}
+			}
+			1552 = {
+				teleport_armies = {
+					to_state = 278
+					limit = { original_tag = ARG }
+				}
+			}
+			1553 = {
+				teleport_armies = {
+					to_state = 278
+					limit = { original_tag = ARG }
+				}
+			}
+			1554 = {
+				teleport_armies = {
+					to_state = 278
+					limit = { original_tag = ARG }
+				}
+			}
+			1555 = {
+				teleport_armies = {
+					to_state = 278
+					limit = { original_tag = ARG }
+				}
+			}
+			1565 = {
+				teleport_armies = {
+					to_state = 278
+					limit = { original_tag = ARG }
+				}
+			}
+			1566 = {
+				teleport_armies = {
+					to_state = 278
+					limit = { original_tag = ARG }
+				}
+			}
+			1567 = {
+				teleport_armies = {
+					to_state = 278
+					limit = { original_tag = ARG }
+				}
+			}
+			1568 = {
+				teleport_armies = {
+					to_state = 278
+					limit = { original_tag = ARG }
+				}
+			}
+			1569 = {
+				teleport_armies = {
+					to_state = 278
+					limit = { original_tag = ARG }
+				}
+			}
+			1570 = {
+				teleport_armies = {
+					to_state = 278
+					limit = { original_tag = ARG }
+				}
+			}
+			1572 = {
+				teleport_armies = {
+					to_state = 278
+					limit = { original_tag = ARG }
+				}
+			}
+			1573 = {
+				teleport_armies = {
+					to_state = 278
+					limit = { original_tag = ARG }
+				}
+			}
+			1574 = {
+				teleport_armies = {
+					to_state = 278
+					limit = { original_tag = ARG }
+				}
+			}
+			agx_nasce_pj = yes
+			agx_nasce_ros = yes
+			agx_nasce_jun = yes
+			agx_nasce_cuy = yes
+			agx_nasce_pat = yes
+			agx_nasce_con = yes
+			agx_nasce_nor = yes
+			agx_nasce_cha = yes
+			agx_nasce_tac = yes
+			agx_nasce_for = yes
+			agx_fac_base = yes
+			set_variable = { agx_leg = 60 }
+			load_oob = "AGX_ARG"
+			hidden_effect = {
+				if = {
+					limit = { NOT = { has_character = AGX_fx_arg } }
+					recruit_character = AGX_fx_arg
+				}
+			}
+			promote_character = { character = AGX_fx_arg ideology = centrist_pluralism }
+			add_popularity = { ideology = social_liberal popularity = 0.4 }
+			set_politics = { ruling_party = social_liberal elections_allowed = no }
+			set_party_name = { ideology = social_liberal long_name = AGX_partido_arg_longo name = AGX_partido_arg }
+			hidden_effect = {
+				if = {
+					limit = {
+						has_government = social_liberal
+						NOT = { has_country_leader = { character = AGX_fx_arg ruling_only = yes } }
+						NOT = { has_country_leader = { name = AGX_fx_arg ruling_only = yes } }
+					}
+					create_country_leader = {
+						name = AGX_fx_arg
+						desc = AGX_fx_arg_desc
+						picture = "gfx/Leaders/BRA/generic/BRA_genericgeneral_2.png"
+						expire = "2100.1.1.1"
+						ideology = centrist_pluralism
+						traits = { AGX_comandante }
+					}
+				}
+			}
+			change_government_type_provisional_government = yes
+			load_focus_tree = { tree = agx_arvore_g_arg keep_completed = yes }
+			if = {
+				limit = { is_ai = no }
+				country_event = { id = agx.50 hours = 6 }
+			}
+			ARG = { country_event = { id = agx.52 days = 30 } }
+		}
+	}
+}
+
+agx_guerra_fogo = {
+	hidden_effect = {
+		if = {
+			limit = {
+				has_global_flag = agx_guerra
+				has_global_flag = agx_guerra_preparacao
+			}
+			clr_global_flag = agx_guerra_preparacao
+			agx_se_guerra = yes
+			news_event = { id = agx.60 hours = 8 }
+			every_country = {
+				limit = { has_country_flag = agx_fac }
+				set_country_flag = agx_fogo
+				mark_focus_tree_layout_dirty = yes
+				agx_semana = yes
+			}
+		}
+	}
+}
+
+agx_semana = {
+	if = {
+		limit = {
+			has_global_flag = agx_guerra
+			NOT = { has_global_flag = agx_guerra_preparacao }
+			has_country_flag = agx_fac
+		}
+		every_neighbor_country = {
+			limit = {
+				has_country_flag = agx_fac
+				NOT = { has_war_with = PREV }
+				NOT = { has_truce_with = PREV }
+				NOT = { is_in_faction_with = PREV }
+			}
+			PREV = {
+				declare_war_on = {
+					target = PREV
+					type = civil_war
+				}
+			}
+		}
+		agx_ver_fim = yes
+	}
+}
+
+agx_ver_fim = {
+	if = {
+		limit = {
+			has_global_flag = agx_guerra
+			has_country_flag = agx_fac
+			NOT = { any_other_country = { has_country_flag = agx_fac } }
+		}
+		agx_vitoria = yes
+	}
+}
+
+agx_rendicao = {
+	hidden_effect = {
+		every_state = {
+			limit = { is_owned_by = ROOT }
+			add_core_of = PREV
+		}
+		if = {
+			limit = { ROOT = { is_ai = no } }
+			change_tag_from = ROOT
+		}
+		if = {
+			limit = { has_war_with = ROOT }
+			white_peace = ROOT
+		}
+		annex_country = {
+			target = ROOT
+			transfer_troops = no
+		}
+		add_equipment_to_stockpile = { type = infantry_equipment amount = 1200 producer = ARG }
+		add_manpower = 5000
+		add_war_support = 0.04
+		add_political_power = 25
+		country_event = { id = agx.54 hours = 4 }
+		agx_semana = yes
+	}
+}
+
+agx_vitoria = {
+	hidden_effect = {
+		if = {
+			limit = {
+				has_global_flag = agx_guerra
+				has_country_flag = agx_fac
+			}
+			clr_global_flag = agx_guerra
+			clr_global_flag = agx_guerra_preparacao
+			set_country_flag = agx_unificador
+			clr_country_flag = agx_em_guerra
+			set_country_flag = agx_sh_eco
+			set_country_flag = agx_sh_mil
+			set_country_flag = agx_sh_mundo
+			set_country_flag = agx_sh_soc
+			set_variable = { agx_gvn = 45 }
+			set_variable = { agx_tsn = 55 }
+			mark_focus_tree_layout_dirty = yes
+			remove_ideas = AGXI_cercada
+			if = {
+				limit = {
+					country_exists = ARG
+					NOT = { tag = ARG }
+				}
+				if = {
+					limit = { has_war_with = ARG }
+					white_peace = ARG
+				}
+				annex_country = {
+					target = ARG
+					transfer_troops = no
+				}
+			}
+			if = {
+				limit = {
+					country_exists = AGJ
+					NOT = { tag = AGJ }
+				}
+				if = {
+					limit = { has_war_with = AGJ }
+					white_peace = AGJ
+				}
+				annex_country = {
+					target = AGJ
+					transfer_troops = no
+				}
+			}
+			if = {
+				limit = {
+					country_exists = AGR
+					NOT = { tag = AGR }
+				}
+				if = {
+					limit = { has_war_with = AGR }
+					white_peace = AGR
+				}
+				annex_country = {
+					target = AGR
+					transfer_troops = no
+				}
+			}
+			if = {
+				limit = {
+					country_exists = AGN
+					NOT = { tag = AGN }
+				}
+				if = {
+					limit = { has_war_with = AGN }
+					white_peace = AGN
+				}
+				annex_country = {
+					target = AGN
+					transfer_troops = no
+				}
+			}
+			if = {
+				limit = {
+					country_exists = AGC
+					NOT = { tag = AGC }
+				}
+				if = {
+					limit = { has_war_with = AGC }
+					white_peace = AGC
+				}
+				annex_country = {
+					target = AGC
+					transfer_troops = no
+				}
+			}
+			if = {
+				limit = {
+					country_exists = AGP
+					NOT = { tag = AGP }
+				}
+				if = {
+					limit = { has_war_with = AGP }
+					white_peace = AGP
+				}
+				annex_country = {
+					target = AGP
+					transfer_troops = no
+				}
+			}
+			if = {
+				limit = {
+					country_exists = AGL
+					NOT = { tag = AGL }
+				}
+				if = {
+					limit = { has_war_with = AGL }
+					white_peace = AGL
+				}
+				annex_country = {
+					target = AGL
+					transfer_troops = no
+				}
+			}
+			if = {
+				limit = {
+					country_exists = AGQ
+					NOT = { tag = AGQ }
+				}
+				if = {
+					limit = { has_war_with = AGQ }
+					white_peace = AGQ
+				}
+				annex_country = {
+					target = AGQ
+					transfer_troops = no
+				}
+			}
+			if = {
+				limit = {
+					country_exists = AGH
+					NOT = { tag = AGH }
+				}
+				if = {
+					limit = { has_war_with = AGH }
+					white_peace = AGH
+				}
+				annex_country = {
+					target = AGH
+					transfer_troops = no
+				}
+			}
+			if = {
+				limit = {
+					country_exists = AGT
+					NOT = { tag = AGT }
+				}
+				if = {
+					limit = { has_war_with = AGT }
+					white_peace = AGT
+				}
+				annex_country = {
+					target = AGT
+					transfer_troops = no
+				}
+			}
+			if = {
+				limit = {
+					country_exists = AGF
+					NOT = { tag = AGF }
+				}
+				if = {
+					limit = { has_war_with = AGF }
+					white_peace = AGF
+				}
+				annex_country = {
+					target = AGF
+					transfer_troops = no
+				}
+			}
+			add_state_core = 278
+			add_state_core = 508
+			add_state_core = 509
+			add_state_core = 510
+			add_state_core = 511
+			add_state_core = 512
+			add_state_core = 847
+			add_state_core = 1549
+			add_state_core = 1550
+			add_state_core = 1551
+			add_state_core = 1552
+			add_state_core = 1553
+			add_state_core = 1554
+			add_state_core = 1555
+			add_state_core = 1565
+			add_state_core = 1566
+			add_state_core = 1567
+			add_state_core = 1568
+			add_state_core = 1569
+			add_state_core = 1570
+			add_state_core = 1571
+			add_state_core = 1572
+			add_state_core = 1573
+			add_state_core = 1574
+			AGJ = {
+				every_core_state = {
+					limit = { NOT = { is_owned_by = PREV } }
+					remove_core_of = PREV
+				}
+			}
+			AGR = {
+				every_core_state = {
+					limit = { NOT = { is_owned_by = PREV } }
+					remove_core_of = PREV
+				}
+			}
+			AGN = {
+				every_core_state = {
+					limit = { NOT = { is_owned_by = PREV } }
+					remove_core_of = PREV
+				}
+			}
+			AGC = {
+				every_core_state = {
+					limit = { NOT = { is_owned_by = PREV } }
+					remove_core_of = PREV
+				}
+			}
+			AGP = {
+				every_core_state = {
+					limit = { NOT = { is_owned_by = PREV } }
+					remove_core_of = PREV
+				}
+			}
+			AGL = {
+				every_core_state = {
+					limit = { NOT = { is_owned_by = PREV } }
+					remove_core_of = PREV
+				}
+			}
+			AGQ = {
+				every_core_state = {
+					limit = { NOT = { is_owned_by = PREV } }
+					remove_core_of = PREV
+				}
+			}
+			AGH = {
+				every_core_state = {
+					limit = { NOT = { is_owned_by = PREV } }
+					remove_core_of = PREV
+				}
+			}
+			AGT = {
+				every_core_state = {
+					limit = { NOT = { is_owned_by = PREV } }
+					remove_core_of = PREV
+				}
+			}
+			AGF = {
+				every_core_state = {
+					limit = { NOT = { is_owned_by = PREV } }
+					remove_core_of = PREV
+				}
+			}
+			if = {
+				limit = { has_country_flag = agx_f_arg }
+				agx_se_v_arg = yes
+			}
+			if = {
+				limit = { has_country_flag = agx_f_pj }
+				agx_se_v_pj = yes
+			}
+			if = {
+				limit = { has_country_flag = agx_f_ros }
+				agx_se_v_ros = yes
+			}
+			if = {
+				limit = { has_country_flag = agx_f_jun }
+				agx_se_v_jun = yes
+			}
+			if = {
+				limit = { has_country_flag = agx_f_cuy }
+				agx_se_v_cuy = yes
+			}
+			if = {
+				limit = { has_country_flag = agx_f_pat }
+				agx_se_v_pat = yes
+			}
+			if = {
+				limit = { has_country_flag = agx_f_con }
+				agx_se_v_con = yes
+			}
+			if = {
+				limit = { has_country_flag = agx_f_nor }
+				agx_se_v_nor = yes
+			}
+			if = {
+				limit = { has_country_flag = agx_f_cha }
+				agx_se_v_cha = yes
+			}
+			if = {
+				limit = { has_country_flag = agx_f_tac }
+				agx_se_v_tac = yes
+			}
+			if = {
+				limit = { has_country_flag = agx_f_for }
+				agx_se_v_for = yes
+			}
+			country_event = { id = agx.53 hours = 12 }
+			news_event = { id = agx.63 days = 1 }
+		}
+	}
+}
+
+agx_atos_zero = {
+	clr_country_flag = agx_ato2
+	clr_country_flag = agx_ato3
+	set_country_flag = agx_conta_atos
+	set_variable = { agx_dias = 0 }
+}
+
+agx_pulso = {
+	hidden_effect = {
+		if = {
+			limit = {
+				has_country_flag = agx_conta_atos
+				NOT = {
+					AND = {
+						has_country_flag = agx_em_guerra
+						has_global_flag = agx_guerra_preparacao
+					}
+				}
+			}
+			add_to_variable = { agx_dias = 7 }
+			if = {
+				limit = { has_country_flag = agx_em_guerra }
+				add_to_variable = { agx_dias = 14 }
+			}
+			if = {
+				limit = {
+					check_variable = { agx_dias > 100 }
+					NOT = { has_country_flag = agx_ato2 }
+				}
+				if = {
+					limit = {
+						has_country_flag = agx_g_pj
+						NOT = { has_country_flag = agx_confederada }
+						NOT = { has_country_flag = agx_em_guerra }
+					}
+					set_country_flag = agx_ato2
+					mark_focus_tree_layout_dirty = yes
+					if = {
+						limit = { is_ai = no }
+						country_event = { id = agx.201 hours = 2 }
+					}
+				}
+				else_if = {
+					limit = {
+						has_country_flag = agx_g_jxc
+						NOT = { has_country_flag = agx_confederada }
+						NOT = { has_country_flag = agx_em_guerra }
+					}
+					set_country_flag = agx_ato2
+					mark_focus_tree_layout_dirty = yes
+					if = {
+						limit = { is_ai = no }
+						country_event = { id = agx.202 hours = 2 }
+					}
+				}
+				else_if = {
+					limit = {
+						has_country_flag = agx_g_lla
+						NOT = { has_country_flag = agx_confederada }
+						NOT = { has_country_flag = agx_em_guerra }
+					}
+					set_country_flag = agx_ato2
+					mark_focus_tree_layout_dirty = yes
+					if = {
+						limit = { is_ai = no }
+						country_event = { id = agx.203 hours = 2 }
+					}
+				}
+				else_if = {
+					limit = {
+						has_country_flag = agx_g_fit
+						NOT = { has_country_flag = agx_confederada }
+						NOT = { has_country_flag = agx_em_guerra }
+					}
+					set_country_flag = agx_ato2
+					mark_focus_tree_layout_dirty = yes
+					if = {
+						limit = { is_ai = no }
+						country_event = { id = agx.204 hours = 2 }
+					}
+				}
+				else_if = {
+					limit = {
+						has_country_flag = agx_confederada
+					}
+					set_country_flag = agx_ato2
+					mark_focus_tree_layout_dirty = yes
+					if = {
+						limit = { is_ai = no }
+						country_event = { id = agx.205 hours = 2 }
+					}
+				}
+				else_if = {
+					limit = {
+						has_country_flag = agx_f_arg
+						has_country_flag = agx_em_guerra
+					}
+					set_country_flag = agx_ato2
+					mark_focus_tree_layout_dirty = yes
+					if = {
+						limit = { is_ai = no }
+						country_event = { id = agx.206 hours = 2 }
+					}
+				}
+				else_if = {
+					limit = {
+						has_country_flag = agx_f_pj
+						has_country_flag = agx_em_guerra
+					}
+					set_country_flag = agx_ato2
+					mark_focus_tree_layout_dirty = yes
+					if = {
+						limit = { is_ai = no }
+						country_event = { id = agx.207 hours = 2 }
+					}
+				}
+				else_if = {
+					limit = {
+						has_country_flag = agx_f_ros
+						has_country_flag = agx_em_guerra
+					}
+					set_country_flag = agx_ato2
+					mark_focus_tree_layout_dirty = yes
+					if = {
+						limit = { is_ai = no }
+						country_event = { id = agx.208 hours = 2 }
+					}
+				}
+				else_if = {
+					limit = {
+						has_country_flag = agx_f_jun
+						has_country_flag = agx_em_guerra
+					}
+					set_country_flag = agx_ato2
+					mark_focus_tree_layout_dirty = yes
+					if = {
+						limit = { is_ai = no }
+						country_event = { id = agx.209 hours = 2 }
+					}
+				}
+				else_if = {
+					limit = {
+						has_country_flag = agx_f_cuy
+						has_country_flag = agx_em_guerra
+					}
+					set_country_flag = agx_ato2
+					mark_focus_tree_layout_dirty = yes
+					if = {
+						limit = { is_ai = no }
+						country_event = { id = agx.210 hours = 2 }
+					}
+				}
+				else_if = {
+					limit = {
+						has_country_flag = agx_f_pat
+						has_country_flag = agx_em_guerra
+					}
+					set_country_flag = agx_ato2
+					mark_focus_tree_layout_dirty = yes
+					if = {
+						limit = { is_ai = no }
+						country_event = { id = agx.211 hours = 2 }
+					}
+				}
+				else_if = {
+					limit = {
+						has_country_flag = agx_f_con
+						has_country_flag = agx_em_guerra
+					}
+					set_country_flag = agx_ato2
+					mark_focus_tree_layout_dirty = yes
+					if = {
+						limit = { is_ai = no }
+						country_event = { id = agx.212 hours = 2 }
+					}
+				}
+				else_if = {
+					limit = {
+						has_country_flag = agx_f_nor
+						has_country_flag = agx_em_guerra
+					}
+					set_country_flag = agx_ato2
+					mark_focus_tree_layout_dirty = yes
+					if = {
+						limit = { is_ai = no }
+						country_event = { id = agx.213 hours = 2 }
+					}
+				}
+				else_if = {
+					limit = {
+						has_country_flag = agx_f_cha
+						has_country_flag = agx_em_guerra
+					}
+					set_country_flag = agx_ato2
+					mark_focus_tree_layout_dirty = yes
+					if = {
+						limit = { is_ai = no }
+						country_event = { id = agx.214 hours = 2 }
+					}
+				}
+				else_if = {
+					limit = {
+						has_country_flag = agx_f_tac
+						has_country_flag = agx_em_guerra
+					}
+					set_country_flag = agx_ato2
+					mark_focus_tree_layout_dirty = yes
+					if = {
+						limit = { is_ai = no }
+						country_event = { id = agx.215 hours = 2 }
+					}
+				}
+				else_if = {
+					limit = {
+						has_country_flag = agx_f_for
+						has_country_flag = agx_em_guerra
+					}
+					set_country_flag = agx_ato2
+					mark_focus_tree_layout_dirty = yes
+					if = {
+						limit = { is_ai = no }
+						country_event = { id = agx.216 hours = 2 }
+					}
+				}
+				set_country_flag = agx_ato2
+				mark_focus_tree_layout_dirty = yes
+			}
+			if = {
+				limit = {
+					check_variable = { agx_dias > 240 }
+					NOT = { has_country_flag = agx_ato3 }
+				}
+				if = {
+					limit = {
+						has_country_flag = agx_g_pj
+						NOT = { has_country_flag = agx_confederada }
+						NOT = { has_country_flag = agx_em_guerra }
+					}
+					set_country_flag = agx_ato3
+					mark_focus_tree_layout_dirty = yes
+					if = {
+						limit = { is_ai = no }
+						country_event = { id = agx.217 hours = 2 }
+					}
+				}
+				else_if = {
+					limit = {
+						has_country_flag = agx_g_jxc
+						NOT = { has_country_flag = agx_confederada }
+						NOT = { has_country_flag = agx_em_guerra }
+					}
+					set_country_flag = agx_ato3
+					mark_focus_tree_layout_dirty = yes
+					if = {
+						limit = { is_ai = no }
+						country_event = { id = agx.218 hours = 2 }
+					}
+				}
+				else_if = {
+					limit = {
+						has_country_flag = agx_g_lla
+						NOT = { has_country_flag = agx_confederada }
+						NOT = { has_country_flag = agx_em_guerra }
+					}
+					set_country_flag = agx_ato3
+					mark_focus_tree_layout_dirty = yes
+					if = {
+						limit = { is_ai = no }
+						country_event = { id = agx.219 hours = 2 }
+					}
+				}
+				else_if = {
+					limit = {
+						has_country_flag = agx_g_fit
+						NOT = { has_country_flag = agx_confederada }
+						NOT = { has_country_flag = agx_em_guerra }
+					}
+					set_country_flag = agx_ato3
+					mark_focus_tree_layout_dirty = yes
+					if = {
+						limit = { is_ai = no }
+						country_event = { id = agx.220 hours = 2 }
+					}
+				}
+				else_if = {
+					limit = {
+						has_country_flag = agx_confederada
+					}
+					set_country_flag = agx_ato3
+					mark_focus_tree_layout_dirty = yes
+					if = {
+						limit = { is_ai = no }
+						country_event = { id = agx.221 hours = 2 }
+					}
+				}
+				else_if = {
+					limit = {
+						has_country_flag = agx_f_arg
+						has_country_flag = agx_em_guerra
+					}
+					set_country_flag = agx_ato3
+					mark_focus_tree_layout_dirty = yes
+					if = {
+						limit = { is_ai = no }
+						country_event = { id = agx.222 hours = 2 }
+					}
+				}
+				else_if = {
+					limit = {
+						has_country_flag = agx_f_pj
+						has_country_flag = agx_em_guerra
+					}
+					set_country_flag = agx_ato3
+					mark_focus_tree_layout_dirty = yes
+					if = {
+						limit = { is_ai = no }
+						country_event = { id = agx.223 hours = 2 }
+					}
+				}
+				else_if = {
+					limit = {
+						has_country_flag = agx_f_ros
+						has_country_flag = agx_em_guerra
+					}
+					set_country_flag = agx_ato3
+					mark_focus_tree_layout_dirty = yes
+					if = {
+						limit = { is_ai = no }
+						country_event = { id = agx.224 hours = 2 }
+					}
+				}
+				else_if = {
+					limit = {
+						has_country_flag = agx_f_jun
+						has_country_flag = agx_em_guerra
+					}
+					set_country_flag = agx_ato3
+					mark_focus_tree_layout_dirty = yes
+					if = {
+						limit = { is_ai = no }
+						country_event = { id = agx.225 hours = 2 }
+					}
+				}
+				else_if = {
+					limit = {
+						has_country_flag = agx_f_cuy
+						has_country_flag = agx_em_guerra
+					}
+					set_country_flag = agx_ato3
+					mark_focus_tree_layout_dirty = yes
+					if = {
+						limit = { is_ai = no }
+						country_event = { id = agx.226 hours = 2 }
+					}
+				}
+				else_if = {
+					limit = {
+						has_country_flag = agx_f_pat
+						has_country_flag = agx_em_guerra
+					}
+					set_country_flag = agx_ato3
+					mark_focus_tree_layout_dirty = yes
+					if = {
+						limit = { is_ai = no }
+						country_event = { id = agx.227 hours = 2 }
+					}
+				}
+				else_if = {
+					limit = {
+						has_country_flag = agx_f_con
+						has_country_flag = agx_em_guerra
+					}
+					set_country_flag = agx_ato3
+					mark_focus_tree_layout_dirty = yes
+					if = {
+						limit = { is_ai = no }
+						country_event = { id = agx.228 hours = 2 }
+					}
+				}
+				else_if = {
+					limit = {
+						has_country_flag = agx_f_nor
+						has_country_flag = agx_em_guerra
+					}
+					set_country_flag = agx_ato3
+					mark_focus_tree_layout_dirty = yes
+					if = {
+						limit = { is_ai = no }
+						country_event = { id = agx.229 hours = 2 }
+					}
+				}
+				else_if = {
+					limit = {
+						has_country_flag = agx_f_cha
+						has_country_flag = agx_em_guerra
+					}
+					set_country_flag = agx_ato3
+					mark_focus_tree_layout_dirty = yes
+					if = {
+						limit = { is_ai = no }
+						country_event = { id = agx.230 hours = 2 }
+					}
+				}
+				else_if = {
+					limit = {
+						has_country_flag = agx_f_tac
+						has_country_flag = agx_em_guerra
+					}
+					set_country_flag = agx_ato3
+					mark_focus_tree_layout_dirty = yes
+					if = {
+						limit = { is_ai = no }
+						country_event = { id = agx.231 hours = 2 }
+					}
+				}
+				else_if = {
+					limit = {
+						has_country_flag = agx_f_for
+						has_country_flag = agx_em_guerra
+					}
+					set_country_flag = agx_ato3
+					mark_focus_tree_layout_dirty = yes
+					if = {
+						limit = { is_ai = no }
+						country_event = { id = agx.232 hours = 2 }
+					}
+				}
+				set_country_flag = agx_ato3
+				mark_focus_tree_layout_dirty = yes
+			}
+		}
+		if = {
+			limit = { NOT = { has_country_flag = agx_em_guerra } }
+			add_to_variable = { agx_gvn = -0.25 }
+			if = {
+				limit = {
+					OR = {
+						has_idea = AGXI_peso_doente
+						has_idea = AGXI_programa_fmi
+						has_idea = AGXI_incumprimento
+					}
+				}
+				add_to_variable = { agx_tsn = 0.35 }
+			}
+			if = {
+				limit = { check_variable = { agx_gvn > 65 } }
+				add_to_variable = { agx_tsn = -0.25 }
+			}
+			clamp_variable = {
+				var = agx_gvn
+				min = 0
+				max = 100
+			}
+			clamp_variable = {
+				var = agx_tsn
+				min = 0
+				max = 100
+			}
+			if = {
+				limit = {
+					check_variable = { agx_tsn > 94 }
+					NOT = { has_country_flag = agx_crise_recente }
+				}
+				set_country_flag = {
+					flag = agx_crise_recente
+					value = 1
+					days = 240
+				}
+				country_event = { id = agx.110 hours = 6 }
+			}
+		}
+		if = {
+			limit = {
+				check_variable = { agx_gvn > 70 }
+				NOT = { has_country_flag = agx_em_guerra }
+				NOT = { has_idea = AGXI_gov_forte }
+			}
+			add_ideas = AGXI_gov_forte
+		}
+		if = {
+			limit = {
+				has_idea = AGXI_gov_forte
+				NOT = {
+					AND = {
+						check_variable = { agx_gvn > 70 }
+						NOT = { has_country_flag = agx_em_guerra }
+					}
+				}
+			}
+			remove_ideas = AGXI_gov_forte
+		}
+		if = {
+			limit = {
+				check_variable = { agx_gvn < 25 }
+				NOT = { has_country_flag = agx_em_guerra }
+				NOT = { has_idea = AGXI_gov_fraco }
+			}
+			add_ideas = AGXI_gov_fraco
+		}
+		if = {
+			limit = {
+				has_idea = AGXI_gov_fraco
+				NOT = {
+					AND = {
+						check_variable = { agx_gvn < 25 }
+						NOT = { has_country_flag = agx_em_guerra }
+					}
+				}
+			}
+			remove_ideas = AGXI_gov_fraco
+		}
+		if = {
+			limit = {
+				check_variable = { agx_tsn > 70 }
+				NOT = { has_country_flag = agx_em_guerra }
+				NOT = { has_idea = AGXI_rua_ao_rubro }
+			}
+			add_ideas = AGXI_rua_ao_rubro
+		}
+		if = {
+			limit = {
+				has_idea = AGXI_rua_ao_rubro
+				NOT = {
+					AND = {
+						check_variable = { agx_tsn > 70 }
+						NOT = { has_country_flag = agx_em_guerra }
+					}
+				}
+			}
+			remove_ideas = AGXI_rua_ao_rubro
+		}
+		if = {
+			limit = {
+				check_variable = { agx_leg > 70 }
+				has_country_flag = agx_em_guerra
+				NOT = { has_idea = AGXI_leg_alta }
+			}
+			add_ideas = AGXI_leg_alta
+		}
+		if = {
+			limit = {
+				has_idea = AGXI_leg_alta
+				NOT = {
+					AND = {
+						check_variable = { agx_leg > 70 }
+						has_country_flag = agx_em_guerra
+					}
+				}
+			}
+			remove_ideas = AGXI_leg_alta
+		}
+		if = {
+			limit = {
+				check_variable = { agx_leg < 25 }
+				has_country_flag = agx_em_guerra
+				NOT = { has_idea = AGXI_leg_baixa }
+			}
+			add_ideas = AGXI_leg_baixa
+		}
+		if = {
+			limit = {
+				has_idea = AGXI_leg_baixa
+				NOT = {
+					AND = {
+						check_variable = { agx_leg < 25 }
+						has_country_flag = agx_em_guerra
+					}
+				}
+			}
+			remove_ideas = AGXI_leg_baixa
+		}
+	}
+}
+

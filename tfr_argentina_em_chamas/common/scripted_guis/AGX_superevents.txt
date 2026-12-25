@@ -1,0 +1,382 @@
+# The Fire Rises: Argentina em Chamas 3.1
+# Submod nao oficial. Requer The Fire Rises e The Fire Redux.
+
+scripted_gui = {
+	agx_se_confederacao_gui = {
+		context_type = player_context
+		window_name = "agx_se_confederacao_janela"
+		visible = {
+			has_country_flag = agx_se_confederacao_aberto
+			NOT = { has_global_flag = super_events_off_flag }
+		}
+		effects = {
+			Super_Event_Close_click = {
+				clr_country_flag = agx_se_confederacao_aberto
+			}
+		}
+	}
+
+	agx_se_virreinato_gui = {
+		context_type = player_context
+		window_name = "agx_se_virreinato_janela"
+		visible = {
+			has_country_flag = agx_se_virreinato_aberto
+			NOT = { has_global_flag = super_events_off_flag }
+		}
+		effects = {
+			Super_Event_Close_click = {
+				clr_country_flag = agx_se_virreinato_aberto
+			}
+		}
+	}
+
+	agx_se_malvinas_gui = {
+		context_type = player_context
+		window_name = "agx_se_malvinas_janela"
+		visible = {
+			has_country_flag = agx_se_malvinas_aberto
+			NOT = { has_global_flag = super_events_off_flag }
+		}
+		effects = {
+			Super_Event_Close_click = {
+				clr_country_flag = agx_se_malvinas_aberto
+			}
+		}
+	}
+
+	agx_se_guerra_gui = {
+		context_type = player_context
+		window_name = "agx_se_guerra_janela"
+		visible = {
+			has_country_flag = agx_se_guerra_aberto
+			NOT = { has_global_flag = super_events_off_flag }
+		}
+		effects = {
+			Super_Event_Close_click = {
+				clr_country_flag = agx_se_guerra_aberto
+			}
+		}
+	}
+
+	agx_se_paz_gui = {
+		context_type = player_context
+		window_name = "agx_se_paz_janela"
+		visible = {
+			has_country_flag = agx_se_paz_aberto
+			NOT = { has_global_flag = super_events_off_flag }
+		}
+		effects = {
+			Super_Event_Close_click = {
+				clr_country_flag = agx_se_paz_aberto
+			}
+		}
+	}
+
+	agx_se_mundial_gui = {
+		context_type = player_context
+		window_name = "agx_se_mundial_janela"
+		visible = {
+			has_country_flag = agx_se_mundial_aberto
+			NOT = { has_global_flag = super_events_off_flag }
+		}
+		effects = {
+			Super_Event_Close_click = {
+				clr_country_flag = agx_se_mundial_aberto
+			}
+		}
+	}
+
+	agx_se_gov_pj_gui = {
+		context_type = player_context
+		window_name = "agx_se_gov_pj_janela"
+		visible = {
+			has_country_flag = agx_se_gov_pj_aberto
+			NOT = { has_global_flag = super_events_off_flag }
+		}
+		effects = {
+			Super_Event_Close_click = {
+				clr_country_flag = agx_se_gov_pj_aberto
+			}
+		}
+	}
+
+	agx_se_gov_jxc_gui = {
+		context_type = player_context
+		window_name = "agx_se_gov_jxc_janela"
+		visible = {
+			has_country_flag = agx_se_gov_jxc_aberto
+			NOT = { has_global_flag = super_events_off_flag }
+		}
+		effects = {
+			Super_Event_Close_click = {
+				clr_country_flag = agx_se_gov_jxc_aberto
+			}
+		}
+	}
+
+	agx_se_gov_lla_gui = {
+		context_type = player_context
+		window_name = "agx_se_gov_lla_janela"
+		visible = {
+			has_country_flag = agx_se_gov_lla_aberto
+			NOT = { has_global_flag = super_events_off_flag }
+		}
+		effects = {
+			Super_Event_Close_click = {
+				clr_country_flag = agx_se_gov_lla_aberto
+			}
+		}
+	}
+
+	agx_se_gov_fit_gui = {
+		context_type = player_context
+		window_name = "agx_se_gov_fit_janela"
+		visible = {
+			has_country_flag = agx_se_gov_fit_aberto
+			NOT = { has_global_flag = super_events_off_flag }
+		}
+		effects = {
+			Super_Event_Close_click = {
+				clr_country_flag = agx_se_gov_fit_aberto
+			}
+		}
+	}
+
+	agx_se_gov_fed_gui = {
+		context_type = player_context
+		window_name = "agx_se_gov_fed_janela"
+		visible = {
+			has_country_flag = agx_se_gov_fed_aberto
+			NOT = { has_global_flag = super_events_off_flag }
+		}
+		effects = {
+			Super_Event_Close_click = {
+				clr_country_flag = agx_se_gov_fed_aberto
+			}
+		}
+	}
+
+	agx_se_fim_pj_gui = {
+		context_type = player_context
+		window_name = "agx_se_fim_pj_janela"
+		visible = {
+			has_country_flag = agx_se_fim_pj_aberto
+			NOT = { has_global_flag = super_events_off_flag }
+		}
+		effects = {
+			Super_Event_Close_click = {
+				clr_country_flag = agx_se_fim_pj_aberto
+			}
+		}
+	}
+
+	agx_se_fim_jxc_gui = {
+		context_type = player_context
+		window_name = "agx_se_fim_jxc_janela"
+		visible = {
+			has_country_flag = agx_se_fim_jxc_aberto
+			NOT = { has_global_flag = super_events_off_flag }
+		}
+		effects = {
+			Super_Event_Close_click = {
+				clr_country_flag = agx_se_fim_jxc_aberto
+			}
+		}
+	}
+
+	agx_se_fim_lla_gui = {
+		context_type = player_context
+		window_name = "agx_se_fim_lla_janela"
+		visible = {
+			has_country_flag = agx_se_fim_lla_aberto
+			NOT = { has_global_flag = super_events_off_flag }
+		}
+		effects = {
+			Super_Event_Close_click = {
+				clr_country_flag = agx_se_fim_lla_aberto
+			}
+		}
+	}
+
+	agx_se_fim_fit_gui = {
+		context_type = player_context
+		window_name = "agx_se_fim_fit_janela"
+		visible = {
+			has_country_flag = agx_se_fim_fit_aberto
+			NOT = { has_global_flag = super_events_off_flag }
+		}
+		effects = {
+			Super_Event_Close_click = {
+				clr_country_flag = agx_se_fim_fit_aberto
+			}
+		}
+	}
+
+	agx_se_fim_conf_gui = {
+		context_type = player_context
+		window_name = "agx_se_fim_conf_janela"
+		visible = {
+			has_country_flag = agx_se_fim_conf_aberto
+			NOT = { has_global_flag = super_events_off_flag }
+		}
+		effects = {
+			Super_Event_Close_click = {
+				clr_country_flag = agx_se_fim_conf_aberto
+			}
+		}
+	}
+
+	agx_se_v_arg_gui = {
+		context_type = player_context
+		window_name = "agx_se_v_arg_janela"
+		visible = {
+			has_country_flag = agx_se_v_arg_aberto
+			NOT = { has_global_flag = super_events_off_flag }
+		}
+		effects = {
+			Super_Event_Close_click = {
+				clr_country_flag = agx_se_v_arg_aberto
+			}
+		}
+	}
+
+	agx_se_v_pj_gui = {
+		context_type = player_context
+		window_name = "agx_se_v_pj_janela"
+		visible = {
+			has_country_flag = agx_se_v_pj_aberto
+			NOT = { has_global_flag = super_events_off_flag }
+		}
+		effects = {
+			Super_Event_Close_click = {
+				clr_country_flag = agx_se_v_pj_aberto
+			}
+		}
+	}
+
+	agx_se_v_ros_gui = {
+		context_type = player_context
+		window_name = "agx_se_v_ros_janela"
+		visible = {
+			has_country_flag = agx_se_v_ros_aberto
+			NOT = { has_global_flag = super_events_off_flag }
+		}
+		effects = {
+			Super_Event_Close_click = {
+				clr_country_flag = agx_se_v_ros_aberto
+			}
+		}
+	}
+
+	agx_se_v_jun_gui = {
+		context_type = player_context
+		window_name = "agx_se_v_jun_janela"
+		visible = {
+			has_country_flag = agx_se_v_jun_aberto
+			NOT = { has_global_flag = super_events_off_flag }
+		}
+		effects = {
+			Super_Event_Close_click = {
+				clr_country_flag = agx_se_v_jun_aberto
+			}
+		}
+	}
+
+	agx_se_v_cuy_gui = {
+		context_type = player_context
+		window_name = "agx_se_v_cuy_janela"
+		visible = {
+			has_country_flag = agx_se_v_cuy_aberto
+			NOT = { has_global_flag = super_events_off_flag }
+		}
+		effects = {
+			Super_Event_Close_click = {
+				clr_country_flag = agx_se_v_cuy_aberto
+			}
+		}
+	}
+
+	agx_se_v_pat_gui = {
+		context_type = player_context
+		window_name = "agx_se_v_pat_janela"
+		visible = {
+			has_country_flag = agx_se_v_pat_aberto
+			NOT = { has_global_flag = super_events_off_flag }
+		}
+		effects = {
+			Super_Event_Close_click = {
+				clr_country_flag = agx_se_v_pat_aberto
+			}
+		}
+	}
+
+	agx_se_v_con_gui = {
+		context_type = player_context
+		window_name = "agx_se_v_con_janela"
+		visible = {
+			has_country_flag = agx_se_v_con_aberto
+			NOT = { has_global_flag = super_events_off_flag }
+		}
+		effects = {
+			Super_Event_Close_click = {
+				clr_country_flag = agx_se_v_con_aberto
+			}
+		}
+	}
+
+	agx_se_v_nor_gui = {
+		context_type = player_context
+		window_name = "agx_se_v_nor_janela"
+		visible = {
+			has_country_flag = agx_se_v_nor_aberto
+			NOT = { has_global_flag = super_events_off_flag }
+		}
+		effects = {
+			Super_Event_Close_click = {
+				clr_country_flag = agx_se_v_nor_aberto
+			}
+		}
+	}
+
+	agx_se_v_cha_gui = {
+		context_type = player_context
+		window_name = "agx_se_v_cha_janela"
+		visible = {
+			has_country_flag = agx_se_v_cha_aberto
+			NOT = { has_global_flag = super_events_off_flag }
+		}
+		effects = {
+			Super_Event_Close_click = {
+				clr_country_flag = agx_se_v_cha_aberto
+			}
+		}
+	}
+
+	agx_se_v_tac_gui = {
+		context_type = player_context
+		window_name = "agx_se_v_tac_janela"
+		visible = {
+			has_country_flag = agx_se_v_tac_aberto
+			NOT = { has_global_flag = super_events_off_flag }
+		}
+		effects = {
+			Super_Event_Close_click = {
+				clr_country_flag = agx_se_v_tac_aberto
+			}
+		}
+	}
+
+	agx_se_v_for_gui = {
+		context_type = player_context
+		window_name = "agx_se_v_for_janela"
+		visible = {
+			has_country_flag = agx_se_v_for_aberto
+			NOT = { has_global_flag = super_events_off_flag }
+		}
+		effects = {
+			Super_Event_Close_click = {
+				clr_country_flag = agx_se_v_for_aberto
+			}
+		}
+	}
+}

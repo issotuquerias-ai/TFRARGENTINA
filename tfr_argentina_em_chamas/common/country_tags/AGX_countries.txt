@@ -1,0 +1,11 @@
+# Argentina em Chamas: faccoes da guerra civil
+AGJ = "countries/AGX pj.txt"
+AGR = "countries/AGX ros.txt"
+AGN = "countries/AGX jun.txt"
+AGC = "countries/AGX cuy.txt"
+AGP = "countries/AGX pat.txt"
+AGL = "countries/AGX con.txt"
+AGQ = "countries/AGX nor.txt"
+AGH = "countries/AGX cha.txt"
+AGT = "countries/AGX tac.txt"
+AGF = "countries/AGX for.txt"

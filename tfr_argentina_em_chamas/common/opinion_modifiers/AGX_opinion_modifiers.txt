@@ -1,0 +1,62 @@
+# The Fire Rises: Argentina em Chamas 3.1
+# Submod nao oficial. Requer The Fire Rises e The Fire Redux.
+
+opinion_modifiers = {
+	AGX_op_m10 = {
+		value = -10
+	}
+	AGX_op_m15 = {
+		value = -15
+	}
+	AGX_op_m20 = {
+		value = -20
+	}
+	AGX_op_m25 = {
+		value = -25
+	}
+	AGX_op_m30 = {
+		value = -30
+	}
+	AGX_op_m4 = {
+		value = -4
+	}
+	AGX_op_m40 = {
+		value = -40
+	}
+	AGX_op_m5 = {
+		value = -5
+	}
+	AGX_op_m6 = {
+		value = -6
+	}
+	AGX_op_m60 = {
+		value = -60
+	}
+	AGX_op_m8 = {
+		value = -8
+	}
+	AGX_op_p10 = {
+		value = 10
+	}
+	AGX_op_p12 = {
+		value = 12
+	}
+	AGX_op_p15 = {
+		value = 15
+	}
+	AGX_op_p20 = {
+		value = 20
+	}
+	AGX_op_p25 = {
+		value = 25
+	}
+	AGX_op_p30 = {
+		value = 30
+	}
+	AGX_op_p5 = {
+		value = 5
+	}
+	AGX_op_p8 = {
+		value = 8
+	}
+}

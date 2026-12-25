@@ -1,0 +1,110 @@
+spriteTypes = {
+	spriteType = {
+		name = "GFX_agx_se_confederacao"
+		texturefile = "gfx/super_events/AGX/confederacao.png"
+	}
+	spriteType = {
+		name = "GFX_agx_se_virreinato"
+		texturefile = "gfx/super_events/AGX/virreinato.png"
+	}
+	spriteType = {
+		name = "GFX_agx_se_malvinas"
+		texturefile = "gfx/super_events/AGX/malvinas.png"
+	}
+	spriteType = {
+		name = "GFX_agx_se_guerra"
+		texturefile = "gfx/super_events/AGX/guerra.png"
+	}
+	spriteType = {
+		name = "GFX_agx_se_paz"
+		texturefile = "gfx/super_events/AGX/paz.png"
+	}
+	spriteType = {
+		name = "GFX_agx_se_mundial"
+		texturefile = "gfx/super_events/AGX/mundial.png"
+	}
+	spriteType = {
+		name = "GFX_agx_se_gov_pj"
+		texturefile = "gfx/super_events/AGX/gov_pj.png"
+	}
+	spriteType = {
+		name = "GFX_agx_se_gov_jxc"
+		texturefile = "gfx/super_events/AGX/gov_jxc.png"
+	}
+	spriteType = {
+		name = "GFX_agx_se_gov_lla"
+		texturefile = "gfx/super_events/AGX/gov_lla.png"
+	}
+	spriteType = {
+		name = "GFX_agx_se_gov_fit"
+		texturefile = "gfx/super_events/AGX/gov_fit.png"
+	}
+	spriteType = {
+		name = "GFX_agx_se_gov_fed"
+		texturefile = "gfx/super_events/AGX/gov_fed.png"
+	}
+	spriteType = {
+		name = "GFX_agx_se_fim_pj"
+		texturefile = "gfx/super_events/AGX/fim_pj.png"
+	}
+	spriteType = {
+		name = "GFX_agx_se_fim_jxc"
+		texturefile = "gfx/super_events/AGX/fim_jxc.png"
+	}
+	spriteType = {
+		name = "GFX_agx_se_fim_lla"
+		texturefile = "gfx/super_events/AGX/fim_lla.png"
+	}
+	spriteType = {
+		name = "GFX_agx_se_fim_fit"
+		texturefile = "gfx/super_events/AGX/fim_fit.png"
+	}
+	spriteType = {
+		name = "GFX_agx_se_fim_conf"
+		texturefile = "gfx/super_events/AGX/fim_conf.png"
+	}
+	spriteType = {
+		name = "GFX_agx_se_v_arg"
+		texturefile = "gfx/super_events/AGX/v_arg.png"
+	}
+	spriteType = {
+		name = "GFX_agx_se_v_pj"
+		texturefile = "gfx/super_events/AGX/v_pj.png"
+	}
+	spriteType = {
+		name = "GFX_agx_se_v_ros"
+		texturefile = "gfx/super_events/AGX/v_ros.png"
+	}
+	spriteType = {
+		name = "GFX_agx_se_v_jun"
+		texturefile = "gfx/super_events/AGX/v_jun.png"
+	}
+	spriteType = {
+		name = "GFX_agx_se_v_cuy"
+		texturefile = "gfx/super_events/AGX/v_cuy.png"
+	}
+	spriteType = {
+		name = "GFX_agx_se_v_pat"
+		texturefile = "gfx/super_events/AGX/v_pat.png"
+	}
+	spriteType = {
+		name = "GFX_agx_se_v_con"
+		texturefile = "gfx/super_events/AGX/v_con.png"
+	}
+	spriteType = {
+		name = "GFX_agx_se_v_nor"
+		texturefile = "gfx/super_events/AGX/v_nor.png"
+	}
+	spriteType = {
+		name = "GFX_agx_se_v_cha"
+		texturefile = "gfx/super_events/AGX/v_cha.png"
+	}
+	spriteType = {
+		name = "GFX_agx_se_v_tac"
+		texturefile = "gfx/super_events/AGX/v_tac.png"
+	}
+	spriteType = {
+		name = "GFX_agx_se_v_for"
+		texturefile = "gfx/super_events/AGX/v_for.png"
+	}
+}

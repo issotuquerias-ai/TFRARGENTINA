@@ -1,0 +1,7 @@
+spriteTypes = {
+	spriteType = {
+		name = "GFX_agx_radio_album"
+		texturefile = "gfx/interface/AGX/radio_argentina.png"
+		noOfFrames = 2
+	}
+}

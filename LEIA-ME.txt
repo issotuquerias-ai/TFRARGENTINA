@@ -1,0 +1,94 @@
+THE FIRE RISES: ARGENTINA EM CHAMAS
+Versão 3.1
+
+INSTALAR
+1. Precisas do The Fire Rises e do The Fire Redux. Feito para o Hearts of Iron IV 1.20.
+2. Apaga a pasta tfr_argentina_em_chamas antiga e extrai este .zip para Documentos\Paradox Interactive\Hearts of Iron IV\mod
+3. No launcher, ativa The Fire Rises, The Fire Redux e, no fim da lista, Argentina em Chamas.
+   Pode estar ativo ao mesmo tempo que o Portugal em Chamas.
+4. Começa um jogo novo com a Argentina, cenário de 2020.
+
+Esta versão passou por testes automáticos, mas ainda não correu dentro do jogo. Se algo falhar, o ficheiro que interessa é
+   Documentos\Paradox Interactive\Hearts of Iron IV\logs\error.log
+
+O QUE HÁ DE NOVO NA 3.0
+- Ícones refeitos com os recortes do The Fire Rises e do The Fire Redux.
+- Cada lado da guerra civil tem um ramo militar (8 focos) e, depois de ganhar, um ramo de economia (7 focos). Usa os atalhos
+  «Exército» e «Economia» no topo da árvore.
+- Dois lados novos: Tacuara (San Luis) e a FORA (Santa Cruz e Terra do Fogo). Os outros passam a ter movimentos reais: Montoneros,
+  Uturuncos e Guardia de Hierro em Tucumán, ERP e Quebracho em Rosário, MODIN na Junta, EGP no Norte, Ligas Agrárias no Chaco.
+- A guerra chama-se Quarta Guerra Civil Argentina.
+- A Argentina aparece a azul no ecrã de escolha do país, com o Sol de Maio, e escolhe-se clicando nela.
+- Comandantes com retrato, distintivos de partido no painel de política e fotografias argentinas nas notícias das eleições.
+
+OS TRÊS CAMINHOS
+- Estabilidade depois da covid: árvore de arranque, legislativas (novembro de 2021), presidenciais (outubro de 2023 ou pelo foco
+  «As Presidenciais») e depois a árvore de quem ganhar.
+- Confederação: focos «Que Se Vayan Todos» ou «O Cepo Cambial» > «A Liga dos Governadores» > «O Pacto de San Nicolás, Outra Vez».
+  Ganhar as presidenciais com Hacemos por Nuestro País mantém este caminho aberto. Lá dentro abre-se o Virreinato: Uruguai, Paraguai,
+  Tarija e Malvinas, por referendo ou por guerra.
+- Guerra civil: «Que Se Vayan Todos» > «Ruído nos Quartéis» ou «Assembleias de Bairro» > «Estado de Sítio» > «A República Parte-se».
+  Onze lados. Há trinta dias até ao primeiro tiro e, até lá, podes escolher o teu.
+A Confederação e a guerra civil têm de começar antes das presidenciais, salvo se ganhar Hacemos por Nuestro País.
+
+VER TUDO SEM ESPERAR (consola, num jogo à parte)
+   event agx.900           sala de ensaio: guerra, eleições, Confederação, Virreinato, vitória
+   focus.autocomplete      os focos acabam num dia
+   pp 1000                 poder político
+
+PÔR FOTOGRAFIAS TUAS
+Substitui estes ficheiros por imagens com o mesmo nome e tamanho:
+   gfx\leaders\AGX\bullrich.png, larreta.png, bregman.png, schiaretti.png     156 x 210
+   gfx\super_events\AGX\*.png                                                982 x 594
+   gfx\event_pictures\AGX\*.png                                              210 x 176
+
+O QUE É REAL E O QUE É INVENTADO
+Partidos, candidatos e datas das eleições são reais. Tudo o que acontece depois é ficção. Os lados da guerra civil são dirigidos por
+comandantes inventados. Os movimentos existiram ou existem; o que fazem aqui é ficção, e nenhum é retratado como exemplo.
+
+CRÉDITOS
+- Hearts of Iron IV: Paradox Interactive. The Fire Rises e The Fire Redux: as respetivas equipas; sem ligação a este submod. Os retratos
+  de Sergio Massa e Javier Milei e duas imagens de notícias são lidos do The Fire Redux, não estão copiados aqui.
+- Recortes dos ícones: do The Fire Rises e do The Fire Redux, recoloridos e montados com bandeiras. São dos autores desses mods: pede-lhes
+  autorização antes de publicares.
+- common\bookmarks\TFR_the_fire_rises.txt e gfx\Leaders\ZZZ\ZZ2_anarchy_char.png são cópias alteradas do Redux. Não os ponhas num
+  repositório público. Se o Redux mudar de versão, têm de ser refeitos.
+- Os retratos dos comandantes são os militares genéricos do Redux, lidos do mod original.
+- Símbolos dos ícones: game-icons.net (Lorc, Delapouite e colaboradores), CC BY 3.0, modificados.
+- Bandeiras dos movimentos: desenhadas para o mod a partir dos símbolos históricos; não são cópias exatas.
+- Bandeiras da Argentina, da Confederação, de Artigas e Wiphala: desenhadas a partir dos modelos históricos. As outras são originais.
+- Fotografias: as genéricas do Portugal em Chamas (domínio público e CC0, incluindo Exército dos EUA), com as cores alteradas, exceto a
+  da multidão, de que não tenho o autor confirmado. Confirma-a no LEIA-ME do Portugal em Chamas antes de publicares o mod.
+- Música: do Portugal em Chamas. Arranjos a partir de edições Mutopia em CC0 e CC BY-SA 4.0 (estes na mesma licença) e originais.
+  Lista completa:
+- agx_m_abril.ogg: Abril, Outra Vez. Original para este submod.
+- agx_m_ase.ogg: Grieg: A Morte de Åse. Edvard Grieg, 1875. Edição Mutopia de Deborah Lowrey, CC0.
+- agx_m_atlantico.ogg: Portugal Atlântico. Original para este submod.
+- agx_m_capricho.ogg: Tárrega: Capricho Árabe. Francisco Tárrega, 1892. Edição Mutopia de Glen Larsen, CC BY-SA 4.0.
+- agx_m_choque.ogg: Choque Liberal. Original para este submod.
+- agx_m_danubio.ogg: Strauss: No Belo Danúbio Azul. Johann Strauss II, 1867. Edição Mutopia de Nikos Kouremenos, CC BY-SA 4.0.
+- agx_m_internacional.ogg: A Internacional. Pierre De Geyter, 1888. Melodia a partir da transcrição de John Chambers.
+- agx_m_montanha.ogg: Grieg: Na Gruta do Rei da Montanha. Edvard Grieg, 1875. Edição Mutopia de Coyau, CC0.
+- agx_m_mundial.ogg: Sousa: Hands Across the Sea. John Philip Sousa, 1899. Edição Mutopia de Benjamin Bloomfield, CC0.
+- agx_m_mundo.ogg: O Mundo em Português. Original para este submod.
+- agx_m_novo_mundo.ogg: Dvořák: Sinfonia do Novo Mundo, Largo. Antonín Dvořák, 1893. Edição Mutopia de Keith OHara, CC BY-SA 4.0.
+- agx_m_quarteis.ogg: Rachmaninov: Prelúdio em Dó Sustenido Menor. Serguei Rachmaninov, 1892. Edição Mutopia de Petro Kostandy, CC BY-SA 4.0.
+- agx_m_reino.ogg: Valsa do Reino. Original para este submod.
+- agx_m_rejouissance.ogg: Aclamação. Original para este submod.
+- agx_m_rosa.ogg: A Rosa em São Bento. Original para este submod.
+- agx_m_tango.ogg: Tango da Geringonça. Original para este submod.
+- agx_m_toccata.ogg: Bach: Toccata em Ré Menor. J. S. Bach, BWV 565. Edição Mutopia anónima, CC0.
+
+
+NOVO NA 3.0
+- 713 focos. As arvores abrem por atos: o ecra avisa quando aparece um ramo novo.
+- 117 decisoes. Governabilidade e Tensao Social (paz), Legitimidade (guerra), decisoes por provincia no mapa e a prestacao do FMI com prazo.
+- Icones do proprio The Fire Rises e do Redux, lidos do jogo, e composicoes feitas a partir deles.
+- O ecra inicial junta Portugal, Italia e Argentina no mesmo ficheiro (common/bookmarks/TFR_the_fire_rises.txt). Se atualizares o mod de Italia ou o de Portugal, volta a copiar este ficheiro para la.
+- Para experimentar sem esperar: consola, "event agx.900".
+
+NOVO NA 3.1
+- 14 emblemas de ideologia redesenhados: simbolos grandes em relevo, um desenho para cada lado.
+- Os focos principais usam o emblema da faccao em vez da bandeira num pau.
+- Arvore nova "O Contrato Social" (saude, escolas, justica, ambiente), abre em abril de 2021.
+- Terceiro ato na guerra civil para os onze lados. Total: 803 focos.
